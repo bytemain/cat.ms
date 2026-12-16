@@ -39,11 +39,23 @@ render_drafts: false
 post_asset_folder: false
 relative_link: false
 
+syntax_highlighter: shiki
+shiki:
+  theme:
+    light: github-light
+    dark: github-dark
+  line_number: true
+
 highlight:
-  enable: false
+  enable: true
+  line_number: true
+  auto_detect: false
+  tab_replace: ''
+  wrap: true
+  hljs: false
 
 prismjs:
-  enable: true
+  enable: false
   line_number: true
 
 index_generator:
@@ -93,7 +105,7 @@ sitemap:
 symbols_count_time:
   symbols: true
   time: true
-  total_symbols: true
+  total_symbols: false
   total_time: false
   exclude_codeblock: true
   awl: 4
@@ -167,7 +179,7 @@ theme_config:
   cache:
     enable: false
   minify: true
-  darkmode: false
+  darkmode: true
   custom_file_path:
     head: data/head.njk
     # header: data/header.njk
@@ -176,7 +188,7 @@ theme_config:
     postBodyEnd: data/post-body-end.njk
     footer: data/footer.njk
     # bodyEnd: data/body-end.njk
-    # variable: data/variables.styl
+    variable: data/variables.styl
     # mixin: data/mixins.styl
     style: data/styles.styl
 
@@ -196,9 +208,9 @@ theme_config:
   footer:
     icon:
       name: fa fa-heart
-      animated: true
+      animated: false
     copyright:
-    powered: true
+    powered: false
 
   # scheme: Muse
   scheme: Mist
@@ -207,7 +219,9 @@ theme_config:
   mermaid:
     enable: true
     # Available themes: default | dark | forest | neutral
-    theme: neutral
+    theme:
+      light: neutral
+      dark: dark
 
   # ---------------------------------------------------------------
   # Menu Settings
@@ -230,7 +244,7 @@ theme_config:
 
   # Enable / Disable menu icons / item badges.
   menu_settings:
-    icons: true
+    icons: false
     badges: false
 
   # ---------------------------------------------------------------
@@ -253,7 +267,7 @@ theme_config:
     #  - always  expand for all pages automatically.
     #  - hide    expand only when click on the sidebar toggle icon.
     #  - remove  totally remove sidebar including sidebar toggle.
-    display: always
+    display: hide
 
     padding: 18
     offset: 12
@@ -284,7 +298,7 @@ theme_config:
   read_more_btn: true
 
   post_meta:
-    item_text: true
+    item_text: false
     created_at: true
     updated_at:
       enable: true
@@ -292,9 +306,9 @@ theme_config:
     categories: true
 
   symbols_count_time:
-    separated_meta: true
-    item_text_post: true
-    item_text_total: true
+    separated_meta: false
+    item_text_post: false
+    item_text_total: false
 
   related_posts:
     enable: true
@@ -328,29 +342,33 @@ theme_config:
   # Set the text alignment in posts / pages.
   text_align:
     # Available values: start | end | left | right | center | justify | justify-all | match-parent
-    desktop: justify
-    mobile: justify
+    desktop: left
+    mobile: left
 
   # Reduce padding / margin indents on devices with narrow width.
   mobile_layout_economy: true
 
-  # Android Chrome header panel color ($brand-bg / $headband-bg => $black-deep).
-  android_chrome_color: '#222'
+  # Browser header panel color.
+  theme_color:
+    light: '#ffffff'
+    dark: '#111113'
 
   codeblock:
     # Code Highlight theme
     # All available themes: https://theme-next.js.org/highlight/
     theme:
-      light: default
-      dark: tomorrow-night
+      light: atom-one-light
+      dark: atom-one-dark
     prism:
       light: prism
-      dark: prism-dark
+      dark: prism-tomorrow
     # Add copy button on codeblock
     copy_button:
       enable: true
       # Available values: default | flat | mac
       style: flat
+    # Display language name
+    language: true
 
   back2top:
     enable: true
@@ -407,7 +425,7 @@ theme_config:
   # Show Views / Visitors of the website / page with busuanzi.
   # Get more information on http://ibruce.info/2015/04/04/busuanzi
   busuanzi_count:
-    enable: true
+    enable: false
     total_visitors: true
     total_visitors_icon: fa fa-user
     total_views: true
@@ -491,9 +509,9 @@ theme_config:
       family:
 
   vendors:
-    internal: custom
-    plugins: custom
-    custom_cdn_url: https://mirrors.sustech.edu.cn/cdnjs/ajax/libs/${cdnjs_name}/${version}/${cdnjs_file}
+    internal: local
+    plugins: cdnjs
+    # custom_cdn_url: https://mirrors.sustech.edu.cn/cdnjs/ajax/libs/${cdnjs_name}/${version}/${cdnjs_file}
 
   # Use velocity to animate everything.
   # For more information: http://velocityjs.org
