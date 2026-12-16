@@ -14,11 +14,10 @@ hexo.extend.tag.register(
       href: friend.href,
       intro: friend.intro,
     }));
-    const template = `<ul>
+    const template = `<ul class="friends-list">
   {% for item in items -%}
-    <li>
+    <li class="friend-item">
       <a class="name" href="{{item.href}}" target="_blank" rel="noopener noreferrer">{{item.name}}</a>
-      <br>
       <span class="intro">{{item.intro}}</span>
     </li>
   {%- endfor %}
