@@ -1,0 +1,98 @@
+title: 项目
+subtitle: 参与打造的产品、开源作品与折腾的小工具。
+sections:
+  - id: core
+    title: 产品与开源核心
+    subtitle: AI IDE · Agent 基础设施 · 开发工具
+    layout: cards
+    items:
+      - name: Raft
+        meta: Botiverse
+        url: https://raft.build
+        desc: Agent-Native 人机协同工作区；主导开源移动端 Raft Mobile 与跨端原生图表库 mermaid-native。
+      - name: Stamp
+        meta: Go
+        url: https://stamp.build
+        desc: 面向多 Agent 协同编码的 Git 网关与 GitHub 鉴权、PR 审计基础设施。
+      - name: Hands
+        meta: Cloudflare
+        url: https://github.com/botiverse/hands
+        desc: Agent-Native 客户端全链路发布平台，覆盖灰度放量、分享页与更新反馈闭环。
+      - name: TRAE
+        meta: ByteDance
+        url: https://www.trae.ai
+        desc: AI Native IDE & Coding Agent，核心参与 IDE 框架、AI 对话、Browser/Computer Use 与自动化评测。
+      - name: OpenSumi
+        meta: 核心维护者
+        url: https://github.com/opensumi/core
+        desc: 开源 IDE 框架，支撑支付宝小程序开发者工具与内部 AI Native CloudIDE。
+
+  - id: side-projects
+    title: 个人开源与工具
+    subtitle: Side Projects
+    layout: cards
+    items:
+      - name: mail2rss
+        meta: ★ 72 · JS
+        url: https://github.com/bytemain/mail2rss
+        desc: 零成本邮件转 RSS 订阅方案，基于 testmail.app 与 Cloudflare Workers。
+      - name: dotfiles
+        meta: ★ 61 · Shell
+        url: https://github.com/bytemain/dotfiles
+        desc: 个人开发环境与命令行配置集合，持续迭代中。
+      - name: prog
+        meta: Rust
+        url: https://github.com/bytemain/prog
+        desc: 轻量的本地代码仓库与工作区管理 CLI。
+      - name: BeamSync
+        meta: TypeScript
+        url: https://github.com/bytemain/beamsync
+        desc: 支持 P2P 打洞、本地 IPC 与 Cloudflare R2 的流式目录同步与迁移服务。
+      - name: 小鹤音形练习器
+        meta: flypy.cat.ms
+        url: https://flypy.cat.ms/
+        desc: 在线小鹤音形跟打练习，支持四码掩码、拆字提示与字根键位记忆。
+      - name: 拼豆图纸编辑器
+        meta: HTML
+        url: https://github.com/bytemain/pindou-editor
+        desc: 单文件纯离线 HTML 拼豆图纸生成与编辑器。
+      - name: 鸿蒙数独
+        meta: HarmonyOS
+        url: https://github.com/bytemain/soduku-harmony
+        desc: 开源的鸿蒙原生数独小游戏（soduku-harmony）。
+      - name: CFOP Trainer
+        meta: TypeScript
+        url: https://github.com/bytemain/cfop-trainer
+        desc: 面向 GAN 蓝牙智能魔方的跨平台 CFOP 公式训练器。
+      - name: SiYuan Settings Sync
+        meta: TypeScript
+        url: https://github.com/bytemain/siyuan-plugin-settings-sync
+        desc: 思源笔记插件，通过同步能力实现多设备偏好配置自动同步。
+      - name: apply-versions
+        meta: TypeScript
+        url: https://github.com/bytemain/apply-versions
+        desc: 跨 npm / Go / Rust 多语言 Monorepo 版本批量更新与原子提交 CLI。
+      - name: command-not-found
+        meta: npm
+        url: https://github.com/bytemain/command-not-found
+        desc: 命令行友好提示小工具，告别生硬的 command not found。
+      - name: ColorOSHelper
+        meta: ★ 7 · Kotlin
+        url: https://github.com/bytemain/ColorOSHelper
+        desc: ColorOS 7+ 实用助手，免 root 切换最高刷新率与任意应用双开。
+
+  - id: contributions
+    title: 开源社区贡献
+    subtitle: Contributor
+    layout: chips
+    items:
+      - name: VSCode
+        url: https://github.com/microsoft/vscode
+      - name: Apache Fory
+        url: https://github.com/apache/fory
+      - name: RSSHub
+        url: https://github.com/DIYgod/RSSHub
+      - name: vfox
+        url: https://github.com/version-fox/vfox
+      - name: OpenCLI
+        url: https://github.com/jackwener/OpenCLI

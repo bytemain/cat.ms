@@ -298,6 +298,13 @@ header.header {
 
   &.page .post-header {
     margin-bottom: 24px;
+
+    .post-description {
+      color: var(--muted-color);
+      font-size: .9375rem;
+      line-height: 1.65;
+      margin-top: 6px;
+    }
   }
 
   .post-title-link {
@@ -1163,6 +1170,166 @@ figure.highlight pre {
     line-height: 1;
     opacity: .75;
     transition: opacity .15s ease;
+  }
+}
+
+// Minimalist Projects Showcase Page (/projects/)
+// --------------------------------------------------
+.post-body .projects-page {
+  padding-top: 8px;
+  text-align: left;
+
+  +mobile() {
+    padding-top: 12px;
+  }
+
+  .projects-section + .projects-section {
+    margin-top: 40px;
+  }
+
+  .projects-section-header {
+    align-items: baseline;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px 12px;
+    justify-content: space-between;
+    margin: 0 0 16px;
+  }
+
+  .projects-heading {
+    border-bottom: 0;
+    color: var(--heading-color);
+    font-size: 1.0625rem;
+    font-weight: 600;
+    letter-spacing: -.015em;
+    line-height: 1.4;
+    margin: 0;
+    padding: 0;
+  }
+
+  .projects-section-subtitle {
+    color: var(--muted-color);
+    font-size: .8125rem;
+    font-weight: 400;
+    line-height: 1.4;
+    opacity: .85;
+  }
+
+  .projects-grid {
+    display: grid;
+    gap: 12px;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+
+    +mobile() {
+      grid-template-columns: 1fr;
+    }
+
+    a.project-card {
+      background: var(--surface-subtle);
+      border: 1px solid var(--border-color);
+      border-radius: 8px;
+      color: var(--text-color);
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      margin: 0;
+      padding: 14px 16px;
+      text-decoration: none;
+      transition: background-color .15s ease, border-color .15s ease, transform .15s ease;
+
+      &:hover {
+        background: var(--surface-muted);
+        border-color: var(--border-strong-color);
+        color: var(--text-color);
+        transform: translateY(-1px);
+
+        .project-card-name {
+          color: var(--accent-color);
+        }
+
+        .project-card-meta {
+          opacity: 1;
+        }
+      }
+
+      &:focus-visible {
+        outline: 2px solid var(--accent-color);
+        outline-offset: 2px;
+      }
+    }
+  }
+
+  .project-card-head {
+    align-items: baseline;
+    display: flex;
+    gap: 8px;
+    justify-content: space-between;
+    min-width: 0;
+  }
+
+  .project-card-name {
+    color: var(--heading-color);
+    font-size: .9375rem;
+    font-weight: 600;
+    letter-spacing: -.01em;
+    line-height: 1.4;
+    min-width: 0;
+    transition: color .15s ease;
+  }
+
+  .project-card-meta {
+    color: var(--muted-color);
+    flex-shrink: 0;
+    font-size: .75rem;
+    font-variant-numeric: tabular-nums;
+    font-weight: 450;
+    line-height: 1.4;
+    opacity: .8;
+    transition: opacity .15s ease;
+    white-space: nowrap;
+  }
+
+  .project-card-desc {
+    color: var(--muted-color);
+    font-size: .835rem;
+    line-height: 1.55;
+    margin: 0;
+  }
+
+  .projects-contrib {
+    display: flex;
+    flex-flow: row wrap;
+    gap: 8px 10px;
+    justify-content: flex-start;
+    text-align: left;
+
+    a.project-contrib-chip {
+      align-items: center;
+      background: var(--surface-subtle);
+      border: 1px solid var(--border-color);
+      border-radius: 7px;
+      color: var(--text-color);
+      display: inline-flex;
+      font-size: 13px;
+      font-weight: 450;
+      line-height: 1.4;
+      margin: 0;
+      padding: 5px 12px;
+      text-decoration: none;
+      transition: color .15s ease, background-color .15s ease, border-color .15s ease, transform .15s ease;
+
+      &:hover {
+        background: var(--surface-muted);
+        border-color: var(--border-strong-color);
+        color: var(--heading-color);
+        transform: translateY(-1px);
+      }
+
+      &:focus-visible {
+        outline: 2px solid var(--accent-color);
+        outline-offset: 2px;
+      }
+    }
   }
 }
 
