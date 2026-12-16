@@ -28,7 +28,7 @@
       <link>https://cat.ms/posts/win-docker-desktop-failed-to-initialize/</link>
       <description>
         <![CDATA[<p>在 Windows 上遇到一个 Docker Desktop 无法启动的问题，表现就是点击 Docker 图标，但是就是不启动，过了一会弹了一个框：</p>
-<p><img src="https://i.cat.ms/uimages/1629526988050-1629526988031-afaa3675ccc17c8f48c136af73aa4d2f7b8c2ba4.png" alt="弹框" /></p>
+<p><img src="https://i.cat.ms/uimages/1629526988050-1629526988031-afaa3675ccc17c8f48c136af73aa4d2f7b8c2ba4.png" alt="弹框"></p>
 <p>中文提示的应该是：操作已超时。</p>]]>
       </description>
       <author>Artin</author>
@@ -81,7 +81,7 @@
       <link>https://cat.ms/posts/docker-push-denied-access/</link>
       <description>
         <![CDATA[<p>在 Ubuntu 上使用 docker push 的时候一直报 access denied:</p>
-<figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span></pre></td><td class="code"><pre><span class="line"><span style="color:#6F42C1;--shiki-dark:#B392F0">denied:</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#032F62;--shiki-dark:#9ECBFF">requested</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#032F62;--shiki-dark:#9ECBFF">access</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#032F62;--shiki-dark:#9ECBFF">to</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#032F62;--shiki-dark:#9ECBFF">the</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#032F62;--shiki-dark:#9ECBFF">resource</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#032F62;--shiki-dark:#9ECBFF">is</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#032F62;--shiki-dark:#9ECBFF">denied</span></span></pre></td></tr></table></figure>
+<figure class="highlight bash"><table><tbody><tr><td class="gutter"><pre><span class="line">1</span></pre></td><td class="code"><pre><span class="line"><span style="color:#6F42C1;--shiki-dark:#B392F0">denied:</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#032F62;--shiki-dark:#9ECBFF">requested</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#032F62;--shiki-dark:#9ECBFF">access</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#032F62;--shiki-dark:#9ECBFF">to</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#032F62;--shiki-dark:#9ECBFF">the</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#032F62;--shiki-dark:#9ECBFF">resource</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#032F62;--shiki-dark:#9ECBFF">is</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#032F62;--shiki-dark:#9ECBFF">denied</span></span></pre></td></tr></tbody></table></figure>
 <p>使用 docker login 之后也不行，给镜像打的标签也是正常的，就很奇怪。</p>]]>
       </description>
       <author>Artin</author>
@@ -99,7 +99,7 @@
       <description>
         <![CDATA[<p>耗费了一个晚上，把这个坑趟平了。</p>
 <p>想使用 flask-migrate 插件做数据库版本管理，但是一直遇到这个问题。</p>
-<figure class="highlight txt"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span></pre></td><td class="code"><pre><span class="line">INFO  [alembic.runtime.migration] Context impl MySQLImpl.</span><br><span class="line">INFO  [alembic.runtime.migration] Will assume non-transactional DDL.</span><br><span class="line">INFO  [alembic.env] No changes in schema detected.</span></pre></td></tr></table></figure>
+<figure class="highlight txt"><table><tbody><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span></pre></td><td class="code"><pre><span class="line">INFO  [alembic.runtime.migration] Context impl MySQLImpl.</span><br><span class="line">INFO  [alembic.runtime.migration] Will assume non-transactional DDL.</span><br><span class="line">INFO  [alembic.env] No changes in schema detected.</span></pre></td></tr></tbody></table></figure>
 <p>各种方法都尝试过了，在每个地方都试了引入了 <code>models</code> 里的内容、调整使用 flask script 等等等等…</p>]]>
       </description>
       <author>Artin</author>
@@ -116,7 +116,7 @@
       <description>
         <![CDATA[<p>想自己本地架个 DNS 服务器，中途不小心把 <code>/etc/resolv.conf</code> 删除了，想着重启恢复还是怎么样，重启多遍发现没有什么用。</p>
 <p>于是搜索了一下，发现其实 <code>/etc/resolv.conf</code> 只是 <code>/var/run/resolv.conf</code> 的一个软链接。</p>
-<p><img src="https://i.cat.ms/uPic/2rrWP7.png" alt="soft link" /></p>]]>
+<p><img src="https://i.cat.ms/uPic/2rrWP7.png" alt="soft link"></p>]]>
       </description>
       <author>Artin</author>
       <category domain="https://cat.ms/categories/MacOS/">MacOS</category>
@@ -130,9 +130,9 @@
       <link>https://cat.ms/posts/wsl2-gpg/</link>
       <description>
         <![CDATA[<p>最近配置了一下 git 的 GPG，但是在使用 VSCode WSL 进行 git commit 的时候就提示：</p>
-<figure class="highlight txt"><table><tr><td class="gutter"><pre><span class="line">1</span></pre></td><td class="code"><pre><span class="line">Git: gpg failed to sign the data</span></pre></td></tr></table></figure>
+<figure class="highlight txt"><table><tbody><tr><td class="gutter"><pre><span class="line">1</span></pre></td><td class="code"><pre><span class="line">Git: gpg failed to sign the data</span></pre></td></tr></tbody></table></figure>
 <p>详细输出如下：</p>
-<figure class="highlight txt"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span></pre></td><td class="code"><pre><span class="line">&gt; git -c user.useConfigOnly=true commit --quiet --allow-empty-message --file -</span><br><span class="line">error: gpg failed to sign the data</span><br><span class="line">fatal: failed to write commit object</span></pre></td></tr></table></figure>]]>
+<figure class="highlight txt"><table><tbody><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span></pre></td><td class="code"><pre><span class="line">&gt; git -c user.useConfigOnly=true commit --quiet --allow-empty-message --file -</span><br><span class="line">error: gpg failed to sign the data</span><br><span class="line">fatal: failed to write commit object</span></pre></td></tr></tbody></table></figure>]]>
       </description>
       <author>Artin</author>
       <category domain="https://cat.ms/categories/GPG/">GPG</category>
@@ -169,7 +169,7 @@ table {
 }
 </style>
 <p>使用 pyodbc + sqlalchemy 连接 SQLServer 数据库的时候遇到一个报错： <code>[IM002] [Microsoft][ODBC 驱动程序管理器] 未发现数据源名称并且未指定默认驱动程序 (0) (SQLDriverConnect)</code>。</p>
-<p>查阅 <a href="https://docs.sqlalchemy.org/en/14/dialects/mssql.html#module-sqlalchemy.dialects.mssql.pyodbc">sqlalchemy mssql+pyodbc 数据库文档</a> 后发现：</p>
+<p>查阅 <a href="https://docs.sqlalchemy.org/en/14/dialects/mssql.html#module-sqlalchemy.dialects.mssql.pyodbc">sqlalchemy mssql + pyodbc 数据库文档</a> 后发现：</p>
 <p>需要装 ODBC 驱动。并且如果你要是用 hostname 方式来连接数据库的话，还需要指定驱动名字，但是发现有好多种 driver，一个 driver 还有不同的名字。于是研究了一番。</p>]]>
       </description>
       <author>Artin</author>
@@ -188,24 +188,23 @@ table {
         <![CDATA[<p>最近在忙一个外包，因为大屏展示页面是用 React 写的（使用 create-react-app），甲方想访问后端控制页面的网址就能直接访问这个大屏展示，而不是前后端分离部署。</p>
 <p>自己尝试了一下，还是遇到了点问题。</p>
 <p>create-react-app 会将打包的结果放在项目根目录中的 build 文件夹，打包后的路径结构：</p>
-<figure class="highlight plaintext"><figcaption><span>build directory structure</span><a href="https://stackoverflow.com/questions/44209978/serving-a-front-end-created-with-create-react-app-with-flask">Source</a></figcaption><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span></pre></td><td class="code"><pre><span class="line">- build</span><br><span class="line">  - static</span><br><span class="line">    - css</span><br><span class="line">        - style.[hash].css</span><br><span class="line">        - style.[hash].css.map</span><br><span class="line">    - js</span><br><span class="line">        - main.[hash].js</span><br><span class="line">        - main.[hash].js.map</span><br><span class="line">  - index.html</span><br><span class="line">  - [more meta files]</span></pre></td></tr></table></figure>
+<figure class="highlight plaintext"><figcaption><span>build directory structure</span><a href="https://stackoverflow.com/questions/44209978/serving-a-front-end-created-with-create-react-app-with-flask">Source</a></figcaption><table><tbody><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span></pre></td><td class="code"><pre><span class="line">- build</span><br><span class="line">  - static</span><br><span class="line">    - css</span><br><span class="line">        - style.[hash].css</span><br><span class="line">        - style.[hash].css.map</span><br><span class="line">    - js</span><br><span class="line">        - main.[hash].js</span><br><span class="line">        - main.[hash].js.map</span><br><span class="line">  - index.html</span><br><span class="line">  - [more meta files]</span></pre></td></tr></tbody></table></figure>
 <p>create-react-app 打包的静态资源都放在了 <code>static</code> 路径下。比如打包后 <code>index.html</code> 中的一个链接：</p>
-<figure class="highlight html"><figcaption><span>index.html</span></figcaption><table><tr><td class="gutter"><pre><span class="line">1</span></pre></td><td class="code"><pre><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">&lt;</span><span style="color:#22863A;--shiki-dark:#85E89D">link</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#6F42C1;--shiki-dark:#B392F0">href</span><span style="color:#24292E;--shiki-dark:#E1E4E8">=</span><span style="color:#032F62;--shiki-dark:#9ECBFF">&quot;/static/css/2.0a6fdfd6.chunk.css&quot;</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#6F42C1;--shiki-dark:#B392F0">rel</span><span style="color:#24292E;--shiki-dark:#E1E4E8">=</span><span style="color:#032F62;--shiki-dark:#9ECBFF">&quot;stylesheet&quot;</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> /&gt;</span></span></pre></td></tr></table></figure>
+<figure class="highlight html"><figcaption><span>index.html</span></figcaption><table><tbody><tr><td class="gutter"><pre><span class="line">1</span></pre></td><td class="code"><pre><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">&lt;</span><span style="color:#22863A;--shiki-dark:#85E89D">link</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#6F42C1;--shiki-dark:#B392F0">href</span><span style="color:#24292E;--shiki-dark:#E1E4E8">=</span><span style="color:#032F62;--shiki-dark:#9ECBFF">"/static/css/2.0a6fdfd6.chunk.css"</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#6F42C1;--shiki-dark:#B392F0">rel</span><span style="color:#24292E;--shiki-dark:#E1E4E8">=</span><span style="color:#032F62;--shiki-dark:#9ECBFF">"stylesheet"</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> /&gt;</span></span></pre></td></tr></tbody></table></figure>
 <p>浏览器解析后，会发出一个请求 <code>GET /static/css/2.0a6fdfd6.chunk.css</code>。</p>
 <p>如果简单的添加一个路由返回 <code>index.html</code> 文件的话，就有以下的问题出现：</p>
 <p>因为 Flask 本身就有 <code>static_folder</code> 的概念，所有请求 <code>/static</code> 路径的请求都会从配置的 <code>static_folder</code> 中读取文件并返回。</p>
-<pre>
-<code class="mermaid">
+<pre><code class="mermaid">
 graph LR
-A(Browser) --&gt;|GET &#x2F;index.html| app(Flask app)
-A(Browser) --&gt;|GET &#x2F;static&#x2F;css&#x2F;style.css| app(Flask app)
+A(Browser) --&gt;|GET /index.html| app(Flask app)
+A(Browser) --&gt;|GET /static/css/style.css| app(Flask app)
 app --&gt; C{endpoints}
-C --&gt;|&#x2F;index.html| view[Handled by &#96;View&#96; Function]
-C --&gt;|&#x2F;static&#x2F;\*| static[Load files from &#96;static_folder&#96;]
+C --&gt;|/index.html| view[Handled by `View` Function]
+C --&gt;|/static/\*| static[Load files from `static_folder`]
 </code>
 </pre>
 <p>index.html 中请求的资源都会从 <code>static_folder</code> 中拉取，那你说把打包后的文件直接放在 <code>static_folder</code> 不就好了？</p>
-<p>因为本身 <code>static_folder</code> 中就有一些后台页面需要的静态资源，也是按类型建立了文件夹：css/js 等，如果直接把 React 打包后的资源直接复制到 <code>static_folder</code> 中，那么不同的 js 文件都混杂在一起了。React 每次重新打包生成的 js 文件都不一样的话，每次更新起来还要把原来的删除再复制过去。</p>]]>
+<p>因为本身 <code>static_folder</code> 中就有一些后台页面需要的静态资源，也是按类型建立了文件夹：css / js 等，如果直接把 React 打包后的资源直接复制到 <code>static_folder</code> 中，那么不同的 js 文件都混杂在一起了。React 每次重新打包生成的 js 文件都不一样的话，每次更新起来还要把原来的删除再复制过去。</p>]]>
       </description>
       <author>Artin</author>
       <category domain="https://cat.ms/categories/Flask/">Flask</category>
@@ -221,7 +220,7 @@ C --&gt;|&#x2F;static&#x2F;\*| static[Load files from &#96;static_folder&#96;]
       <link>https://cat.ms/posts/vscode-bracket-colorizer-light-theme/</link>
       <description>
         <![CDATA[<p>目前使用的亮色主题（Github Light Theme - Gray）下使用 Bracket-Pair-Colorizer-2 会发现默认的金色括号太不明显。搜索了一下 issue 发现已经有 <a href="https://github.com/CoenraadS/Bracket-Pair-Colorizer-2/issues/62">解决方案</a>。</p>
-<p><img src="https://i.cat.ms/posts/vscode-bracket-colorizer-light-theme/comparison.png" alt="比较" /></p>]]>
+<p><img src="https://i.cat.ms/posts/vscode-bracket-colorizer-light-theme/comparison.png" alt="比较"></p>]]>
       </description>
       <author>Artin</author>
       <category domain="https://cat.ms/categories/VSCode/">VSCode</category>
@@ -236,7 +235,7 @@ C --&gt;|&#x2F;static&#x2F;\*| static[Load files from &#96;static_folder&#96;]
       <link>https://cat.ms/posts/my-hexo-0/</link>
       <description>
         <![CDATA[<p>这是系列博客 《我的 Hexo》的第零篇，其他篇见：</p>
-<hr />
+<hr>
 <p>使用 Hexo 已经四年已久，四年以来对博客做了很多的优化，也积累了很多经验，现在想写一写都做了什么。</p>
 <p>可能也许大概会有这么多东西：</p>
 <ol>
@@ -266,13 +265,13 @@ C --&gt;|&#x2F;static&#x2F;\*| static[Load files from &#96;static_folder&#96;]
       <title>[译] 在 Python 中实现函数重载</title>
       <link>https://cat.ms/posts/function-overloading-in-python/</link>
       <description>
-        <![CDATA[<p>译自：<a href="https://arpitbhayani.me/blogs/function-overloading">https://arpitbhayani.me/blogs/function-overloading</a><br />
-作者：<a href="https://twitter.com/arpit_bhayani">@arpit_bhayani</a><br />
+        <![CDATA[<p>译自：<a href="https://arpitbhayani.me/blogs/function-overloading">https://arpitbhayani.me/blogs/function-overloading</a><br>
+作者：<a href="https://twitter.com/arpit_bhayani">@arpit_bhayani</a><br>
 翻译已获原作者授权</p>
-<hr />
-<p>函数重载是指可以创建多个同名函数，但是每个函数的形参以及实现可以不一样。当一个重载函数 <code>fn</code> 被调用时，运行时会根据传入的参数/对象，来判断并调用相应的实现函数。</p>
-<figure class="highlight cpp"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span></pre></td><td class="code"><pre><span class="line"><span style="color:#D73A49;--shiki-dark:#F97583">int</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#6F42C1;--shiki-dark:#B392F0">area</span><span style="color:#24292E;--shiki-dark:#E1E4E8">(</span><span style="color:#D73A49;--shiki-dark:#F97583">int</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#E36209;--shiki-dark:#FFAB70">length</span><span style="color:#24292E;--shiki-dark:#E1E4E8">, </span><span style="color:#D73A49;--shiki-dark:#F97583">int</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#E36209;--shiki-dark:#FFAB70">breadth</span><span style="color:#24292E;--shiki-dark:#E1E4E8">) &#123;</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">  </span><span style="color:#D73A49;--shiki-dark:#F97583">return</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> length </span><span style="color:#D73A49;--shiki-dark:#F97583">*</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> breadth;</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">&#125;</span></span><br><span class="line"></span><br><span class="line"><span style="color:#D73A49;--shiki-dark:#F97583">float</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#6F42C1;--shiki-dark:#B392F0">area</span><span style="color:#24292E;--shiki-dark:#E1E4E8">(</span><span style="color:#D73A49;--shiki-dark:#F97583">int</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#E36209;--shiki-dark:#FFAB70">radius</span><span style="color:#24292E;--shiki-dark:#E1E4E8">) &#123;</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">  </span><span style="color:#D73A49;--shiki-dark:#F97583">return</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#005CC5;--shiki-dark:#79B8FF">3.14</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#D73A49;--shiki-dark:#F97583">*</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> radius </span><span style="color:#D73A49;--shiki-dark:#F97583">*</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> radius;</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">&#125;</span></span></pre></td></tr></table></figure>
-<p>上面这个例子中(C++实现)，函数 <code>area</code> 被两个实现重载，第一个函数允许传入两个参数(且都是整数型)，根据传入的长方形的宽高，返回长方形的面积；第二个函数需要传入一个整形参数：圆的半径。当我们调用函数 <code>area</code> 时，如调用 <code>area(7)</code> 时会使用第二个函数，而调用 <code>area(3, 4)</code> 时则会使用第一个。</p>]]>
+<hr>
+<p>函数重载是指可以创建多个同名函数，但是每个函数的形参以及实现可以不一样。当一个重载函数 <code>fn</code> 被调用时，运行时会根据传入的参数 / 对象，来判断并调用相应的实现函数。</p>
+<figure class="highlight cpp"><table><tbody><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span></pre></td><td class="code"><pre><span class="line"><span style="color:#D73A49;--shiki-dark:#F97583">int</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#6F42C1;--shiki-dark:#B392F0">area</span><span style="color:#24292E;--shiki-dark:#E1E4E8">(</span><span style="color:#D73A49;--shiki-dark:#F97583">int</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#E36209;--shiki-dark:#FFAB70">length</span><span style="color:#24292E;--shiki-dark:#E1E4E8">, </span><span style="color:#D73A49;--shiki-dark:#F97583">int</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#E36209;--shiki-dark:#FFAB70">breadth</span><span style="color:#24292E;--shiki-dark:#E1E4E8">) {</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">  </span><span style="color:#D73A49;--shiki-dark:#F97583">return</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> length </span><span style="color:#D73A49;--shiki-dark:#F97583">*</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> breadth;</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">}</span></span><br><span class="line"></span><br><span class="line"><span style="color:#D73A49;--shiki-dark:#F97583">float</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#6F42C1;--shiki-dark:#B392F0">area</span><span style="color:#24292E;--shiki-dark:#E1E4E8">(</span><span style="color:#D73A49;--shiki-dark:#F97583">int</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#E36209;--shiki-dark:#FFAB70">radius</span><span style="color:#24292E;--shiki-dark:#E1E4E8">) {</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">  </span><span style="color:#D73A49;--shiki-dark:#F97583">return</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#005CC5;--shiki-dark:#79B8FF">3.14</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#D73A49;--shiki-dark:#F97583">*</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> radius </span><span style="color:#D73A49;--shiki-dark:#F97583">*</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> radius;</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">}</span></span></pre></td></tr></tbody></table></figure>
+<p>上面这个例子中 (C++ 实现)，函数 <code>area</code> 被两个实现重载，第一个函数允许传入两个参数 (且都是整数型)，根据传入的长方形的宽高，返回长方形的面积；第二个函数需要传入一个整形参数：圆的半径。当我们调用函数 <code>area</code> 时，如调用 <code>area(7)</code> 时会使用第二个函数，而调用 <code>area(3, 4)</code> 时则会使用第一个。</p>]]>
       </description>
       <author>Artin</author>
       <category domain="https://cat.ms/categories/Python/">Python</category>
@@ -292,8 +291,7 @@ C --&gt;|&#x2F;static&#x2F;\*| static[Load files from &#96;static_folder&#96;]
 <p>有一天偶然看到 testmail.app 这个可以让开发者测试邮件服务的网站，每个用户可以有一个 namespace，然后可以构造出无限个邮件地址，也有相应的 API 用来过滤邮件等等。</p>
 <p>testmail 免费版每个月可以接收 100 封邮件，邮件能保存一天。但是只需要设置 RSS 阅读器请求频率低于一天，肯定就能接收到所有邮件了。</p>
 <p>那么项目思路就有了，使用 serverless 实现一个函数，这个函数每次接受 RSS 阅读器请求时都去抓取最新的邮件列表，然后响应一个 RSS 格式的 XML 文档即可。</p>
-<pre>
-<code class="mermaid">
+<pre><code class="mermaid">
 sequenceDiagram
 loop 每十分钟
 RSS 阅读器-&gt;&gt;Serverless 函数: a.获取 tag 的最新 RSS 内容
@@ -342,7 +340,7 @@ end
         <![CDATA[<p>最近在学习 electron，因为在 Windows 上 electron 自带的 Notification 功能有点少，没法加按钮啥的。</p>
 <p>查了一下，发现有人已经基于 <code>NodeRT</code> 做了 <a href="https://github.com/felixrieseberg/electron-windows-notifications">electron-windows-notifications</a>，可以在 electron 展示原生的通知框。<code>NodeRT</code> 能让我们在 Node.js 中使用 Windows Runtime API。</p>
 <p>然后兴高采烈的执行 <code>yarn add electron-windows-notifications</code>, 结果报错了：</p>
-<figure class="highlight plain"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br><span class="line">20</span><br><span class="line">21</span><br><span class="line">22</span><br><span class="line">23</span><br><span class="line">24</span></pre></td><td class="code"><pre><span class="line">[4/4] Building fresh packages...</span><br><span class="line">[1/5] ⠈ @nodert-win10-au/windows.applicationmodel</span><br><span class="line">[2/5] ⠁ @nodert-win10-au/windows.data.xml.dom</span><br><span class="line">[3/5] ⠁ @nodert-win10-au/windows.foundation</span><br><span class="line">[4/5] ⠁ @nodert-win10-au/windows.ui.notifications</span><br><span class="line">error SECRETPATH\node_modules\@nodert-win10-au\windows.foundation: Command failed.</span><br><span class="line">Exit code: 1</span><br><span class="line">Command: node-gyp rebuild</span><br><span class="line">Arguments:</span><br><span class="line">Directory: SECRETPATH\node_modules\@nodert-win10-au\windows.foundation</span><br><span class="line">Output:</span><br><span class="line">...</span><br><span class="line">[SECRETPATH\node_modules\@nodert-win10-au\windows.foundation\build\binding.vcxproj]</span><br><span class="line">  _nodert_generated.cpp</span><br><span class="line">  NodeRtUtils.cpp</span><br><span class="line">  OpaqueWrapper.cpp</span><br><span class="line">  CollectionsConverterUtils.cpp</span><br><span class="line">SECRETPATH\node_modules\@nodert-win10-au\windows.foundation\nodertutils.cpp : fatal error C1107: 未能找到程序集“Windows.winmd”: 请使用 /AI 或通过设置 LIBPATH 环境变量指定程序集搜索路径 [SECRETPATH\node_modules\@nodert-win10-au\windows.foundation\build\binding.vcxproj]</span><br><span class="line">SECRETPATH\node_modules\@nodert-win10-au\windows.foundation\_nodert_generated.cpp : fatal error C1107: 未能找到程序集“Windows.winmd”: 请使用 /AI 或通过设置 LIBPATH 环境变量指定程序集搜索路径 [SECRETPATH\node_modules\@nodert-win10-au\windows.foundation\build\binding.vcxproj]</span><br><span class="line">  win_delay_load_hook.cc</span><br><span class="line">NPMPATH\node_modules\node-gyp\src\win_delay_load_hook.cc : fatal error C1107: 未能找到程序集“Windows.winmd”: 请使用 /AI 或通过设置 LIBPATH 环境变量指定程序集搜索路径 [SECRETPATH\node_modules\@nodert-win10-au\windows.foundation\build\binding.vcxproj]</span><br><span class="line">SECRETPATH\node_modules\@nodert-win10-au\windows.foundation\opaquewrapper.cpp : fatal error C1107: 未能找到程序集“Windows.winmd”: 请使用 /AI 或通过设置 LIBPATH 环境变量指定程序集搜索路径 [SECRETPATH\node_modules\@nodert-win10-au\windows.foundation\build\binding.vcxproj]</span><br><span class="line">SECRETPATH\node_modules\@nodert-win10-au\windows.foundation\collectionsconverterutils.cpp : fatal error C1107: 未能找到程序集“Windows.winmd”: 请使用 /AI 或通过设置 LIBPATH 环境变量指定程序集搜索路径 [SECRETPATH\node_modules\@nodert-win10-au\windows.foundation\build\binding.vcxproj]</span><br><span class="line">gyp ERR! build error</span></pre></td></tr></table></figure>]]>
+<figure class="highlight plain"><table><tbody><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br><span class="line">20</span><br><span class="line">21</span><br><span class="line">22</span><br><span class="line">23</span><br><span class="line">24</span></pre></td><td class="code"><pre><span class="line">[4/4] Building fresh packages...</span><br><span class="line">[1/5] ⠈ @nodert-win10-au/windows.applicationmodel</span><br><span class="line">[2/5] ⠁ @nodert-win10-au/windows.data.xml.dom</span><br><span class="line">[3/5] ⠁ @nodert-win10-au/windows.foundation</span><br><span class="line">[4/5] ⠁ @nodert-win10-au/windows.ui.notifications</span><br><span class="line">error SECRETPATH\node_modules\@nodert-win10-au\windows.foundation: Command failed.</span><br><span class="line">Exit code: 1</span><br><span class="line">Command: node-gyp rebuild</span><br><span class="line">Arguments:</span><br><span class="line">Directory: SECRETPATH\node_modules\@nodert-win10-au\windows.foundation</span><br><span class="line">Output:</span><br><span class="line">...</span><br><span class="line">[SECRETPATH\node_modules\@nodert-win10-au\windows.foundation\build\binding.vcxproj]</span><br><span class="line">  _nodert_generated.cpp</span><br><span class="line">  NodeRtUtils.cpp</span><br><span class="line">  OpaqueWrapper.cpp</span><br><span class="line">  CollectionsConverterUtils.cpp</span><br><span class="line">SECRETPATH\node_modules\@nodert-win10-au\windows.foundation\nodertutils.cpp : fatal error C1107: 未能找到程序集“Windows.winmd”: 请使用 /AI 或通过设置 LIBPATH 环境变量指定程序集搜索路径 [SECRETPATH\node_modules\@nodert-win10-au\windows.foundation\build\binding.vcxproj]</span><br><span class="line">SECRETPATH\node_modules\@nodert-win10-au\windows.foundation\_nodert_generated.cpp : fatal error C1107: 未能找到程序集“Windows.winmd”: 请使用 /AI 或通过设置 LIBPATH 环境变量指定程序集搜索路径 [SECRETPATH\node_modules\@nodert-win10-au\windows.foundation\build\binding.vcxproj]</span><br><span class="line">  win_delay_load_hook.cc</span><br><span class="line">NPMPATH\node_modules\node-gyp\src\win_delay_load_hook.cc : fatal error C1107: 未能找到程序集“Windows.winmd”: 请使用 /AI 或通过设置 LIBPATH 环境变量指定程序集搜索路径 [SECRETPATH\node_modules\@nodert-win10-au\windows.foundation\build\binding.vcxproj]</span><br><span class="line">SECRETPATH\node_modules\@nodert-win10-au\windows.foundation\opaquewrapper.cpp : fatal error C1107: 未能找到程序集“Windows.winmd”: 请使用 /AI 或通过设置 LIBPATH 环境变量指定程序集搜索路径 [SECRETPATH\node_modules\@nodert-win10-au\windows.foundation\build\binding.vcxproj]</span><br><span class="line">SECRETPATH\node_modules\@nodert-win10-au\windows.foundation\collectionsconverterutils.cpp : fatal error C1107: 未能找到程序集“Windows.winmd”: 请使用 /AI 或通过设置 LIBPATH 环境变量指定程序集搜索路径 [SECRETPATH\node_modules\@nodert-win10-au\windows.foundation\build\binding.vcxproj]</span><br><span class="line">gyp ERR! build error</span></pre></td></tr></tbody></table></figure>]]>
       </description>
       <author>Artin</author>
       <category domain="https://cat.ms/categories/Nodejs/">Nodejs</category>
@@ -359,7 +357,7 @@ end
       <title>在 Angular 网页中使用 UserScript</title>
       <link>https://cat.ms/posts/using-userscript-in-angular-page/</link>
       <description>
-        <![CDATA[<p>作为一个前端开发者（，偶尔会写点用户脚本<sup class="footnote-ref"><a href="#fn1" id="fnref1">[1]</a></sup>增强自己的浏览体验。</p>
+        <![CDATA[<p>作为一个前端开发者（，偶尔会写点用户脚本<sup class="footnote-ref"><a href="#fn1" id="fnref1">[1]</a></sup> 增强自己的浏览体验。</p>
 <p>对于传统服务端渲染的页面可以直接在页面上执行脚本达到自己的目的，但是对于现在的数据流驱动的前端开发框架来说，原来的那种做法行不通了，需要找到一个方式参与到页面的渲染中。</p>
 <p>so how to hack(actually: modify) an angular page?</p>]]>
       </description>
@@ -393,7 +391,7 @@ end
       <link>https://cat.ms/posts/mod-omencommandcenter-key/</link>
       <description>
         <![CDATA[<p>暗影精灵的键盘上有一个自带的 OEM 键，按了之后可以打开 OMEN Command Center, 一个可以对笔记本的性能，网络管理的工具。</p>
-<p>但是我对这个控制中心需求很小，所以我直接把软件卸载了(●´ω ｀ ●)。</p>
+<p>但是我对这个控制中心需求很小，所以我直接把软件卸载了 (●´ω ｀ ●)。</p>
 <p>所以，怎么去利用这个键呢？</p>
 <p>注意：该键是没有 keycode 的，也就是不被作为键盘的输入键。</p>]]>
       </description>
@@ -459,11 +457,11 @@ end
       <title>安装 Arch WSL 并配置</title>
       <link>https://cat.ms/posts/install-arch-wsl/</link>
       <description>
-        <![CDATA[<p>用 windows 写代码最想吐槽的就是 cmd 了！WSL 真的就是吾等救星。<br />
+        <![CDATA[<p>用 windows 写代码最想吐槽的就是 cmd 了！WSL 真的就是吾等救星。<br>
 之前使用的是商店里的 Ubuntu WSL ，没感觉到有啥不好的，然鹅试了 Arch WSL 以后，能体会到 Ubuntu WSL 的龟速…
 Arch WSL 真的是秒开哦~
 链接拿去：
-<a href="https://github.com/yuk7/ArchWSL"><img src="https://gh-card.dev/repos/yuk7/ArchWSL.svg" alt="yuk7/ArchWSL" /></a></p>]]>
+<a href="https://github.com/yuk7/ArchWSL"><img src="https://gh-card.dev/repos/yuk7/ArchWSL.svg" alt="yuk7/ArchWSL"></a></p>]]>
       </description>
       <author>Artin</author>
       <category domain="https://cat.ms/categories/WSL/">WSL</category>
@@ -562,8 +560,8 @@ Arch WSL 真的是秒开哦~
       <title>如何创建一个更好的 Hexo 使用体验</title>
       <link>https://cat.ms/posts/to-build-a-better-hexo/</link>
       <description>
-        <![CDATA[<p>我经常在 webide 更新博客，但这只限于有网络的情况下。想本地调试的话，在没网之前就需要把源文件同步到本地来。这个功能用 <code>git</code> 来实现会非常好。<br />
-大概的思路就是在博客的仓库创建一个分支来备份源文件。<br />
+        <![CDATA[<p>我经常在 webide 更新博客，但这只限于有网络的情况下。想本地调试的话，在没网之前就需要把源文件同步到本地来。这个功能用 <code>git</code> 来实现会非常好。<br>
+大概的思路就是在博客的仓库创建一个分支来备份源文件。<br>
 在部署网页之前可以先把源文件同步到备份分支，然后需要的时候本地拉取回来。</p>]]>
       </description>
       <author>Artin</author>
@@ -578,24 +576,24 @@ Arch WSL 真的是秒开哦~
       <title>使用 Coding 的动态 Pages 搭建 TT - RSS</title>
       <link>https://cat.ms/posts/coding-pages-tinytinyrss/</link>
       <description>
-        <![CDATA[<p>2019 年 2 月 17 日 16:20:57 更新：<br />
-已经失效了！！<br />
+        <![CDATA[<p>2019 年 2 月 17 日 16:20:57 更新：<br>
+已经失效了！！<br>
 已经失效了！！</p>
 <p>现在部署可以一键部署了，但是已经无法获取 rss 更新了。</p>
-<figure class="highlight plain"><table><tr><td class="gutter"><pre><span class="line">1</span></pre></td><td class="code"><pre><span class="line">failed to open stream: no suitable wrapper could be found</span></pre></td></tr></table></figure>
-<hr />
-<p>先说结论，不够好用，弃坑了，用国内的一览提供的 rss 服务。<br />
+<figure class="highlight plain"><table><tbody><tr><td class="gutter"><pre><span class="line">1</span></pre></td><td class="code"><pre><span class="line">failed to open stream: no suitable wrapper could be found</span></pre></td></tr></tbody></table></figure>
+<hr>
+<p>先说结论，不够好用，弃坑了，用国内的一览提供的 rss 服务。<br>
 多平台支持，和 inoreader 相比速度更快，而且对于目前我订阅的源来说并没有不可阅读的，而且在 inoreader 上看不了電腦玩物的图片（因为 refer 的问题），在一览上没问题的。</p>
 <h2 id="关于-ttrss">关于 ttrss<a class="header-anchor" href="#关于-ttrss"></a></h2>
-<p>因为很喜欢关注科技界的新闻，需要一个聚合来看新闻的软件。<br />
-说不上是 rss 重度使用者吧，但是还是每天必刷新闻的<br />
-用了各种新闻软件之后，发现 rss 才是正道，不会被推荐打扰，就订阅那么几个源。每天刷一刷。<br />
+<p>因为很喜欢关注科技界的新闻，需要一个聚合来看新闻的软件。<br>
+说不上是 rss 重度使用者吧，但是还是每天必刷新闻的<br>
+用了各种新闻软件之后，发现 rss 才是正道，不会被推荐打扰，就订阅那么几个源。每天刷一刷。<br>
 现在微信公众号几乎都不怎么看了，二者功能几乎重复哈哈哈哈哈</p>
-<p>ttrss 即为 tinytinyrss(<a href="https://tt-rss.org/">https://tt-rss.org/</a>)<br />
-可以自己控制的自定义项较多的 rss 服务，<br />
-多平台支持<br />
-android 上推荐 feedme，最新的 3.5.1 版本支持了 tinytinyrss，体验很好。<br />
-之前用 inoreader 的时候就用的 feedme，已通过 play 请开发者吃了个苹果哈哈哈哈哈，<br />
+<p>ttrss 即为 tinytinyrss (<a href="https://tt-rss.org/">https://tt-rss.org/</a>)<br>
+可以自己控制的自定义项较多的 rss 服务，<br>
+多平台支持<br>
+android 上推荐 feedme，最新的 3.5.1 版本支持了 tinytinyrss，体验很好。<br>
+之前用 inoreader 的时候就用的 feedme，已通过 play 请开发者吃了个苹果哈哈哈哈哈，<br>
 tinytinyrss 也就是在 php 环境下安装的，pc 上用浏览器打开就可以了。</p>]]>
       </description>
       <author>Artin</author>
@@ -647,7 +645,7 @@ tinytinyrss 也就是在 php 环境下安装的，pc 上用浏览器打开就可
       <title>为 yelee 主题加入腾讯分析</title>
       <link>https://cat.ms/posts/add-tencent-analytics-to-yelee/</link>
       <description>
-        <![CDATA[<p>hexo 的原生主题自带了谷歌分析,而谷歌分析在国内水土不服。琢磨琢磨，把 next 主题上的腾讯分析添加到了正在用的 yelee 主题上。顺带一提，腾讯分析真的是用过的最好用的站点统计软件。</p>]]>
+        <![CDATA[<p>hexo 的原生主题自带了谷歌分析, 而谷歌分析在国内水土不服。琢磨琢磨，把 next 主题上的腾讯分析添加到了正在用的 yelee 主题上。顺带一提，腾讯分析真的是用过的最好用的站点统计软件。</p>]]>
       </description>
       <author>Artin</author>
       <category domain="https://cat.ms/categories/Hexo/">Hexo</category>
@@ -662,7 +660,7 @@ tinytinyrss 也就是在 php 环境下安装的，pc 上用浏览器打开就可
       <title>使用在线 ide 和 pages 服务搭建一个免费的 Hexo 博客</title>
       <link>https://cat.ms/posts/use-hexo-with-webide/</link>
       <description>
-        <![CDATA[<p>一直有着想写一点东西的想法，想有个自己的博客。但是现在国内的知名博客服务（特指 CSXN）好多广告= =，最后在知乎发现了 Hexo 这么个东西。自己就能搭建一个国内访问快无广告自定义颇多的炫酷博客。</p>
+        <![CDATA[<p>一直有着想写一点东西的想法，想有个自己的博客。但是现在国内的知名博客服务（特指 CSXN）好多广告 = =，最后在知乎发现了 Hexo 这么个东西。自己就能搭建一个国内访问快无广告自定义颇多的炫酷博客。</p>
 <ul>
 <li><a href="https://hexo.io/"><code>Hexo</code></a> 是一个用 nodejs 编写的静态博客框架，可以将生成的静态博客网页托管在服务器上。</li>
 <li>国外的 <a href="https://github.com/"><code>github.com</code></a> 和国内的 <a href="https://coding.net/"><code>coding.net</code></a> 都提供免费的静态网页托管服务。</li>
@@ -675,7 +673,7 @@ tinytinyrss 也就是在 php 环境下安装的，pc 上用浏览器打开就可
 <li>有网络就可以更新博客，只需要一个浏览器。</li>
 <li>源文件在云端，可下载回本地。</li>
 <li>可实时预览 markdown 文件。</li>
-<li>完善的 linux 终端,有 root 权限。</li>
+<li>完善的 linux 终端, 有 root 权限。</li>
 </ol>
 <p>我在 c9 的 workspace：<a href="https://ide.c9.io/lengthmin/hexo/">https://ide.c9.io/lengthmin/hexo/</a></p>]]>
       </description>
