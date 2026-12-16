@@ -1,0 +1,221 @@
+<script>
+(function () {
+  function initModernToc() {
+    var postMain = document.querySelector('.main-inner.post');
+    var sourceNav = document.querySelector('.sidebar .post-toc:not(.placeholder-toc) > ol.nav');
+    if (!postMain || !sourceNav || !sourceNav.querySelector('.nav-item')) {
+      return;
+    }
+
+    document.body.classList.add('has-post-toc');
+
+    var existingTrigger = document.querySelector('.toc-mobile-trigger');
+    if (existingTrigger) {
+      return;
+    }
+
+    var sheetId = 'toc-bottom-sheet';
+    var titleId = 'toc-sheet-title';
+
+    var trigger = document.createElement('button');
+    trigger.type = 'button';
+    trigger.className = 'toc-mobile-trigger';
+    trigger.setAttribute('aria-expanded', 'false');
+    trigger.setAttribute('aria-controls', sheetId);
+    trigger.setAttribute('aria-label', '打开文章目录');
+    trigger.innerHTML =
+      '<svg class="toc-mobile-trigger-icon" width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">' +
+      '<path d="M2.5 4h11M2.5 8h8.5M2.5 12h10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>' +
+      '</svg>' +
+      '<span>目录</span>';
+
+    var backdrop = document.createElement('div');
+    backdrop.className = 'toc-sheet-backdrop';
+    backdrop.setAttribute('aria-hidden', 'true');
+
+    var sheet = document.createElement('div');
+    sheet.id = sheetId;
+    sheet.className = 'toc-sheet';
+    sheet.setAttribute('role', 'dialog');
+    sheet.setAttribute('aria-modal', 'true');
+    sheet.setAttribute('aria-labelledby', titleId);
+    sheet.setAttribute('aria-hidden', 'true');
+    sheet.setAttribute('tabindex', '-1');
+
+    var handle = document.createElement('div');
+    handle.className = 'toc-sheet-handle';
+    handle.setAttribute('aria-hidden', 'true');
+
+    var header = document.createElement('div');
+    header.className = 'toc-sheet-header';
+
+    var title = document.createElement('span');
+    title.id = titleId;
+    title.className = 'toc-sheet-title';
+    title.textContent = '目录';
+
+    var closeBtn = document.createElement('button');
+    closeBtn.type = 'button';
+    closeBtn.className = 'toc-sheet-close';
+    closeBtn.setAttribute('aria-label', '关闭目录');
+    closeBtn.innerHTML =
+      '<svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">' +
+      '<path d="M4 4l8 8M12 4l-8 8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>' +
+      '</svg>';
+
+    header.appendChild(title);
+    header.appendChild(closeBtn);
+
+    var body = document.createElement('nav');
+    body.className = 'toc-sheet-body';
+    body.setAttribute('aria-label', '文章目录');
+
+    var clonedNav = sourceNav.cloneNode(true);
+    clonedNav.classList.add('toc-sheet-list');
+    body.appendChild(clonedNav);
+
+    sheet.appendChild(handle);
+    sheet.appendChild(header);
+    sheet.appendChild(body);
+
+    document.body.appendChild(trigger);
+    document.body.appendChild(backdrop);
+    document.body.appendChild(sheet);
+
+    var isOpen = false;
+
+    function syncActiveState() {
+      var sourceItems = sourceNav.querySelectorAll('.nav-item');
+      var sheetItems = clonedNav.querySelectorAll('.nav-item');
+      var activeTarget = null;
+      for (var i = 0; i < sheetItems.length; i++) {
+        var src = sourceItems[i];
+        var dst = sheetItems[i];
+        if (!src || !dst) {
+          continue;
+        }
+        var isActive = src.classList.contains('active');
+        var isCurrent = src.classList.contains('active-current');
+        dst.classList.toggle('active', isActive);
+        dst.classList.toggle('active-current', isCurrent);
+        if (isCurrent) {
+          activeTarget = dst;
+        }
+      }
+      if (activeTarget) {
+        var link = activeTarget.querySelector(':scope > .nav-link') || activeTarget;
+        var bodyRect = body.getBoundingClientRect();
+        var linkRect = link.getBoundingClientRect();
+        var relativeTop = linkRect.top - bodyRect.top + body.scrollTop;
+        body.scrollTop = Math.max(0, relativeTop - body.clientHeight / 2 + link.offsetHeight / 2);
+      }
+    }
+
+    function openSheet() {
+      if (isOpen) {
+        return;
+      }
+      isOpen = true;
+      syncActiveState();
+      document.documentElement.classList.add('toc-sheet-open');
+      document.body.classList.add('toc-sheet-open');
+      trigger.setAttribute('aria-expanded', 'true');
+      backdrop.setAttribute('aria-hidden', 'false');
+      sheet.setAttribute('aria-hidden', 'false');
+      window.setTimeout(function () {
+        if (isOpen) {
+          closeBtn.focus({ preventScroll: true });
+        }
+      }, 60);
+    }
+
+    function closeSheet(restoreFocus) {
+      if (!isOpen) {
+        return;
+      }
+      isOpen = false;
+      document.documentElement.classList.remove('toc-sheet-open');
+      document.body.classList.remove('toc-sheet-open');
+      trigger.setAttribute('aria-expanded', 'false');
+      backdrop.setAttribute('aria-hidden', 'true');
+      sheet.setAttribute('aria-hidden', 'true');
+      if (restoreFocus) {
+        trigger.focus({ preventScroll: true });
+      }
+    }
+
+    function decodeFragment(href) {
+      var raw = href.charAt(0) === '#' ? href.slice(1) : href;
+      try {
+        return decodeURIComponent(raw);
+      } catch (e) {
+        try {
+          return decodeURI(raw);
+        } catch (e2) {
+          return raw;
+        }
+      }
+    }
+
+    trigger.addEventListener('click', function () {
+      if (isOpen) {
+        closeSheet(true);
+      } else {
+        openSheet();
+      }
+    });
+
+    backdrop.addEventListener('click', function () {
+      closeSheet(false);
+    });
+
+    closeBtn.addEventListener('click', function () {
+      closeSheet(true);
+    });
+
+    document.addEventListener('keydown', function (event) {
+      if (event.key === 'Escape' && isOpen) {
+        event.preventDefault();
+        closeSheet(true);
+      }
+    });
+
+    clonedNav.addEventListener('click', function (event) {
+      var link = event.target.closest('a.nav-link');
+      if (!link) {
+        return;
+      }
+      event.preventDefault();
+      var href = link.getAttribute('href') || '';
+      var targetId = decodeFragment(href);
+      var target = targetId ? document.getElementById(targetId) : null;
+      closeSheet(false);
+      if (target) {
+        var top = Math.max(0, target.getBoundingClientRect().top + window.scrollY - 20);
+        window.scrollTo({ top: top, behavior: 'smooth' });
+        if (window.history && window.history.pushState) {
+          window.history.pushState(null, document.title, link.href);
+        }
+      }
+    });
+
+    var desktopMq = window.matchMedia('(min-width: 1200px)');
+    function handleViewportChange(e) {
+      if (e.matches && isOpen) {
+        closeSheet(false);
+      }
+    }
+    if (desktopMq.addEventListener) {
+      desktopMq.addEventListener('change', handleViewportChange);
+    } else if (desktopMq.addListener) {
+      desktopMq.addListener(handleViewportChange);
+    }
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', initModernToc);
+  } else {
+    initModernToc();
+  }
+})();
+</script>

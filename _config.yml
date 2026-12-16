@@ -187,7 +187,7 @@ theme_config:
     # postMeta: data/post-meta.njk
     postBodyEnd: data/post-body-end.njk
     footer: data/footer.njk
-    # bodyEnd: data/body-end.njk
+    bodyEnd: data/body-end.njk
     variable: data/variables.styl
     # mixin: data/mixins.styl
     style: data/styles.styl
@@ -289,9 +289,9 @@ theme_config:
 
   toc:
     enable: true
-    number: true
-    wrap: false
-    expand_all: false
+    number: false
+    wrap: true
+    expand_all: true
     max_depth: 6
 
   excerpt_description: true
