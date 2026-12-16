@@ -1,0 +1,5 @@
+// Override NexT's random-color() mixin so compiled main.css is byte-for-byte
+// deterministic across builds and its content hash only changes on real CSS edits.
+random-color($min, $max) {
+  return floor(($min + $max) / 2);
+}
