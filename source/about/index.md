@@ -18,3 +18,9 @@ toc: false
 ---
 
 - [tools](/tools)
+
+<section id="friends" class="friends-section" aria-labelledby="friends-heading">
+  <h2 id="friends-heading" class="friends-heading">友链</h2>
+  <p class="friends-subtitle">那些年遇到的可爱的人</p>
+  {% friends %}
+</section>

@@ -234,11 +234,9 @@ theme_config:
   # External url should start with http:// or https://
   menu:
     home: / || fa fa-home
-    tags: /tags/ || fa fa-tags
-    categories: /categories/ || fa fa-th
+    索引: /tags/ || fa fa-tags
     archives: /archives/ || fas fa-archive
     about: /about/ || fa fa-user
-    友链: /friends/ || fa fa-link fa-fw
     #sitemap: /sitemap.xml || sitemap
     #commonweal: /404/ || heartbeat
 

@@ -212,10 +212,30 @@
     }
   }
 
-  if (document.readyState === 'loading') {
-    document.addEventListener('DOMContentLoaded', initModernToc);
-  } else {
+  function syncTaxonomyNavActive() {
+    var root = (window.CONFIG && window.CONFIG.root) || '/';
+    var catPrefix = root + 'categories/';
+    var tagPath = root + 'tags/';
+    if (window.location.pathname.indexOf(catPrefix) !== 0) {
+      return;
+    }
+    var links = document.querySelectorAll('.main-menu .menu-item a[href]');
+    for (var i = 0; i < links.length; i++) {
+      if (links[i].pathname === tagPath) {
+        links[i].classList.add('menu-item-active');
+      }
+    }
+  }
+
+  function onReady() {
     initModernToc();
+    window.setTimeout(syncTaxonomyNavActive, 0);
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', onReady);
+  } else {
+    onReady();
   }
 })();
 </script>
