@@ -166,103 +166,6 @@ ssh 密钥在 ~/.ssh/id_rsa.pub <br>
       </tags>
   </entry>
   <entry>
-    <title>来用用双拼吧</title>
-    <url>//posts/use-shuangpin/</url>
-    <content><![CDATA[<p>Hello everybody,long time no see.</p>
-<p>时隔数月，终于更了第二篇文章，现在我想介绍一种输入方法，不同于平时使用的全拼，叫双拼，双拼和全拼或五笔一样，是一种输入方法 。</p>
-<p>双拼是用「定义好的单字母」代替「较长的多字母韵母或声母」来进行输入的一种方法。</p>
-<p>比如说我想用拼音打「程序员」三个字，用全拼方案就要打 <code>cheng xv yuan</code>，而用小鹤双拼方案只需要打 <code>ig xu yr</code>，比全拼的效率高了不少。</p>
-<p>这篇文章只是介绍一下双拼入门，而我也只是个初级使用者，还有很多更高级的使用方法就靠你自己学了。</p>
-<p>文章后会给几个链接，搭配本文食用更佳。</p>
-<p>实际使用感受我只能说：比全拼打的快，比五笔学的快。</p>
-<span id="more"></span>
-<hr>
-<h2 id="概念">概念<a class="header-anchor" href="#概念"></a></h2>
-<p>先来一段百科上的：</p>
-<blockquote>
-<p>双拼是一种建立在拼音输入法基础上的输入方法，可视为全拼的一种改进，它通过将汉语拼音中每个含多个字母的声母或韵母各自映射到某个按键上，使得每个音都可以用最多两次按键打出，极大地提高了拼音输入法的输入速度。(此处说的只是拼音输入法…)</p>
-</blockquote>
-<p>第一次知道双拼是看了少数派的一篇文章 <a href="http://sspai.com/32809/">做少数派中的少数派：双拼输入快速入门</a>，里面推荐的是用<strong>小鹤双拼</strong>，就一直在用 (其实也就学习了这么一种…)。很多输入法都支持小鹤双拼的。</p>
-<h2 id="学习使我快乐">学习使我快乐<a class="header-anchor" href="#学习使我快乐"></a></h2>
-<p>学双拼要记得住每个键对应的声母和韵母，这有张小鹤的码表，同学你一定要记住它。<img data-src="https://i.cat.ms/posts/use-shuangpin/hejp.png" alt="键位图">
-当时想着能在空余时间练习一下。于是用草稿纸画了一张上面那个图，事实证明这招很有效，放在桌上慢慢打字练手感，这个表和小鹤双拼的口诀 已经是要学习的全部内容。一开始我也背了这个口诀，后来打熟练了就能记住键位了，口诀也忘了…：</p>
-<blockquote><p>&nbsp;<ruby>快<rt> Kuai</rt></ruby>&nbsp; &nbsp;<ruby>迎<rt> ing</rt></ruby>&nbsp; &nbsp;<ruby>两<rt> Liang</rt></ruby>&nbsp; &nbsp;<ruby>王<rt> uang</rt></ruby>&nbsp; &nbsp;<ruby>软<rt> Ruan</rt></ruby>&nbsp; &nbsp;<ruby>草<rt> Cao</rt></ruby>&nbsp; &nbsp;<ruby>走<rt> Zou</rt></ruby>&nbsp;， &nbsp;<ruby>特<rt> T</rt></ruby>&nbsp; &nbsp;<ruby>约<rt> ue</rt></ruby>&nbsp; &nbsp;<ruby>秋<rt> Qiu</rt></ruby>&nbsp; &nbsp;<ruby>云<rt> Yun</rt></ruby>&nbsp; &nbsp;<ruby>为<rt> Wei</rt></ruby>&nbsp; &nbsp;<ruby>见<rt> Jan</rt></ruby>&nbsp; &nbsp;<ruby>面<rt> Mian</rt></ruby>&nbsp;。</p>
-<p>&nbsp;<ruby>夏<rt> Xia</rt></ruby>&nbsp; &nbsp;<ruby>娃<rt> ua</rt></ruby>&nbsp; &nbsp;<ruby>怂<rt> Song</rt></ruby>&nbsp; &nbsp;<ruby>恿<rt> iong</rt></ruby>&nbsp; &nbsp;<ruby>书<rt> shU</rt></ruby>&nbsp; &nbsp;<ruby>痴<rt> chI</rt></ruby>&nbsp; &nbsp;<ruby>追<rt> zhVi</rt></ruby>&nbsp;， &nbsp;<ruby>更<rt> Geng</rt></ruby>&nbsp; &nbsp;<ruby>待<rt> Dai</rt></ruby>&nbsp; &nbsp;<ruby>滨<rt> Bin</rt></ruby>&nbsp; &nbsp;<ruby>鸟<rt> Niao</rt></ruby>&nbsp; &nbsp;<ruby>分<rt> Fen</rt></ruby>&nbsp; &nbsp;<ruby>撇<rt> Pie</rt></ruby>&nbsp; &nbsp;<ruby>航<rt> Hang</rt></ruby>&nbsp;？</p>
-</blockquote>
-<p>把这首小诗结合上面的键位图看一下，就能看懂了。比如说<code>Kuai ing</code>就是<code>K</code>这个键作韵母时对应两个韵母<code>uai</code>和<code>ing</code>。举个例子：</p>
-<ul>
-<li>我打 "快" 我要按的键是 "kk" <code>k</code> + <code>uai</code></li>
-<li>我打 "赢" 我要按的键是 "yk" <code>y</code> + <code>ing</code></li>
-</ul>
-<hr>
-<h2 id="练习">练习<a class="header-anchor" href="#练习"></a></h2>
-<p>先介绍个在线练习的网站：<strong>双拼在线练习 - <a href="http://typing.sjz.io">typing.sjz.io</a></strong>，请使用 pc 端浏览器进入。</p>
-<ul>
-<li>练习使用键盘： <a href="http://typing.sjz.io/#/keyboard/">http://typing.sjz.io/#/keyboard/</a></li>
-<li>练习打文章： <a href="http://typing.sjz.io/#/article/">http://typing.sjz.io/#/article/</a></li>
-</ul>
-<p>推荐先打打古诗词，因为很多诗词都押韵。打起来比较爽快。</p>
-<p>目前发现这个网站就是有些多音字的拼音处理的不好，标出来的不是正确的读音，练习的时候需要注意拼音。还有就是说 文章字数太多可能会卡。</p>
-<p>在下面可以下载到一个跟打器，可以本地练习打字的。</p>
-<h2 id="资源">资源<a class="header-anchor" href="#资源"></a></h2>
-<ul>
-<li><a href="http://flypy.com/">小鹤官网</a></li>
-<li><a href="http://tieba.baidu.com/f?kw=%E5%B0%8F%E9%B9%A4%E5%8F%8C%E6%8B%BC&amp;ie=utf-8">小鹤双拼贴吧</a></li>
-<li><a href="http://flypy.ys168.com/">小鹤官方资源网盘 (跟打器在飞扬版目录下的打字练习文件夹内)</a></li>
-</ul>
-<h2 id="一些链接">一些链接<a class="header-anchor" href="#一些链接"></a></h2>
-<p>这里再给出我参考的一部分网址，感谢：</p>
-<ul>
-<li>官方贴吧的<a href="http://tieba.baidu.com/p/4844692703">教程</a></li>
-<li>少数派的<a href="http://sspai.com/32809/">教程</a></li>
-<li><a href="http://baike.so.com/doc/5949140-6162080.html">360 百科</a></li>
-</ul>
-<hr>
-<p>OK，That’s all. 愿你能喜欢上双拼。</p>
-]]></content>
-      <categories>
-        <category>双拼</category>
-      </categories>
-      <tags>
-        <tag>双拼</tag>
-        <tag>效率</tag>
-      </tags>
-  </entry>
-  <entry>
-    <title>如何创建一个更好的 Hexo 使用体验</title>
-    <url>//posts/to-build-a-better-hexo/</url>
-    <content><![CDATA[<p>我经常在 webide 更新博客，但这只限于有网络的情况下。想本地调试的话，在没网之前就需要把源文件同步到本地来。这个功能用 <code>git</code> 来实现会非常好。<br>
-大概的思路就是在博客的仓库创建一个分支来备份源文件。<br>
-在部署网页之前可以先把源文件同步到备份分支，然后需要的时候本地拉取回来。</p>
-<span id="more"></span>
-<hr>
-<h2 id="备份到仓库">备份到仓库<a class="header-anchor" href="#备份到仓库"></a></h2>
-<p>你需要安装好 git。<br>
-首先，你要在博客根目录下添加远程仓库。</p>
-<figure class="highlight bash"><table><tbody><tr><td class="code"><pre><span class="line"><span style="color:#6A737D;--shiki-dark:#6A737D"># git remote add [shortname] [url]</span></span><br><span class="line"><span style="color:#6A737D;--shiki-dark:#6A737D"># [shortname] 设置仓库的名称</span></span><br><span class="line"><span style="color:#6A737D;--shiki-dark:#6A737D"># [url] 远程仓库的链接</span></span><br><span class="line"><span style="color:#6F42C1;--shiki-dark:#B392F0">git</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#032F62;--shiki-dark:#9ECBFF">remote</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#032F62;--shiki-dark:#9ECBFF">add</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#032F62;--shiki-dark:#9ECBFF">hexo</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#032F62;--shiki-dark:#9ECBFF">https://git.coding.net/Artin/Artin.git</span></span></pre></td></tr></tbody></table></figure>
-<p>然后创建一个新的分支：</p>
-<figure class="highlight bash"><table><tbody><tr><td class="code"><pre><span class="line"><span style="color:#6F42C1;--shiki-dark:#B392F0">git</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#032F62;--shiki-dark:#9ECBFF">branch</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#032F62;--shiki-dark:#9ECBFF">backup</span></span></pre></td></tr></tbody></table></figure>
-<p>切换到 backup 分支：</p>
-<figure class="highlight bash"><table><tbody><tr><td class="code"><pre><span class="line"><span style="color:#6F42C1;--shiki-dark:#B392F0">git</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#032F62;--shiki-dark:#9ECBFF">checkout</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#032F62;--shiki-dark:#9ECBFF">backup</span></span></pre></td></tr></tbody></table></figure>
-<p>然后在博客根目录下执行：</p>
-<figure class="highlight bash"><table><tbody><tr><td class="code"><pre><span class="line"><span style="color:#6F42C1;--shiki-dark:#B392F0">git</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#032F62;--shiki-dark:#9ECBFF">add</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#032F62;--shiki-dark:#9ECBFF">.</span></span><br><span class="line"><span style="color:#6F42C1;--shiki-dark:#B392F0">git</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#032F62;--shiki-dark:#9ECBFF">commit</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#005CC5;--shiki-dark:#79B8FF">-am</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#032F62;--shiki-dark:#9ECBFF">"update"</span></span><br><span class="line"><span style="color:#6F42C1;--shiki-dark:#B392F0">git</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#032F62;--shiki-dark:#9ECBFF">push</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#032F62;--shiki-dark:#9ECBFF">hexo</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#032F62;--shiki-dark:#9ECBFF">backup</span></span></pre></td></tr></tbody></table></figure>
-<p>你可以去看看 <a href="http://www.liaoxuefeng.com/wiki/0013739516305929606dd18361248578c67b8067c8c017b000">廖雪峰的 git 教程</a></p>
-<p>关于 push 主题失败的同学，把主题中的.git 给删掉就 ok 了，或者不推送主题。</p>
-<hr>
-<h2 id="更加便携的方法">更加便携的方法<a class="header-anchor" href="#更加便携的方法"></a></h2>
-<p>首先，在博客根目录创建一个 <code>git.sh</code>。在里面输入如下代码：</p>
-<figure class="highlight bash"><table><tbody><tr><td class="code"><pre><span class="line"><span style="color:#6A737D;--shiki-dark:#6A737D">#!/bin/bash/</span></span><br><span class="line"><span style="color:#6A737D;--shiki-dark:#6A737D"># 这里的路径是你的博客的路径</span></span><br><span class="line"><span style="color:#005CC5;--shiki-dark:#79B8FF">cd</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#032F62;--shiki-dark:#9ECBFF">/home/ubuntu/workspace/hexo/</span></span><br><span class="line"><span style="color:#005CC5;--shiki-dark:#79B8FF">echo</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#032F62;--shiki-dark:#9ECBFF">"执行 hexo clean"</span></span><br><span class="line"><span style="color:#6F42C1;--shiki-dark:#B392F0">hexo</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#032F62;--shiki-dark:#9ECBFF">clean</span></span><br><span class="line"><span style="color:#005CC5;--shiki-dark:#79B8FF">echo</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#032F62;--shiki-dark:#9ECBFF">"hexo clean 执行完毕"</span></span><br><span class="line"><span style="color:#005CC5;--shiki-dark:#79B8FF">echo</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#032F62;--shiki-dark:#9ECBFF">"推送源代码"</span></span><br><span class="line"><span style="color:#6F42C1;--shiki-dark:#B392F0">git</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#032F62;--shiki-dark:#9ECBFF">add</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#032F62;--shiki-dark:#9ECBFF">.</span></span><br><span class="line"><span style="color:#6F42C1;--shiki-dark:#B392F0">git</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#032F62;--shiki-dark:#9ECBFF">commit</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#005CC5;--shiki-dark:#79B8FF">-am</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#032F62;--shiki-dark:#9ECBFF">"update"</span></span><br><span class="line"><span style="color:#6F42C1;--shiki-dark:#B392F0">git</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#032F62;--shiki-dark:#9ECBFF">push</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#032F62;--shiki-dark:#9ECBFF">hexo</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#032F62;--shiki-dark:#9ECBFF">master</span></span><br><span class="line"><span style="color:#005CC5;--shiki-dark:#79B8FF">echo</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#032F62;--shiki-dark:#9ECBFF">"推送源代码 执行完毕"</span></span><br><span class="line"><span style="color:#005CC5;--shiki-dark:#79B8FF">echo</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#032F62;--shiki-dark:#9ECBFF">"执行 hexo g -d"</span></span><br><span class="line"><span style="color:#6F42C1;--shiki-dark:#B392F0">hexo</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#032F62;--shiki-dark:#9ECBFF">g</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#005CC5;--shiki-dark:#79B8FF">-d</span></span><br><span class="line"><span style="color:#005CC5;--shiki-dark:#79B8FF">echo</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#032F62;--shiki-dark:#9ECBFF">"hexo g -d 执行完毕"</span></span></pre></td></tr></tbody></table></figure>
-<p>以后想要更新博客，直接在博客根目录下输入:</p>
-<figure class="highlight bash"><table><tbody><tr><td class="code"><pre><span class="line"><span style="color:#6F42C1;--shiki-dark:#B392F0">sh</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#032F62;--shiki-dark:#9ECBFF">git.sh</span></span></pre></td></tr></tbody></table></figure>
-]]></content>
-      <categories>
-        <category>Hexo</category>
-      </categories>
-      <tags>
-        <tag>Hexo</tag>
-      </tags>
-  </entry>
-  <entry>
     <title>使用 Coding 的动态 Pages 搭建 TT - RSS</title>
     <url>//posts/coding-pages-tinytinyrss/</url>
     <content><![CDATA[<p>2019 年 2 月 17 日 16:20:57 更新：<br>
@@ -374,44 +277,100 @@ ssh 要先配置好 ssh 的权限。</p>
       </tags>
   </entry>
   <entry>
-    <title>Windows10 配置 OpenCV3.4.1 + Visual Studio</title>
-    <url>//posts/install-opencv-windows-vs/</url>
-    <content><![CDATA[<p>Windows 下安装 OpenCV 以及配环境的事情，对于 VS 来说一点都不麻烦，简单几步就可以在 VS 中使用 OpenCV 这个库。</p>
+    <title>来用用双拼吧</title>
+    <url>//posts/use-shuangpin/</url>
+    <content><![CDATA[<p>Hello everybody,long time no see.</p>
+<p>时隔数月，终于更了第二篇文章，现在我想介绍一种输入方法，不同于平时使用的全拼，叫双拼，双拼和全拼或五笔一样，是一种输入方法 。</p>
+<p>双拼是用「定义好的单字母」代替「较长的多字母韵母或声母」来进行输入的一种方法。</p>
+<p>比如说我想用拼音打「程序员」三个字，用全拼方案就要打 <code>cheng xv yuan</code>，而用小鹤双拼方案只需要打 <code>ig xu yr</code>，比全拼的效率高了不少。</p>
+<p>这篇文章只是介绍一下双拼入门，而我也只是个初级使用者，还有很多更高级的使用方法就靠你自己学了。</p>
+<p>文章后会给几个链接，搭配本文食用更佳。</p>
+<p>实际使用感受我只能说：比全拼打的快，比五笔学的快。</p>
 <span id="more"></span>
-<h2 id="下载-OpenCV">下载 OpenCV<a class="header-anchor" href="#下载-OpenCV"></a></h2>
-<p>OpenCV 的下载链接：<a href="https://opencv.org/releases.html">https://opencv.org/releases.html</a></p>
-<p>选择 Windows 版本的下载。</p>
-<p>下载下来是一个 <code>.exe</code> 格式的可执行文件，运行之后选择安装目录就可以。我选的是 <code>c:/opencv</code>，之后的教程都是有关这个目录的。</p>
-<h2 id="配置系统变量">配置系统变量<a class="header-anchor" href="#配置系统变量"></a></h2>
-<p>打开系统设置界面（可以在小娜上输入「系统设置」），小娜就会帮你打开高级系统设置，点击环境变量，在系统变量的 Path 一栏中新建两个：</p>
-<figure class="highlight plaintext"><table><tbody><tr><td class="code"><pre><span class="line">C:\opencv\build\bin</span><br><span class="line">C:\opencv\build\x64\vc14\bin</span></pre></td></tr></tbody></table></figure>
-<p>打开 VS，创建一个项目。</p>
-<p>属性页 -&gt; VC++ 目录 -&gt; 包含文件目录：</p>
+<hr>
+<h2 id="概念">概念<a class="header-anchor" href="#概念"></a></h2>
+<p>先来一段百科上的：</p>
+<blockquote>
+<p>双拼是一种建立在拼音输入法基础上的输入方法，可视为全拼的一种改进，它通过将汉语拼音中每个含多个字母的声母或韵母各自映射到某个按键上，使得每个音都可以用最多两次按键打出，极大地提高了拼音输入法的输入速度。(此处说的只是拼音输入法…)</p>
+</blockquote>
+<p>第一次知道双拼是看了少数派的一篇文章 <a href="http://sspai.com/32809/">做少数派中的少数派：双拼输入快速入门</a>，里面推荐的是用<strong>小鹤双拼</strong>，就一直在用 (其实也就学习了这么一种…)。很多输入法都支持小鹤双拼的。</p>
+<h2 id="学习使我快乐">学习使我快乐<a class="header-anchor" href="#学习使我快乐"></a></h2>
+<p>学双拼要记得住每个键对应的声母和韵母，这有张小鹤的码表，同学你一定要记住它。<img data-src="https://i.cat.ms/posts/use-shuangpin/hejp.png" alt="键位图">
+当时想着能在空余时间练习一下。于是用草稿纸画了一张上面那个图，事实证明这招很有效，放在桌上慢慢打字练手感，这个表和小鹤双拼的口诀 已经是要学习的全部内容。一开始我也背了这个口诀，后来打熟练了就能记住键位了，口诀也忘了…：</p>
+<blockquote><p>&nbsp;<ruby>快<rt> Kuai</rt></ruby>&nbsp; &nbsp;<ruby>迎<rt> ing</rt></ruby>&nbsp; &nbsp;<ruby>两<rt> Liang</rt></ruby>&nbsp; &nbsp;<ruby>王<rt> uang</rt></ruby>&nbsp; &nbsp;<ruby>软<rt> Ruan</rt></ruby>&nbsp; &nbsp;<ruby>草<rt> Cao</rt></ruby>&nbsp; &nbsp;<ruby>走<rt> Zou</rt></ruby>&nbsp;， &nbsp;<ruby>特<rt> T</rt></ruby>&nbsp; &nbsp;<ruby>约<rt> ue</rt></ruby>&nbsp; &nbsp;<ruby>秋<rt> Qiu</rt></ruby>&nbsp; &nbsp;<ruby>云<rt> Yun</rt></ruby>&nbsp; &nbsp;<ruby>为<rt> Wei</rt></ruby>&nbsp; &nbsp;<ruby>见<rt> Jan</rt></ruby>&nbsp; &nbsp;<ruby>面<rt> Mian</rt></ruby>&nbsp;。</p>
+<p>&nbsp;<ruby>夏<rt> Xia</rt></ruby>&nbsp; &nbsp;<ruby>娃<rt> ua</rt></ruby>&nbsp; &nbsp;<ruby>怂<rt> Song</rt></ruby>&nbsp; &nbsp;<ruby>恿<rt> iong</rt></ruby>&nbsp; &nbsp;<ruby>书<rt> shU</rt></ruby>&nbsp; &nbsp;<ruby>痴<rt> chI</rt></ruby>&nbsp; &nbsp;<ruby>追<rt> zhVi</rt></ruby>&nbsp;， &nbsp;<ruby>更<rt> Geng</rt></ruby>&nbsp; &nbsp;<ruby>待<rt> Dai</rt></ruby>&nbsp; &nbsp;<ruby>滨<rt> Bin</rt></ruby>&nbsp; &nbsp;<ruby>鸟<rt> Niao</rt></ruby>&nbsp; &nbsp;<ruby>分<rt> Fen</rt></ruby>&nbsp; &nbsp;<ruby>撇<rt> Pie</rt></ruby>&nbsp; &nbsp;<ruby>航<rt> Hang</rt></ruby>&nbsp;？</p>
+</blockquote>
+<p>把这首小诗结合上面的键位图看一下，就能看懂了。比如说<code>Kuai ing</code>就是<code>K</code>这个键作韵母时对应两个韵母<code>uai</code>和<code>ing</code>。举个例子：</p>
 <ul>
-<li>C:\opencv\build\include\</li>
-<li>C:\opencv\build\include\opencv2</li>
-<li>C:\opencv\build\include\opencv</li>
+<li>我打 "快" 我要按的键是 "kk" <code>k</code> + <code>uai</code></li>
+<li>我打 "赢" 我要按的键是 "yk" <code>y</code> + <code>ing</code></li>
 </ul>
-<p>库目录：</p>
+<hr>
+<h2 id="练习">练习<a class="header-anchor" href="#练习"></a></h2>
+<p>先介绍个在线练习的网站：<strong>双拼在线练习 - <a href="http://typing.sjz.io">typing.sjz.io</a></strong>，请使用 pc 端浏览器进入。</p>
 <ul>
-<li>C:\opencv\build\x64\vc14\lib</li>
+<li>练习使用键盘： <a href="http://typing.sjz.io/#/keyboard/">http://typing.sjz.io/#/keyboard/</a></li>
+<li>练习打文章： <a href="http://typing.sjz.io/#/article/">http://typing.sjz.io/#/article/</a></li>
 </ul>
-<p>链接器 -&gt; 输入 -&gt; 附加依赖项：</p>
+<p>推荐先打打古诗词，因为很多诗词都押韵。打起来比较爽快。</p>
+<p>目前发现这个网站就是有些多音字的拼音处理的不好，标出来的不是正确的读音，练习的时候需要注意拼音。还有就是说 文章字数太多可能会卡。</p>
+<p>在下面可以下载到一个跟打器，可以本地练习打字的。</p>
+<h2 id="资源">资源<a class="header-anchor" href="#资源"></a></h2>
 <ul>
-<li>opencv_world341d.lib</li>
+<li><a href="http://flypy.com/">小鹤官网</a></li>
+<li><a href="http://tieba.baidu.com/f?kw=%E5%B0%8F%E9%B9%A4%E5%8F%8C%E6%8B%BC&amp;ie=utf-8">小鹤双拼贴吧</a></li>
+<li><a href="http://flypy.ys168.com/">小鹤官方资源网盘 (跟打器在飞扬版目录下的打字练习文件夹内)</a></li>
 </ul>
-<p>如果是 release 的话就是把 d 去掉 opencv_world341.lib</p>
-<h2 id="测试">测试<a class="header-anchor" href="#测试"></a></h2>
-<p>测试一下</p>
-<figure class="highlight c"><table><tbody><tr><td class="code"><pre><span class="line"><span style="color:#D73A49;--shiki-dark:#F97583">#include</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#032F62;--shiki-dark:#9ECBFF">"cv.h"</span></span><br><span class="line"><span style="color:#D73A49;--shiki-dark:#F97583">#include</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#032F62;--shiki-dark:#9ECBFF">"highgui.h"</span></span><br><span class="line"></span><br><span class="line"><span style="color:#D73A49;--shiki-dark:#F97583">int</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#6F42C1;--shiki-dark:#B392F0">main</span><span style="color:#24292E;--shiki-dark:#E1E4E8">()</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">{</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">    </span><span style="color:#6F42C1;--shiki-dark:#B392F0">IplImage</span><span style="color:#D73A49;--shiki-dark:#F97583">*</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> src </span><span style="color:#D73A49;--shiki-dark:#F97583">=</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#6F42C1;--shiki-dark:#B392F0">cvLoadImage</span><span style="color:#24292E;--shiki-dark:#E1E4E8">(</span><span style="color:#032F62;--shiki-dark:#9ECBFF">"C:</span><span style="color:#005CC5;--shiki-dark:#79B8FF">\\</span><span style="color:#032F62;--shiki-dark:#9ECBFF">1.png"</span><span style="color:#24292E;--shiki-dark:#E1E4E8">);</span><span style="color:#6A737D;--shiki-dark:#6A737D">//此处的路径，一定是绝对路径，相对路径会报错的</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">    </span><span style="color:#6F42C1;--shiki-dark:#B392F0">cvNamedWindow</span><span style="color:#24292E;--shiki-dark:#E1E4E8">(</span><span style="color:#032F62;--shiki-dark:#9ECBFF">"showImage"</span><span style="color:#24292E;--shiki-dark:#E1E4E8">);</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">    </span><span style="color:#6F42C1;--shiki-dark:#B392F0">cvShowImage</span><span style="color:#24292E;--shiki-dark:#E1E4E8">(</span><span style="color:#032F62;--shiki-dark:#9ECBFF">"showImage"</span><span style="color:#24292E;--shiki-dark:#E1E4E8">, src);</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">    </span><span style="color:#6F42C1;--shiki-dark:#B392F0">cvWaitKey</span><span style="color:#24292E;--shiki-dark:#E1E4E8">(</span><span style="color:#005CC5;--shiki-dark:#79B8FF">0</span><span style="color:#24292E;--shiki-dark:#E1E4E8">);</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">    </span><span style="color:#6F42C1;--shiki-dark:#B392F0">cvReleaseImage</span><span style="color:#24292E;--shiki-dark:#E1E4E8">(</span><span style="color:#D73A49;--shiki-dark:#F97583">&amp;</span><span style="color:#24292E;--shiki-dark:#E1E4E8">src);</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">    </span><span style="color:#6F42C1;--shiki-dark:#B392F0">cvDestroyWindow</span><span style="color:#24292E;--shiki-dark:#E1E4E8">(</span><span style="color:#032F62;--shiki-dark:#9ECBFF">"showImage"</span><span style="color:#24292E;--shiki-dark:#E1E4E8">);</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">    </span><span style="color:#D73A49;--shiki-dark:#F97583">return</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#005CC5;--shiki-dark:#79B8FF">0</span><span style="color:#24292E;--shiki-dark:#E1E4E8">;</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">}</span></span></pre></td></tr></tbody></table></figure>
+<h2 id="一些链接">一些链接<a class="header-anchor" href="#一些链接"></a></h2>
+<p>这里再给出我参考的一部分网址，感谢：</p>
+<ul>
+<li>官方贴吧的<a href="http://tieba.baidu.com/p/4844692703">教程</a></li>
+<li>少数派的<a href="http://sspai.com/32809/">教程</a></li>
+<li><a href="http://baike.so.com/doc/5949140-6162080.html">360 百科</a></li>
+</ul>
+<hr>
+<p>OK，That’s all. 愿你能喜欢上双拼。</p>
 ]]></content>
       <categories>
-        <category>OpenCV</category>
+        <category>双拼</category>
       </categories>
       <tags>
-        <tag>OpenCV</tag>
-        <tag>C++</tag>
-        <tag>Visual Studio</tag>
+        <tag>双拼</tag>
+        <tag>效率</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>如何创建一个更好的 Hexo 使用体验</title>
+    <url>//posts/to-build-a-better-hexo/</url>
+    <content><![CDATA[<p>我经常在 webide 更新博客，但这只限于有网络的情况下。想本地调试的话，在没网之前就需要把源文件同步到本地来。这个功能用 <code>git</code> 来实现会非常好。<br>
+大概的思路就是在博客的仓库创建一个分支来备份源文件。<br>
+在部署网页之前可以先把源文件同步到备份分支，然后需要的时候本地拉取回来。</p>
+<span id="more"></span>
+<hr>
+<h2 id="备份到仓库">备份到仓库<a class="header-anchor" href="#备份到仓库"></a></h2>
+<p>你需要安装好 git。<br>
+首先，你要在博客根目录下添加远程仓库。</p>
+<figure class="highlight bash"><table><tbody><tr><td class="code"><pre><span class="line"><span style="color:#6A737D;--shiki-dark:#6A737D"># git remote add [shortname] [url]</span></span><br><span class="line"><span style="color:#6A737D;--shiki-dark:#6A737D"># [shortname] 设置仓库的名称</span></span><br><span class="line"><span style="color:#6A737D;--shiki-dark:#6A737D"># [url] 远程仓库的链接</span></span><br><span class="line"><span style="color:#6F42C1;--shiki-dark:#B392F0">git</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#032F62;--shiki-dark:#9ECBFF">remote</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#032F62;--shiki-dark:#9ECBFF">add</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#032F62;--shiki-dark:#9ECBFF">hexo</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#032F62;--shiki-dark:#9ECBFF">https://git.coding.net/Artin/Artin.git</span></span></pre></td></tr></tbody></table></figure>
+<p>然后创建一个新的分支：</p>
+<figure class="highlight bash"><table><tbody><tr><td class="code"><pre><span class="line"><span style="color:#6F42C1;--shiki-dark:#B392F0">git</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#032F62;--shiki-dark:#9ECBFF">branch</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#032F62;--shiki-dark:#9ECBFF">backup</span></span></pre></td></tr></tbody></table></figure>
+<p>切换到 backup 分支：</p>
+<figure class="highlight bash"><table><tbody><tr><td class="code"><pre><span class="line"><span style="color:#6F42C1;--shiki-dark:#B392F0">git</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#032F62;--shiki-dark:#9ECBFF">checkout</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#032F62;--shiki-dark:#9ECBFF">backup</span></span></pre></td></tr></tbody></table></figure>
+<p>然后在博客根目录下执行：</p>
+<figure class="highlight bash"><table><tbody><tr><td class="code"><pre><span class="line"><span style="color:#6F42C1;--shiki-dark:#B392F0">git</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#032F62;--shiki-dark:#9ECBFF">add</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#032F62;--shiki-dark:#9ECBFF">.</span></span><br><span class="line"><span style="color:#6F42C1;--shiki-dark:#B392F0">git</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#032F62;--shiki-dark:#9ECBFF">commit</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#005CC5;--shiki-dark:#79B8FF">-am</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#032F62;--shiki-dark:#9ECBFF">"update"</span></span><br><span class="line"><span style="color:#6F42C1;--shiki-dark:#B392F0">git</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#032F62;--shiki-dark:#9ECBFF">push</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#032F62;--shiki-dark:#9ECBFF">hexo</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#032F62;--shiki-dark:#9ECBFF">backup</span></span></pre></td></tr></tbody></table></figure>
+<p>你可以去看看 <a href="http://www.liaoxuefeng.com/wiki/0013739516305929606dd18361248578c67b8067c8c017b000">廖雪峰的 git 教程</a></p>
+<p>关于 push 主题失败的同学，把主题中的.git 给删掉就 ok 了，或者不推送主题。</p>
+<hr>
+<h2 id="更加便携的方法">更加便携的方法<a class="header-anchor" href="#更加便携的方法"></a></h2>
+<p>首先，在博客根目录创建一个 <code>git.sh</code>。在里面输入如下代码：</p>
+<figure class="highlight bash"><table><tbody><tr><td class="code"><pre><span class="line"><span style="color:#6A737D;--shiki-dark:#6A737D">#!/bin/bash/</span></span><br><span class="line"><span style="color:#6A737D;--shiki-dark:#6A737D"># 这里的路径是你的博客的路径</span></span><br><span class="line"><span style="color:#005CC5;--shiki-dark:#79B8FF">cd</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#032F62;--shiki-dark:#9ECBFF">/home/ubuntu/workspace/hexo/</span></span><br><span class="line"><span style="color:#005CC5;--shiki-dark:#79B8FF">echo</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#032F62;--shiki-dark:#9ECBFF">"执行 hexo clean"</span></span><br><span class="line"><span style="color:#6F42C1;--shiki-dark:#B392F0">hexo</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#032F62;--shiki-dark:#9ECBFF">clean</span></span><br><span class="line"><span style="color:#005CC5;--shiki-dark:#79B8FF">echo</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#032F62;--shiki-dark:#9ECBFF">"hexo clean 执行完毕"</span></span><br><span class="line"><span style="color:#005CC5;--shiki-dark:#79B8FF">echo</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#032F62;--shiki-dark:#9ECBFF">"推送源代码"</span></span><br><span class="line"><span style="color:#6F42C1;--shiki-dark:#B392F0">git</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#032F62;--shiki-dark:#9ECBFF">add</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#032F62;--shiki-dark:#9ECBFF">.</span></span><br><span class="line"><span style="color:#6F42C1;--shiki-dark:#B392F0">git</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#032F62;--shiki-dark:#9ECBFF">commit</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#005CC5;--shiki-dark:#79B8FF">-am</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#032F62;--shiki-dark:#9ECBFF">"update"</span></span><br><span class="line"><span style="color:#6F42C1;--shiki-dark:#B392F0">git</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#032F62;--shiki-dark:#9ECBFF">push</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#032F62;--shiki-dark:#9ECBFF">hexo</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#032F62;--shiki-dark:#9ECBFF">master</span></span><br><span class="line"><span style="color:#005CC5;--shiki-dark:#79B8FF">echo</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#032F62;--shiki-dark:#9ECBFF">"推送源代码 执行完毕"</span></span><br><span class="line"><span style="color:#005CC5;--shiki-dark:#79B8FF">echo</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#032F62;--shiki-dark:#9ECBFF">"执行 hexo g -d"</span></span><br><span class="line"><span style="color:#6F42C1;--shiki-dark:#B392F0">hexo</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#032F62;--shiki-dark:#9ECBFF">g</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#005CC5;--shiki-dark:#79B8FF">-d</span></span><br><span class="line"><span style="color:#005CC5;--shiki-dark:#79B8FF">echo</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#032F62;--shiki-dark:#9ECBFF">"hexo g -d 执行完毕"</span></span></pre></td></tr></tbody></table></figure>
+<p>以后想要更新博客，直接在博客根目录下输入:</p>
+<figure class="highlight bash"><table><tbody><tr><td class="code"><pre><span class="line"><span style="color:#6F42C1;--shiki-dark:#B392F0">sh</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#032F62;--shiki-dark:#9ECBFF">git.sh</span></span></pre></td></tr></tbody></table></figure>
+]]></content>
+      <categories>
+        <category>Hexo</category>
+      </categories>
+      <tags>
+        <tag>Hexo</tag>
       </tags>
   </entry>
   <entry>
@@ -513,58 +472,44 @@ ssh 要先配置好 ssh 的权限。</p>
       </tags>
   </entry>
   <entry>
-    <title>为什么我们需要配置环境变量</title>
-    <url>//posts/why-do-we-need-to-configure-environment-variables/</url>
-    <content><![CDATA[<p>之前学习 Java 的时候，感觉最难做的一件事情就是配置 jdk 的环境。那叫一个困难啊，Path、JAVA_HOME、CLASSPATH 印象深刻的很…（但是现在 JDK11 不用再配置 classpath 了，jre 和 jdk 合并了）。就在去年暑假，要 <a href="/posts/install-opencv-windows-vs/">配 OpenCV 的环境</a>，要调的东西还是比较多的，对环境配置的概念又加深了。</p>
-<p>现在懂的多了，配过的环境也多了，配过的平台也不算少。现在就想分享一下「关于我对配环境这件事情的感受」。</p>
-<p>那就以 Windows 来说说环境配置的问题，Linux 下的其实差不多。</p>
+    <title>Windows10 配置 OpenCV3.4.1 + Visual Studio</title>
+    <url>//posts/install-opencv-windows-vs/</url>
+    <content><![CDATA[<p>Windows 下安装 OpenCV 以及配环境的事情，对于 VS 来说一点都不麻烦，简单几步就可以在 VS 中使用 OpenCV 这个库。</p>
 <span id="more"></span>
-<h2 id="为什么需要环境变量">为什么需要环境变量<a class="header-anchor" href="#为什么需要环境变量"></a></h2>
-<p>我记得计算机网络的老师在给我们讲 ip / mac 地址的时候提过一个例子：</p>
-<p>** 问：** 你刚到这个班，班里都是新同学，你想找班里的小明同学该怎么办？<br>
-** 答：** 在班里喊一声小明。这当然可以，小明肯定会响应你。在网络上来说也是如此。但是，如果有一张座位表，上面有每个同学的座位信息，你想找到某个人是不是就很简单了。</p>
-<p>环境变量也是如此，也很适合这个例子。</p>
-<p>当用户在 cmd 中执行一个命令的时候，命令行的解释器就会去找你要执行的命令。那么是去哪里找可执行的命令呢？两个地方：</p>
+<h2 id="下载-OpenCV">下载 OpenCV<a class="header-anchor" href="#下载-OpenCV"></a></h2>
+<p>OpenCV 的下载链接：<a href="https://opencv.org/releases.html">https://opencv.org/releases.html</a></p>
+<p>选择 Windows 版本的下载。</p>
+<p>下载下来是一个 <code>.exe</code> 格式的可执行文件，运行之后选择安装目录就可以。我选的是 <code>c:/opencv</code>，之后的教程都是有关这个目录的。</p>
+<h2 id="配置系统变量">配置系统变量<a class="header-anchor" href="#配置系统变量"></a></h2>
+<p>打开系统设置界面（可以在小娜上输入「系统设置」），小娜就会帮你打开高级系统设置，点击环境变量，在系统变量的 Path 一栏中新建两个：</p>
+<figure class="highlight plaintext"><table><tbody><tr><td class="code"><pre><span class="line">C:\opencv\build\bin</span><br><span class="line">C:\opencv\build\x64\vc14\bin</span></pre></td></tr></tbody></table></figure>
+<p>打开 VS，创建一个项目。</p>
+<p>属性页 -&gt; VC++ 目录 -&gt; 包含文件目录：</p>
 <ul>
-<li>当前路径下的可执行文件</li>
-<li>环境变量 Path 中保存的路径下的可执行文件（包括系统变量和用户变量）</li>
+<li>C:\opencv\build\include\</li>
+<li>C:\opencv\build\include\opencv2</li>
+<li>C:\opencv\build\include\opencv</li>
 </ul>
-<h2 id="举个例子">举个例子<a class="header-anchor" href="#举个例子"></a></h2>
-<p>举个栗子：</p>
-<p><code>win + r</code> 大家都用过吧，经常用来快速运行某些程序，比如打开命令行窗口我们就会用到：</p>
-<p><img data-src="https://i.cat.ms/posts/why-do-we-need-to-configure-environment-variables/5ccafd6ee176b.png" alt="打开 cmd"></p>
-<p>那电脑是怎么知道 cmd 在哪儿的呢？</p>
-<p><img data-src="https://i.cat.ms/posts/why-do-we-need-to-configure-environment-variables/5ccafe08db5ec.png" alt="在Everything搜索cmd.exe"></p>
-<p>能看到 <code>cmd.exe</code> 是在 <code>C:\Windows\System32\</code>和 <code>C:\Windows\SysWOW64\</code> 这两个路径下都有的，那就是说，电脑是去这两个路径之一打开的 <code>cmd.exe</code>，那我们来看一下，系统环境变量里到底有没有这两个路径的其中一个呢？</p>
-<p>查看一下系统的环境变量中的 Path 是不是有这个路径：在小娜的输入框里输入 <code>path</code> 或者「环境」可以直接跳转到修改环境变量的地方，不行的话只能在计算机图标右键属性了。</p>
-<p><img data-src="https://i.cat.ms/posts/why-do-we-need-to-configure-environment-variables/5ccb0002c8879.png" alt="我的环境变量"></p>
-<p>可以发现有，验证了我们的想法~
-所以这个流程我们也弄清楚了：</p>
-<figure class="highlight plaintxt"><table><tbody><tr><td class="code"><pre><span class="line">你在运行窗口输入 cmd：</span><br><span class="line">    -&gt; 解释器去寻找这个文件：</span><br><span class="line">        -&gt; 先寻找当前路径下是否有</span><br><span class="line">        -&gt; 再寻找环境变量中的Path保存的路径是否有</span><br><span class="line">    -&gt; 没找到就报没找到</span></pre></td></tr></tbody></table></figure>
-<p>所以如果你没配置某个可执行文件到 Path 里，那你就得手动输入该文件的绝对路径才能打开了。</p>
-<h2 id="Path-外的其他字段">Path 外的其他字段<a class="header-anchor" href="#Path-外的其他字段"></a></h2>
-<p>其他的一些字段也是方便我们使用的，想用的时候使用 <code>%字段名%</code> 就能调用了。比如说我在系统设置里设置了 <code>CMDER_ROOT</code> 字段，将其赋值为<code>D:\0ArtinD\cmder</code>，这是一个路径。
-<img data-src="https://i.cat.ms/posts/why-do-we-need-to-configure-environment-variables/5ccb026a1dbfb.png" alt="设置 CMDER_ROOT"></p>
-<p>然后我想打开该路径，就可以使用该字段名啦：
-<img data-src="https://i.cat.ms/posts/why-do-we-need-to-configure-environment-variables/5ccb03181acf3.png" alt="Snipaste_2019-05-02_22-47-37"></p>
-<p>简单来说！就是编程中的变量名。定义一个常量，想用的时候可以使用。</p>
-<p>在 Windows CMD 中，我们可以使用 <code>%VAR%</code> 来使用一个变量。</p>
-<figure class="highlight bat"><table><tbody><tr><td class="code"><pre><span class="line"><span style="color:#D73A49;--shiki-dark:#F97583">set</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> VAR</span><span style="color:#D73A49;--shiki-dark:#F97583">=</span><span style="color:#24292E;--shiki-dark:#E1E4E8">hello</span></span><br><span class="line"><span style="color:#D73A49;--shiki-dark:#F97583">echo</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> %VAR%</span></span></pre></td></tr></tbody></table></figure>
-<p>在 Unix Bash (Linux, Mac, etc.) 中，我们可以使用 <code>$VAR</code> 来使用一个变量。</p>
-<figure class="highlight bash"><table><tbody><tr><td class="code"><pre><span class="line"><span style="color:#D73A49;--shiki-dark:#F97583">export</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> VAR</span><span style="color:#D73A49;--shiki-dark:#F97583">=</span><span style="color:#24292E;--shiki-dark:#E1E4E8">hello</span></span><br><span class="line"><span style="color:#005CC5;--shiki-dark:#79B8FF">echo</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> $VAR</span></span></pre></td></tr></tbody></table></figure>
-<p>在 PowerShell 中，我们可以使用 <code>$env:VAR</code> 来使用一个变量。</p>
-<figure class="highlight ps1"><table><tbody><tr><td class="code"><pre><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">$</span><span style="color:#005CC5;--shiki-dark:#79B8FF">env:</span><span style="color:#24292E;--shiki-dark:#E1E4E8">VAR </span><span style="color:#D73A49;--shiki-dark:#F97583">=</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#032F62;--shiki-dark:#9ECBFF">"hello"</span></span><br><span class="line"><span style="color:#005CC5;--shiki-dark:#79B8FF">Write-Output</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> $</span><span style="color:#005CC5;--shiki-dark:#79B8FF">env:</span><span style="color:#24292E;--shiki-dark:#E1E4E8">VAR</span></span></pre></td></tr></tbody></table></figure>
-<h2 id="用户变量和系统变量">用户变量和系统变量<a class="header-anchor" href="#用户变量和系统变量"></a></h2>
-<p>操作系统中有用户的概念。</p>
-<p>用户变量只对当前登录的用户生效。<br>
-系统变量对当前计算机的所有用户生效。</p>
+<p>库目录：</p>
+<ul>
+<li>C:\opencv\build\x64\vc14\lib</li>
+</ul>
+<p>链接器 -&gt; 输入 -&gt; 附加依赖项：</p>
+<ul>
+<li>opencv_world341d.lib</li>
+</ul>
+<p>如果是 release 的话就是把 d 去掉 opencv_world341.lib</p>
+<h2 id="测试">测试<a class="header-anchor" href="#测试"></a></h2>
+<p>测试一下</p>
+<figure class="highlight c"><table><tbody><tr><td class="code"><pre><span class="line"><span style="color:#D73A49;--shiki-dark:#F97583">#include</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#032F62;--shiki-dark:#9ECBFF">"cv.h"</span></span><br><span class="line"><span style="color:#D73A49;--shiki-dark:#F97583">#include</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#032F62;--shiki-dark:#9ECBFF">"highgui.h"</span></span><br><span class="line"></span><br><span class="line"><span style="color:#D73A49;--shiki-dark:#F97583">int</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#6F42C1;--shiki-dark:#B392F0">main</span><span style="color:#24292E;--shiki-dark:#E1E4E8">()</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">{</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">    </span><span style="color:#6F42C1;--shiki-dark:#B392F0">IplImage</span><span style="color:#D73A49;--shiki-dark:#F97583">*</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> src </span><span style="color:#D73A49;--shiki-dark:#F97583">=</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#6F42C1;--shiki-dark:#B392F0">cvLoadImage</span><span style="color:#24292E;--shiki-dark:#E1E4E8">(</span><span style="color:#032F62;--shiki-dark:#9ECBFF">"C:</span><span style="color:#005CC5;--shiki-dark:#79B8FF">\\</span><span style="color:#032F62;--shiki-dark:#9ECBFF">1.png"</span><span style="color:#24292E;--shiki-dark:#E1E4E8">);</span><span style="color:#6A737D;--shiki-dark:#6A737D">//此处的路径，一定是绝对路径，相对路径会报错的</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">    </span><span style="color:#6F42C1;--shiki-dark:#B392F0">cvNamedWindow</span><span style="color:#24292E;--shiki-dark:#E1E4E8">(</span><span style="color:#032F62;--shiki-dark:#9ECBFF">"showImage"</span><span style="color:#24292E;--shiki-dark:#E1E4E8">);</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">    </span><span style="color:#6F42C1;--shiki-dark:#B392F0">cvShowImage</span><span style="color:#24292E;--shiki-dark:#E1E4E8">(</span><span style="color:#032F62;--shiki-dark:#9ECBFF">"showImage"</span><span style="color:#24292E;--shiki-dark:#E1E4E8">, src);</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">    </span><span style="color:#6F42C1;--shiki-dark:#B392F0">cvWaitKey</span><span style="color:#24292E;--shiki-dark:#E1E4E8">(</span><span style="color:#005CC5;--shiki-dark:#79B8FF">0</span><span style="color:#24292E;--shiki-dark:#E1E4E8">);</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">    </span><span style="color:#6F42C1;--shiki-dark:#B392F0">cvReleaseImage</span><span style="color:#24292E;--shiki-dark:#E1E4E8">(</span><span style="color:#D73A49;--shiki-dark:#F97583">&amp;</span><span style="color:#24292E;--shiki-dark:#E1E4E8">src);</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">    </span><span style="color:#6F42C1;--shiki-dark:#B392F0">cvDestroyWindow</span><span style="color:#24292E;--shiki-dark:#E1E4E8">(</span><span style="color:#032F62;--shiki-dark:#9ECBFF">"showImage"</span><span style="color:#24292E;--shiki-dark:#E1E4E8">);</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">    </span><span style="color:#D73A49;--shiki-dark:#F97583">return</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#005CC5;--shiki-dark:#79B8FF">0</span><span style="color:#24292E;--shiki-dark:#E1E4E8">;</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">}</span></span></pre></td></tr></tbody></table></figure>
 ]]></content>
       <categories>
-        <category>思考</category>
+        <category>OpenCV</category>
       </categories>
       <tags>
-        <tag>Python</tag>
-        <tag>思考</tag>
+        <tag>OpenCV</tag>
+        <tag>C++</tag>
+        <tag>Visual Studio</tag>
       </tags>
   </entry>
   <entry>
@@ -652,6 +597,61 @@ L = less than</li>
       <tags>
         <tag>汇编</tag>
         <tag>复习</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>为什么我们需要配置环境变量</title>
+    <url>//posts/why-do-we-need-to-configure-environment-variables/</url>
+    <content><![CDATA[<p>之前学习 Java 的时候，感觉最难做的一件事情就是配置 jdk 的环境。那叫一个困难啊，Path、JAVA_HOME、CLASSPATH 印象深刻的很…（但是现在 JDK11 不用再配置 classpath 了，jre 和 jdk 合并了）。就在去年暑假，要 <a href="/posts/install-opencv-windows-vs/">配 OpenCV 的环境</a>，要调的东西还是比较多的，对环境配置的概念又加深了。</p>
+<p>现在懂的多了，配过的环境也多了，配过的平台也不算少。现在就想分享一下「关于我对配环境这件事情的感受」。</p>
+<p>那就以 Windows 来说说环境配置的问题，Linux 下的其实差不多。</p>
+<span id="more"></span>
+<h2 id="为什么需要环境变量">为什么需要环境变量<a class="header-anchor" href="#为什么需要环境变量"></a></h2>
+<p>我记得计算机网络的老师在给我们讲 ip / mac 地址的时候提过一个例子：</p>
+<p>** 问：** 你刚到这个班，班里都是新同学，你想找班里的小明同学该怎么办？<br>
+** 答：** 在班里喊一声小明。这当然可以，小明肯定会响应你。在网络上来说也是如此。但是，如果有一张座位表，上面有每个同学的座位信息，你想找到某个人是不是就很简单了。</p>
+<p>环境变量也是如此，也很适合这个例子。</p>
+<p>当用户在 cmd 中执行一个命令的时候，命令行的解释器就会去找你要执行的命令。那么是去哪里找可执行的命令呢？两个地方：</p>
+<ul>
+<li>当前路径下的可执行文件</li>
+<li>环境变量 Path 中保存的路径下的可执行文件（包括系统变量和用户变量）</li>
+</ul>
+<h2 id="举个例子">举个例子<a class="header-anchor" href="#举个例子"></a></h2>
+<p>举个栗子：</p>
+<p><code>win + r</code> 大家都用过吧，经常用来快速运行某些程序，比如打开命令行窗口我们就会用到：</p>
+<p><img data-src="https://i.cat.ms/posts/why-do-we-need-to-configure-environment-variables/5ccafd6ee176b.png" alt="打开 cmd"></p>
+<p>那电脑是怎么知道 cmd 在哪儿的呢？</p>
+<p><img data-src="https://i.cat.ms/posts/why-do-we-need-to-configure-environment-variables/5ccafe08db5ec.png" alt="在Everything搜索cmd.exe"></p>
+<p>能看到 <code>cmd.exe</code> 是在 <code>C:\Windows\System32\</code>和 <code>C:\Windows\SysWOW64\</code> 这两个路径下都有的，那就是说，电脑是去这两个路径之一打开的 <code>cmd.exe</code>，那我们来看一下，系统环境变量里到底有没有这两个路径的其中一个呢？</p>
+<p>查看一下系统的环境变量中的 Path 是不是有这个路径：在小娜的输入框里输入 <code>path</code> 或者「环境」可以直接跳转到修改环境变量的地方，不行的话只能在计算机图标右键属性了。</p>
+<p><img data-src="https://i.cat.ms/posts/why-do-we-need-to-configure-environment-variables/5ccb0002c8879.png" alt="我的环境变量"></p>
+<p>可以发现有，验证了我们的想法~
+所以这个流程我们也弄清楚了：</p>
+<figure class="highlight plaintxt"><table><tbody><tr><td class="code"><pre><span class="line">你在运行窗口输入 cmd：</span><br><span class="line">    -&gt; 解释器去寻找这个文件：</span><br><span class="line">        -&gt; 先寻找当前路径下是否有</span><br><span class="line">        -&gt; 再寻找环境变量中的Path保存的路径是否有</span><br><span class="line">    -&gt; 没找到就报没找到</span></pre></td></tr></tbody></table></figure>
+<p>所以如果你没配置某个可执行文件到 Path 里，那你就得手动输入该文件的绝对路径才能打开了。</p>
+<h2 id="Path-外的其他字段">Path 外的其他字段<a class="header-anchor" href="#Path-外的其他字段"></a></h2>
+<p>其他的一些字段也是方便我们使用的，想用的时候使用 <code>%字段名%</code> 就能调用了。比如说我在系统设置里设置了 <code>CMDER_ROOT</code> 字段，将其赋值为<code>D:\0ArtinD\cmder</code>，这是一个路径。
+<img data-src="https://i.cat.ms/posts/why-do-we-need-to-configure-environment-variables/5ccb026a1dbfb.png" alt="设置 CMDER_ROOT"></p>
+<p>然后我想打开该路径，就可以使用该字段名啦：
+<img data-src="https://i.cat.ms/posts/why-do-we-need-to-configure-environment-variables/5ccb03181acf3.png" alt="Snipaste_2019-05-02_22-47-37"></p>
+<p>简单来说！就是编程中的变量名。定义一个常量，想用的时候可以使用。</p>
+<p>在 Windows CMD 中，我们可以使用 <code>%VAR%</code> 来使用一个变量。</p>
+<figure class="highlight bat"><table><tbody><tr><td class="code"><pre><span class="line"><span style="color:#D73A49;--shiki-dark:#F97583">set</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> VAR</span><span style="color:#D73A49;--shiki-dark:#F97583">=</span><span style="color:#24292E;--shiki-dark:#E1E4E8">hello</span></span><br><span class="line"><span style="color:#D73A49;--shiki-dark:#F97583">echo</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> %VAR%</span></span></pre></td></tr></tbody></table></figure>
+<p>在 Unix Bash (Linux, Mac, etc.) 中，我们可以使用 <code>$VAR</code> 来使用一个变量。</p>
+<figure class="highlight bash"><table><tbody><tr><td class="code"><pre><span class="line"><span style="color:#D73A49;--shiki-dark:#F97583">export</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> VAR</span><span style="color:#D73A49;--shiki-dark:#F97583">=</span><span style="color:#24292E;--shiki-dark:#E1E4E8">hello</span></span><br><span class="line"><span style="color:#005CC5;--shiki-dark:#79B8FF">echo</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> $VAR</span></span></pre></td></tr></tbody></table></figure>
+<p>在 PowerShell 中，我们可以使用 <code>$env:VAR</code> 来使用一个变量。</p>
+<figure class="highlight ps1"><table><tbody><tr><td class="code"><pre><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">$</span><span style="color:#005CC5;--shiki-dark:#79B8FF">env:</span><span style="color:#24292E;--shiki-dark:#E1E4E8">VAR </span><span style="color:#D73A49;--shiki-dark:#F97583">=</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#032F62;--shiki-dark:#9ECBFF">"hello"</span></span><br><span class="line"><span style="color:#005CC5;--shiki-dark:#79B8FF">Write-Output</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> $</span><span style="color:#005CC5;--shiki-dark:#79B8FF">env:</span><span style="color:#24292E;--shiki-dark:#E1E4E8">VAR</span></span></pre></td></tr></tbody></table></figure>
+<h2 id="用户变量和系统变量">用户变量和系统变量<a class="header-anchor" href="#用户变量和系统变量"></a></h2>
+<p>操作系统中有用户的概念。</p>
+<p>用户变量只对当前登录的用户生效。<br>
+系统变量对当前计算机的所有用户生效。</p>
+]]></content>
+      <categories>
+        <category>思考</category>
+      </categories>
+      <tags>
+        <tag>Python</tag>
+        <tag>思考</tag>
       </tags>
   </entry>
   <entry>
@@ -842,122 +842,6 @@ Arch WSL 真的是秒开哦~
       </tags>
   </entry>
   <entry>
-    <title>2019 年末盘点</title>
-    <url>//posts/2019/</url>
-    <content><![CDATA[<p>2019 年结束了，还真是快啊…
-所以我做了啥呢？想到啥写点啥吧…</p>
-<span id="more"></span>
-<h2 id="沿着时间线说起">沿着时间线说起<a class="header-anchor" href="#沿着时间线说起"></a></h2>
-<p>去年跟老师提了一下，想做一个 QQ 机器人，能够提醒出成绩，提醒课表什么的。今年拿这个申请了一个项目，虽然只有 600 块… 但也是钱~</p>
-<p>使用了 nonebot 这个 QQ 机器人框架，写了一个 iswust_nonebot，直接放在了 github 上面，现在已经可以查课表了，其他功能暂时还没怎么写。</p>
-<p>机器人和获取课表的后端分离，所以又写了一个 iswust_backend，一个想做成 restful api 的基于 flask 的教务处接口，还没开源。</p>
-<p>然后由此也引出了其他几个 Python 项目，也都开源了：</p>
-<ul>
-<li>
-<p>auth_swust，模拟验证学校单点登录的网站，自动识别验证码，失败重试，对相关网站都做了解析 js 之类的。</p>
-</li>
-<li>
-<p>course2ics，课表生成日历，生成为一个 ics 格式的文件，然后可以传到谷歌日历 / Outlook 上。</p>
-</li>
-<li>
-<p>time_convert，中文时间转成计算机的时间格式。这个不能说算是自己写的项目啦，只是原项目不维护了，为了自己的需要只能修修重新打包了。</p>
-</li>
-</ul>
-<p>还有就是 <a href="http://acm.swust.edu.cn">OJ</a> 前端的日常维护吧，也缝缝补补敲敲打打了这么多行代码。</p>
-<p><img data-src="https://i.cat.ms/posts/2019-summary/image.png" alt="image.png"></p>
-<p>看的时候自己都吓到了，lines changed 35W 行。</p>
-<h3 id="其他的一些小事">其他的一些小事<a class="header-anchor" href="#其他的一些小事"></a></h3>
-<p>给 Ant Design 提了一个 Card 组件的 PR，被接受了~</p>
-<p>报名了 CCF - CSP，成绩出来惨不忍睹。</p>
-<p>开始认真学习 Python。</p>
-<h3 id="其他的一些小项目">其他的一些小项目<a class="header-anchor" href="#其他的一些小项目"></a></h3>
-<ul>
-<li>
-<p>数据结构的课程作业，React 写的俄罗斯方块。<a href="https://artin.coding.net/p/react-tetris/d/react-tetris/git">代码</a>，<a href="http://dxjvt9.coding-pages.com">预览</a></p>
-</li>
-<li>
-<p>数据可视化课的课程作业，餐饮数据可视化。<a href="https://artin.coding.net/p/data_visualization/d/data_visualization/git">代码及预览</a></p>
-</li>
-</ul>
-<p>今年在课堂上其实是写了非常多的代码的，除了上面这两个能预览的，还有 C/C++/算法分析/数据挖掘/搜索引擎/视觉检测/编译原理，都是今年一年学的。</p>
-<h2 id="今年最有成就感的事情是什么？">今年最有成就感的事情是什么？<a class="header-anchor" href="#今年最有成就感的事情是什么？"></a></h2>
-<p>应该是上半年的学习成绩吧，班级第一年级第三哦~ 虽然说有补修的成绩算是个 bug 了，但是还是很开心很开心。</p>
-<h2 id="看的书">看的书<a class="header-anchor" href="#看的书"></a></h2>
-<p>最有印象的一本就是 <em>Python tricks</em>，讲的很好，学到了很多东西。</p>
-<h2 id="看的剧">看的剧<a class="header-anchor" href="#看的剧"></a></h2>
-<p>今年貌似看了很多剧，但是现在要我说我啥也想不起来了几个了，破冰行动，暖暖的小时光，杨紫演的那个电竞的剧。今年很喜欢的女明星是刑菲，敲可爱的。</p>
-<h2 id="去哪了">去哪了<a class="header-anchor" href="#去哪了"></a></h2>
-<p>春节好像是在成都过的，暑假在学校过的。</p>
-<h2 id="总的来说">总的来说<a class="header-anchor" href="#总的来说"></a></h2>
-<p>感觉自己学了很多东西，其实啥也没学好。</p>
-]]></content>
-      <categories>
-        <category>年终总结</category>
-      </categories>
-  </entry>
-  <entry>
-    <title>React 项目中动态加载 Mathjax</title>
-    <url>//posts/use-mathjax-in-react/</url>
-    <content><![CDATA[<p>做一个 React 项目的时候，想在网页上渲染数学公式，不想用别人封装好的 React 组件，采用动态加载的方式直接渲染 DOM。</p>
-<p>Mathjax@3 做了很大的一个更新，使用方式也和 2.x 版本不同。</p>
-<span id="more"></span>
-<h2 id="React-动态加载-js">React 动态加载 js<a class="header-anchor" href="#React-动态加载-js"></a></h2>
-<p>首先需要知道的一件事就是如何动态加载 js，用 js 将一个新的 script 节点挂载到 dom 上即可。</p>
-<p>创建一个 dom 元素 <code>script</code>，设置 <code>src</code> 属性为要加载的链接，然后将节点添加到 body 元素内。</p>
-<p>封装成函数如下，只需要传入需要加载的 js 链接，然后使用 <code>.then</code> 方法进行后续操作。</p>
-<figure class="highlight typescript"><table><tbody><tr><td class="code"><pre><span class="line"><span style="color:#D73A49;--shiki-dark:#F97583">export</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#D73A49;--shiki-dark:#F97583">const</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#6F42C1;--shiki-dark:#B392F0">loadJS</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#D73A49;--shiki-dark:#F97583">=</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> (</span><span style="color:#E36209;--shiki-dark:#FFAB70">url</span><span style="color:#D73A49;--shiki-dark:#F97583">:</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#005CC5;--shiki-dark:#79B8FF">string</span><span style="color:#24292E;--shiki-dark:#E1E4E8">) </span><span style="color:#D73A49;--shiki-dark:#F97583">=&gt;</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">  </span><span style="color:#D73A49;--shiki-dark:#F97583">new</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#005CC5;--shiki-dark:#79B8FF">Promise</span><span style="color:#24292E;--shiki-dark:#E1E4E8">(</span><span style="color:#D73A49;--shiki-dark:#F97583">function</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> (</span><span style="color:#E36209;--shiki-dark:#FFAB70">resolve</span><span style="color:#24292E;--shiki-dark:#E1E4E8">, </span><span style="color:#E36209;--shiki-dark:#FFAB70">reject</span><span style="color:#24292E;--shiki-dark:#E1E4E8">) {</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">    </span><span style="color:#D73A49;--shiki-dark:#F97583">const</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#005CC5;--shiki-dark:#79B8FF">script</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#D73A49;--shiki-dark:#F97583">=</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> document.</span><span style="color:#6F42C1;--shiki-dark:#B392F0">createElement</span><span style="color:#24292E;--shiki-dark:#E1E4E8">(</span><span style="color:#032F62;--shiki-dark:#9ECBFF">'script'</span><span style="color:#24292E;--shiki-dark:#E1E4E8">);</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">    script.type </span><span style="color:#D73A49;--shiki-dark:#F97583">=</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#032F62;--shiki-dark:#9ECBFF">'text/javascript'</span><span style="color:#24292E;--shiki-dark:#E1E4E8">;</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">    script.src </span><span style="color:#D73A49;--shiki-dark:#F97583">=</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> url;</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">    document.body.</span><span style="color:#6F42C1;--shiki-dark:#B392F0">appendChild</span><span style="color:#24292E;--shiki-dark:#E1E4E8">(script);</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">    script.</span><span style="color:#6F42C1;--shiki-dark:#B392F0">onload</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#D73A49;--shiki-dark:#F97583">=</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#D73A49;--shiki-dark:#F97583">function</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> () {</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">      </span><span style="color:#6F42C1;--shiki-dark:#B392F0">resolve</span><span style="color:#24292E;--shiki-dark:#E1E4E8">(</span><span style="color:#032F62;--shiki-dark:#9ECBFF">`success: ${</span><span style="color:#24292E;--shiki-dark:#E1E4E8">url</span><span style="color:#032F62;--shiki-dark:#9ECBFF">}`</span><span style="color:#24292E;--shiki-dark:#E1E4E8">);</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">    };</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">    script.</span><span style="color:#6F42C1;--shiki-dark:#B392F0">onerror</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#D73A49;--shiki-dark:#F97583">=</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#D73A49;--shiki-dark:#F97583">function</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> () {</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">      </span><span style="color:#6F42C1;--shiki-dark:#B392F0">reject</span><span style="color:#24292E;--shiki-dark:#E1E4E8">(</span><span style="color:#6F42C1;--shiki-dark:#B392F0">Error</span><span style="color:#24292E;--shiki-dark:#E1E4E8">(</span><span style="color:#032F62;--shiki-dark:#9ECBFF">`${</span><span style="color:#24292E;--shiki-dark:#E1E4E8">url</span><span style="color:#032F62;--shiki-dark:#9ECBFF">} load error!`</span><span style="color:#24292E;--shiki-dark:#E1E4E8">));</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">    };</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">  });</span></span></pre></td></tr></tbody></table></figure>
-<p>在需要使用的地方：</p>
-<figure class="highlight ts"><table><tbody><tr><td class="code"><pre><span class="line"><span style="color:#6F42C1;--shiki-dark:#B392F0">loadJS</span><span style="color:#24292E;--shiki-dark:#E1E4E8">(url)</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">  .</span><span style="color:#6F42C1;--shiki-dark:#B392F0">then</span><span style="color:#24292E;--shiki-dark:#E1E4E8">(() </span><span style="color:#D73A49;--shiki-dark:#F97583">=&gt;</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> {</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">    </span><span style="color:#6A737D;--shiki-dark:#6A737D">// do something</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">  })</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">  .</span><span style="color:#6F42C1;--shiki-dark:#B392F0">catch</span><span style="color:#24292E;--shiki-dark:#E1E4E8">(() </span><span style="color:#D73A49;--shiki-dark:#F97583">=&gt;</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> {</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">    </span><span style="color:#6A737D;--shiki-dark:#6A737D">// do something</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">  });</span></span></pre></td></tr></tbody></table></figure>
-<h2 id="mathjax-2-x-版本">mathjax@2.x 版本<a class="header-anchor" href="#mathjax-2-x-版本"></a></h2>
-<p>先给出参考的官方链接，本文讲的可能不太清楚。</p>
-<ul>
-<li>Loading and Configuring MathJax
-<a href="https://docs.mathjax.org/en/v2.7-latest/configuration.html">https://docs.mathjax.org/en/v2.7-latest/configuration.html</a></li>
-<li>Loading MathJax Dynamically
-<a href="https://docs.mathjax.org/en/v2.7-latest/advanced/dynamic.html">https://docs.mathjax.org/en/v2.7-latest/advanced/dynamic.html</a></li>
-<li>Modifying Math on the Page
-<a href="https://docs.mathjax.org/en/v2.7-latest/advanced/typeset.html">https://docs.mathjax.org/en/v2.7-latest/advanced/typeset.html</a></li>
-</ul>
-<p>加载了 mathjax 之后，我们只要在合适的时机让 mathjax 渲染 dom 即可。</p>
-<p>举个例子：</p>
-<figure class="highlight ts"><table><tbody><tr><td class="code"><pre><span class="line"><span style="color:#6F42C1;--shiki-dark:#B392F0">componentDidMount</span><span style="color:#24292E;--shiki-dark:#E1E4E8">() {</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">  </span><span style="color:#D73A49;--shiki-dark:#F97583">const</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#005CC5;--shiki-dark:#79B8FF">mathjaxUrl</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#D73A49;--shiki-dark:#F97583">=</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#032F62;--shiki-dark:#9ECBFF">'https://cdn.bootcss.com/mathjax/2.7.4/MathJax.js?config=TeX-AMS_CHTML'</span><span style="color:#24292E;--shiki-dark:#E1E4E8">;</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">  </span><span style="color:#6F42C1;--shiki-dark:#B392F0">loadJS</span><span style="color:#24292E;--shiki-dark:#E1E4E8">(mathjaxUrl).</span><span style="color:#6F42C1;--shiki-dark:#B392F0">then</span><span style="color:#24292E;--shiki-dark:#E1E4E8">(() </span><span style="color:#D73A49;--shiki-dark:#F97583">=&gt;</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> {</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">    </span><span style="color:#005CC5;--shiki-dark:#79B8FF">this</span><span style="color:#24292E;--shiki-dark:#E1E4E8">.</span><span style="color:#6F42C1;--shiki-dark:#B392F0">showMathjax</span><span style="color:#24292E;--shiki-dark:#E1E4E8">();</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">  });</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">}</span></span><br><span class="line"></span><br><span class="line"><span style="color:#6F42C1;--shiki-dark:#B392F0">componentDidUpdate</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> () {</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">  </span><span style="color:#D73A49;--shiki-dark:#F97583">if</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> (</span><span style="color:#D73A49;--shiki-dark:#F97583">!</span><span style="color:#24292E;--shiki-dark:#E1E4E8">(window </span><span style="color:#D73A49;--shiki-dark:#F97583">as</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#005CC5;--shiki-dark:#79B8FF">any</span><span style="color:#24292E;--shiki-dark:#E1E4E8">).MathJax) {</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">    (window </span><span style="color:#D73A49;--shiki-dark:#F97583">as</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#005CC5;--shiki-dark:#79B8FF">any</span><span style="color:#24292E;--shiki-dark:#E1E4E8">).MathJax.Hub.</span><span style="color:#6F42C1;--shiki-dark:#B392F0">Queue</span><span style="color:#24292E;--shiki-dark:#E1E4E8">([</span><span style="color:#032F62;--shiki-dark:#9ECBFF">'Typeset'</span><span style="color:#24292E;--shiki-dark:#E1E4E8">, (window </span><span style="color:#D73A49;--shiki-dark:#F97583">as</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#005CC5;--shiki-dark:#79B8FF">any</span><span style="color:#24292E;--shiki-dark:#E1E4E8">).MathJax.Hub, ReactDOM.</span><span style="color:#6F42C1;--shiki-dark:#B392F0">findDOMNode</span><span style="color:#24292E;--shiki-dark:#E1E4E8">(</span><span style="color:#005CC5;--shiki-dark:#79B8FF">this</span><span style="color:#24292E;--shiki-dark:#E1E4E8">)]);</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">  }</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">}</span></span><br><span class="line"></span><br><span class="line"><span style="color:#6F42C1;--shiki-dark:#B392F0">showMathjax</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#D73A49;--shiki-dark:#F97583">=</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> () </span><span style="color:#D73A49;--shiki-dark:#F97583">=&gt;</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> {</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">  </span><span style="color:#D73A49;--shiki-dark:#F97583">if</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> ((window </span><span style="color:#D73A49;--shiki-dark:#F97583">as</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#005CC5;--shiki-dark:#79B8FF">any</span><span style="color:#24292E;--shiki-dark:#E1E4E8">).MathJax) {</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">    (window </span><span style="color:#D73A49;--shiki-dark:#F97583">as</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#005CC5;--shiki-dark:#79B8FF">any</span><span style="color:#24292E;--shiki-dark:#E1E4E8">).MathJax.Hub.</span><span style="color:#6F42C1;--shiki-dark:#B392F0">Config</span><span style="color:#24292E;--shiki-dark:#E1E4E8">({</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">      tex2jax: {</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">        inlineMath: [[</span><span style="color:#032F62;--shiki-dark:#9ECBFF">'$'</span><span style="color:#24292E;--shiki-dark:#E1E4E8">, </span><span style="color:#032F62;--shiki-dark:#9ECBFF">'$'</span><span style="color:#24292E;--shiki-dark:#E1E4E8">]],</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">        displayMath: [[</span><span style="color:#032F62;--shiki-dark:#9ECBFF">'$$'</span><span style="color:#24292E;--shiki-dark:#E1E4E8">, </span><span style="color:#032F62;--shiki-dark:#9ECBFF">'$$'</span><span style="color:#24292E;--shiki-dark:#E1E4E8">]],</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">        skipTags: [</span><span style="color:#032F62;--shiki-dark:#9ECBFF">'script'</span><span style="color:#24292E;--shiki-dark:#E1E4E8">, </span><span style="color:#032F62;--shiki-dark:#9ECBFF">'noscript'</span><span style="color:#24292E;--shiki-dark:#E1E4E8">, </span><span style="color:#032F62;--shiki-dark:#9ECBFF">'style'</span><span style="color:#24292E;--shiki-dark:#E1E4E8">, </span><span style="color:#032F62;--shiki-dark:#9ECBFF">'textarea'</span><span style="color:#24292E;--shiki-dark:#E1E4E8">, </span><span style="color:#032F62;--shiki-dark:#9ECBFF">'code'</span><span style="color:#24292E;--shiki-dark:#E1E4E8">, </span><span style="color:#032F62;--shiki-dark:#9ECBFF">'a'</span><span style="color:#24292E;--shiki-dark:#E1E4E8">],</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">      },</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">      CommonHTML: {</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">        scale: </span><span style="color:#005CC5;--shiki-dark:#79B8FF">120</span><span style="color:#24292E;--shiki-dark:#E1E4E8">,</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">        linebreaks: { automatic: </span><span style="color:#005CC5;--shiki-dark:#79B8FF">true</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> },</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">      },</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">      </span><span style="color:#032F62;--shiki-dark:#9ECBFF">'HTML-CSS'</span><span style="color:#24292E;--shiki-dark:#E1E4E8">: { linebreaks: { automatic: </span><span style="color:#005CC5;--shiki-dark:#79B8FF">true</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> } },</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">      SVG: { linebreaks: { automatic: </span><span style="color:#005CC5;--shiki-dark:#79B8FF">true</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> } },</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">      TeX: { noErrors: { disabled: </span><span style="color:#005CC5;--shiki-dark:#79B8FF">true</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> } },</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">    });</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">  } </span><span style="color:#D73A49;--shiki-dark:#F97583">else</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> {</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">    </span><span style="color:#6F42C1;--shiki-dark:#B392F0">setTimeout</span><span style="color:#24292E;--shiki-dark:#E1E4E8">(</span><span style="color:#005CC5;--shiki-dark:#79B8FF">this</span><span style="color:#24292E;--shiki-dark:#E1E4E8">.showMathjax, </span><span style="color:#005CC5;--shiki-dark:#79B8FF">1000</span><span style="color:#24292E;--shiki-dark:#E1E4E8">);</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">  }</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">};</span></span></pre></td></tr></tbody></table></figure>
-<p>2.x 的版本，我们要使用 <code>Mathjax.Hub.Config</code> 来配置，这几个配置看起来也很好懂，<code>tex2jax</code> 中设置了在什么字符包裹的时候渲染数学公式。</p>
-<p>设置了行内公式用 <code>$...$</code> 包裹，多行公式用 <code>$$...$$</code> 来包裹，对于什么什么标签内的则不渲染。<br>
-然后就是设置好几种模式下渲染的表现怎么样，上面我们加载的 js 时候后面有一个 query <code>?config=TeX-AMS_CHTML</code>，说明我们加载的是 CHTML 的配置，各种配置显示效果不同。参见 <a href="https://docs.mathjax.org/en/v2.7-latest/config-files.html">https://docs.mathjax.org/en/v2.7-latest/config-files.html</a></p>
-<p><code>Mathjax</code> 加载好之后就会渲染页面，但是对于单页面应用来说， <code>Mathjax</code> 并不会在页面 DOM 更新的时候重新渲染，我们需要使用 <code>MathJax.Hub.Queue(['Typeset', MathJax.Hub, ReactDOM.findDOMNode(this)]);</code> 来让 <code>Mathjax</code> 手动渲染 DOM。添加在 <code>componentDidUpdate</code> 中即可。</p>
-<h2 id="mathjax-3-版本">mathjax@3 版本<a class="header-anchor" href="#mathjax-3-版本"></a></h2>
-<p>同样给出官方文档链接：</p>
-<ul>
-<li>Configuring MathJax
-<a href="http://docs.mathjax.org/en/v3.0-latest/options/index.html">http://docs.mathjax.org/en/v3.0-latest/options/index.html</a></li>
-<li>MathJax in Dynamic Content
-<a href="http://docs.mathjax.org/en/v3.0-latest/advanced/typeset.html">http://docs.mathjax.org/en/v3.0-latest/advanced/typeset.html</a></li>
-</ul>
-<p>3 的版本 <code>Mathjax</code> 的加载，配置方式都有不同。</p>
-<blockquote>
-<p>Upgrading from v2 to v3: <a href="http://docs.mathjax.org/en/latest/upgrading/v2.html">http://docs.mathjax.org/en/latest/upgrading/v2.html</a></p>
-</blockquote>
-<p>加载时可以直接加载不同配置的 js，不需要再使用 <code>?config=xxx</code> 了，比如说加载 <code>https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js</code>。</p>
-<p><code>Mathjax.Hub</code> 方法被移除，现在设置配置只需要给 <code>window.Mathjax</code> 赋值一个配置对象即可。</p>
-<blockquote>
-<p>官方还提供一个一键转换配置的链接： <a href="https://mathjax.github.io/MathJax-demos-web/convert-configuration/convert-configuration.html">MathJax Configuration Converter</a></p>
-</blockquote>
-<p>还是给出我的配置：</p>
-<figure class="highlight ts"><table><tbody><tr><td class="code"><pre><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">(window </span><span style="color:#D73A49;--shiki-dark:#F97583">as</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#005CC5;--shiki-dark:#79B8FF">any</span><span style="color:#24292E;--shiki-dark:#E1E4E8">).MathJax </span><span style="color:#D73A49;--shiki-dark:#F97583">=</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> {</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">  tex: {</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">    inlineMath: [[</span><span style="color:#032F62;--shiki-dark:#9ECBFF">'$'</span><span style="color:#24292E;--shiki-dark:#E1E4E8">, </span><span style="color:#032F62;--shiki-dark:#9ECBFF">'$'</span><span style="color:#24292E;--shiki-dark:#E1E4E8">]],</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">    displayMath: [[</span><span style="color:#032F62;--shiki-dark:#9ECBFF">'$$'</span><span style="color:#24292E;--shiki-dark:#E1E4E8">, </span><span style="color:#032F62;--shiki-dark:#9ECBFF">'$$'</span><span style="color:#24292E;--shiki-dark:#E1E4E8">]],</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">  },</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">  options: {</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">    skipHtmlTags: [</span><span style="color:#032F62;--shiki-dark:#9ECBFF">'script'</span><span style="color:#24292E;--shiki-dark:#E1E4E8">, </span><span style="color:#032F62;--shiki-dark:#9ECBFF">'noscript'</span><span style="color:#24292E;--shiki-dark:#E1E4E8">, </span><span style="color:#032F62;--shiki-dark:#9ECBFF">'style'</span><span style="color:#24292E;--shiki-dark:#E1E4E8">, </span><span style="color:#032F62;--shiki-dark:#9ECBFF">'textarea'</span><span style="color:#24292E;--shiki-dark:#E1E4E8">, </span><span style="color:#032F62;--shiki-dark:#9ECBFF">'code'</span><span style="color:#24292E;--shiki-dark:#E1E4E8">, </span><span style="color:#032F62;--shiki-dark:#9ECBFF">'a'</span><span style="color:#24292E;--shiki-dark:#E1E4E8">],</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">  },</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">  chtml: {</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">    scale: </span><span style="color:#005CC5;--shiki-dark:#79B8FF">1.2</span><span style="color:#24292E;--shiki-dark:#E1E4E8">,</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">  },</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">  startup: {</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">    </span><span style="color:#6F42C1;--shiki-dark:#B392F0">ready</span><span style="color:#24292E;--shiki-dark:#E1E4E8">: () </span><span style="color:#D73A49;--shiki-dark:#F97583">=&gt;</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> {</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">      (window </span><span style="color:#D73A49;--shiki-dark:#F97583">as</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#005CC5;--shiki-dark:#79B8FF">any</span><span style="color:#24292E;--shiki-dark:#E1E4E8">).MathJax.startup.</span><span style="color:#6F42C1;--shiki-dark:#B392F0">defaultReady</span><span style="color:#24292E;--shiki-dark:#E1E4E8">();</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">      (window </span><span style="color:#D73A49;--shiki-dark:#F97583">as</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#005CC5;--shiki-dark:#79B8FF">any</span><span style="color:#24292E;--shiki-dark:#E1E4E8">).MathJax.startup.promise.</span><span style="color:#6F42C1;--shiki-dark:#B392F0">then</span><span style="color:#24292E;--shiki-dark:#E1E4E8">(() </span><span style="color:#D73A49;--shiki-dark:#F97583">=&gt;</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> {</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">        console.</span><span style="color:#6F42C1;--shiki-dark:#B392F0">log</span><span style="color:#24292E;--shiki-dark:#E1E4E8">(</span><span style="color:#032F62;--shiki-dark:#9ECBFF">'MathJax initial typesetting complete'</span><span style="color:#24292E;--shiki-dark:#E1E4E8">);</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">      });</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">    },</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">  },</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">};</span></span></pre></td></tr></tbody></table></figure>
-<p><code>Mathjax</code> 脚本加载好之后会读取 <code>window.Mathjax</code> 为配置并且替换为 <code>Mathjax</code> 对象，然后你就可以调用相关函数了。</p>
-<p><code>Mathjax</code> 初始化时会调用配置中的 <code>startup.ready</code> 方法，你可以在里面做一下提示或者其他配置。</p>
-<p>还是那个问题，<code>Mathjax</code> 在 DOM 更新时不会重新渲染，需要使用 <code>MathJax.typesetPromise()</code> 方法。也在 <code>componentDidUpdate</code> 中设置即可。</p>
-<figure class="highlight ts"><table><tbody><tr><td class="code"><pre><span class="line"><span style="color:#6F42C1;--shiki-dark:#B392F0">componentDidUpdate</span><span style="color:#24292E;--shiki-dark:#E1E4E8">() {</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">  </span><span style="color:#D73A49;--shiki-dark:#F97583">const</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#005CC5;--shiki-dark:#79B8FF">MathJax</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#D73A49;--shiki-dark:#F97583">=</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> (window </span><span style="color:#D73A49;--shiki-dark:#F97583">as</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#005CC5;--shiki-dark:#79B8FF">any</span><span style="color:#24292E;--shiki-dark:#E1E4E8">).MathJax;</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">  </span><span style="color:#D73A49;--shiki-dark:#F97583">if</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> (MathJax) {</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">    MathJax.typesetPromise </span><span style="color:#D73A49;--shiki-dark:#F97583">&amp;&amp;</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> MathJax.</span><span style="color:#6F42C1;--shiki-dark:#B392F0">typesetPromise</span><span style="color:#24292E;--shiki-dark:#E1E4E8">();</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">  }</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">}</span></span></pre></td></tr></tbody></table></figure>
-<p>这个方法是异步方法，还有一个相同功能的同步方法： <code>MathJax.typeset()</code>。</p>
-]]></content>
-      <categories>
-        <category>React</category>
-      </categories>
-      <tags>
-        <tag>Web</tag>
-      </tags>
-  </entry>
-  <entry>
     <title>WSL2 的一些网络访问问题</title>
     <url>//posts/wsl2-network-tricks/</url>
     <content><![CDATA[<p>快考完试了，这个学期一直在使用 WSL 在进行开发，无论是 Python/C/React 都是用 VSCode Remote WSL 进行开发的，体验非常好。</p>
@@ -1100,6 +984,60 @@ Netch 是一款 Windows 平台的开源游戏加速工具，Netch 可以实现�
       </tags>
   </entry>
   <entry>
+    <title>2019 年末盘点</title>
+    <url>//posts/2019/</url>
+    <content><![CDATA[<p>2019 年结束了，还真是快啊…
+所以我做了啥呢？想到啥写点啥吧…</p>
+<span id="more"></span>
+<h2 id="沿着时间线说起">沿着时间线说起<a class="header-anchor" href="#沿着时间线说起"></a></h2>
+<p>去年跟老师提了一下，想做一个 QQ 机器人，能够提醒出成绩，提醒课表什么的。今年拿这个申请了一个项目，虽然只有 600 块… 但也是钱~</p>
+<p>使用了 nonebot 这个 QQ 机器人框架，写了一个 iswust_nonebot，直接放在了 github 上面，现在已经可以查课表了，其他功能暂时还没怎么写。</p>
+<p>机器人和获取课表的后端分离，所以又写了一个 iswust_backend，一个想做成 restful api 的基于 flask 的教务处接口，还没开源。</p>
+<p>然后由此也引出了其他几个 Python 项目，也都开源了：</p>
+<ul>
+<li>
+<p>auth_swust，模拟验证学校单点登录的网站，自动识别验证码，失败重试，对相关网站都做了解析 js 之类的。</p>
+</li>
+<li>
+<p>course2ics，课表生成日历，生成为一个 ics 格式的文件，然后可以传到谷歌日历 / Outlook 上。</p>
+</li>
+<li>
+<p>time_convert，中文时间转成计算机的时间格式。这个不能说算是自己写的项目啦，只是原项目不维护了，为了自己的需要只能修修重新打包了。</p>
+</li>
+</ul>
+<p>还有就是 <a href="http://acm.swust.edu.cn">OJ</a> 前端的日常维护吧，也缝缝补补敲敲打打了这么多行代码。</p>
+<p><img data-src="https://i.cat.ms/posts/2019-summary/image.png" alt="image.png"></p>
+<p>看的时候自己都吓到了，lines changed 35W 行。</p>
+<h3 id="其他的一些小事">其他的一些小事<a class="header-anchor" href="#其他的一些小事"></a></h3>
+<p>给 Ant Design 提了一个 Card 组件的 PR，被接受了~</p>
+<p>报名了 CCF - CSP，成绩出来惨不忍睹。</p>
+<p>开始认真学习 Python。</p>
+<h3 id="其他的一些小项目">其他的一些小项目<a class="header-anchor" href="#其他的一些小项目"></a></h3>
+<ul>
+<li>
+<p>数据结构的课程作业，React 写的俄罗斯方块。<a href="https://artin.coding.net/p/react-tetris/d/react-tetris/git">代码</a>，<a href="http://dxjvt9.coding-pages.com">预览</a></p>
+</li>
+<li>
+<p>数据可视化课的课程作业，餐饮数据可视化。<a href="https://artin.coding.net/p/data_visualization/d/data_visualization/git">代码及预览</a></p>
+</li>
+</ul>
+<p>今年在课堂上其实是写了非常多的代码的，除了上面这两个能预览的，还有 C/C++/算法分析/数据挖掘/搜索引擎/视觉检测/编译原理，都是今年一年学的。</p>
+<h2 id="今年最有成就感的事情是什么？">今年最有成就感的事情是什么？<a class="header-anchor" href="#今年最有成就感的事情是什么？"></a></h2>
+<p>应该是上半年的学习成绩吧，班级第一年级第三哦~ 虽然说有补修的成绩算是个 bug 了，但是还是很开心很开心。</p>
+<h2 id="看的书">看的书<a class="header-anchor" href="#看的书"></a></h2>
+<p>最有印象的一本就是 <em>Python tricks</em>，讲的很好，学到了很多东西。</p>
+<h2 id="看的剧">看的剧<a class="header-anchor" href="#看的剧"></a></h2>
+<p>今年貌似看了很多剧，但是现在要我说我啥也想不起来了几个了，破冰行动，暖暖的小时光，杨紫演的那个电竞的剧。今年很喜欢的女明星是刑菲，敲可爱的。</p>
+<h2 id="去哪了">去哪了<a class="header-anchor" href="#去哪了"></a></h2>
+<p>春节好像是在成都过的，暑假在学校过的。</p>
+<h2 id="总的来说">总的来说<a class="header-anchor" href="#总的来说"></a></h2>
+<p>感觉自己学了很多东西，其实啥也没学好。</p>
+]]></content>
+      <categories>
+        <category>年终总结</category>
+      </categories>
+  </entry>
+  <entry>
     <title>暗影精灵修改 OMEN 键</title>
     <url>//posts/mod-omencommandcenter-key/</url>
     <content><![CDATA[<p>暗影精灵的键盘上有一个自带的 OEM 键，按了之后可以打开 OMEN Command Center, 一个可以对笔记本的性能，网络管理的工具。</p>
@@ -1195,6 +1133,68 @@ Netch 是一款 Windows 平台的开源游戏加速工具，Netch 可以实现�
       </tags>
   </entry>
   <entry>
+    <title>React 项目中动态加载 Mathjax</title>
+    <url>//posts/use-mathjax-in-react/</url>
+    <content><![CDATA[<p>做一个 React 项目的时候，想在网页上渲染数学公式，不想用别人封装好的 React 组件，采用动态加载的方式直接渲染 DOM。</p>
+<p>Mathjax@3 做了很大的一个更新，使用方式也和 2.x 版本不同。</p>
+<span id="more"></span>
+<h2 id="React-动态加载-js">React 动态加载 js<a class="header-anchor" href="#React-动态加载-js"></a></h2>
+<p>首先需要知道的一件事就是如何动态加载 js，用 js 将一个新的 script 节点挂载到 dom 上即可。</p>
+<p>创建一个 dom 元素 <code>script</code>，设置 <code>src</code> 属性为要加载的链接，然后将节点添加到 body 元素内。</p>
+<p>封装成函数如下，只需要传入需要加载的 js 链接，然后使用 <code>.then</code> 方法进行后续操作。</p>
+<figure class="highlight typescript"><table><tbody><tr><td class="code"><pre><span class="line"><span style="color:#D73A49;--shiki-dark:#F97583">export</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#D73A49;--shiki-dark:#F97583">const</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#6F42C1;--shiki-dark:#B392F0">loadJS</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#D73A49;--shiki-dark:#F97583">=</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> (</span><span style="color:#E36209;--shiki-dark:#FFAB70">url</span><span style="color:#D73A49;--shiki-dark:#F97583">:</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#005CC5;--shiki-dark:#79B8FF">string</span><span style="color:#24292E;--shiki-dark:#E1E4E8">) </span><span style="color:#D73A49;--shiki-dark:#F97583">=&gt;</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">  </span><span style="color:#D73A49;--shiki-dark:#F97583">new</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#005CC5;--shiki-dark:#79B8FF">Promise</span><span style="color:#24292E;--shiki-dark:#E1E4E8">(</span><span style="color:#D73A49;--shiki-dark:#F97583">function</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> (</span><span style="color:#E36209;--shiki-dark:#FFAB70">resolve</span><span style="color:#24292E;--shiki-dark:#E1E4E8">, </span><span style="color:#E36209;--shiki-dark:#FFAB70">reject</span><span style="color:#24292E;--shiki-dark:#E1E4E8">) {</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">    </span><span style="color:#D73A49;--shiki-dark:#F97583">const</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#005CC5;--shiki-dark:#79B8FF">script</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#D73A49;--shiki-dark:#F97583">=</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> document.</span><span style="color:#6F42C1;--shiki-dark:#B392F0">createElement</span><span style="color:#24292E;--shiki-dark:#E1E4E8">(</span><span style="color:#032F62;--shiki-dark:#9ECBFF">'script'</span><span style="color:#24292E;--shiki-dark:#E1E4E8">);</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">    script.type </span><span style="color:#D73A49;--shiki-dark:#F97583">=</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#032F62;--shiki-dark:#9ECBFF">'text/javascript'</span><span style="color:#24292E;--shiki-dark:#E1E4E8">;</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">    script.src </span><span style="color:#D73A49;--shiki-dark:#F97583">=</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> url;</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">    document.body.</span><span style="color:#6F42C1;--shiki-dark:#B392F0">appendChild</span><span style="color:#24292E;--shiki-dark:#E1E4E8">(script);</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">    script.</span><span style="color:#6F42C1;--shiki-dark:#B392F0">onload</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#D73A49;--shiki-dark:#F97583">=</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#D73A49;--shiki-dark:#F97583">function</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> () {</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">      </span><span style="color:#6F42C1;--shiki-dark:#B392F0">resolve</span><span style="color:#24292E;--shiki-dark:#E1E4E8">(</span><span style="color:#032F62;--shiki-dark:#9ECBFF">`success: ${</span><span style="color:#24292E;--shiki-dark:#E1E4E8">url</span><span style="color:#032F62;--shiki-dark:#9ECBFF">}`</span><span style="color:#24292E;--shiki-dark:#E1E4E8">);</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">    };</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">    script.</span><span style="color:#6F42C1;--shiki-dark:#B392F0">onerror</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#D73A49;--shiki-dark:#F97583">=</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#D73A49;--shiki-dark:#F97583">function</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> () {</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">      </span><span style="color:#6F42C1;--shiki-dark:#B392F0">reject</span><span style="color:#24292E;--shiki-dark:#E1E4E8">(</span><span style="color:#6F42C1;--shiki-dark:#B392F0">Error</span><span style="color:#24292E;--shiki-dark:#E1E4E8">(</span><span style="color:#032F62;--shiki-dark:#9ECBFF">`${</span><span style="color:#24292E;--shiki-dark:#E1E4E8">url</span><span style="color:#032F62;--shiki-dark:#9ECBFF">} load error!`</span><span style="color:#24292E;--shiki-dark:#E1E4E8">));</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">    };</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">  });</span></span></pre></td></tr></tbody></table></figure>
+<p>在需要使用的地方：</p>
+<figure class="highlight ts"><table><tbody><tr><td class="code"><pre><span class="line"><span style="color:#6F42C1;--shiki-dark:#B392F0">loadJS</span><span style="color:#24292E;--shiki-dark:#E1E4E8">(url)</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">  .</span><span style="color:#6F42C1;--shiki-dark:#B392F0">then</span><span style="color:#24292E;--shiki-dark:#E1E4E8">(() </span><span style="color:#D73A49;--shiki-dark:#F97583">=&gt;</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> {</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">    </span><span style="color:#6A737D;--shiki-dark:#6A737D">// do something</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">  })</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">  .</span><span style="color:#6F42C1;--shiki-dark:#B392F0">catch</span><span style="color:#24292E;--shiki-dark:#E1E4E8">(() </span><span style="color:#D73A49;--shiki-dark:#F97583">=&gt;</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> {</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">    </span><span style="color:#6A737D;--shiki-dark:#6A737D">// do something</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">  });</span></span></pre></td></tr></tbody></table></figure>
+<h2 id="mathjax-2-x-版本">mathjax@2.x 版本<a class="header-anchor" href="#mathjax-2-x-版本"></a></h2>
+<p>先给出参考的官方链接，本文讲的可能不太清楚。</p>
+<ul>
+<li>Loading and Configuring MathJax
+<a href="https://docs.mathjax.org/en/v2.7-latest/configuration.html">https://docs.mathjax.org/en/v2.7-latest/configuration.html</a></li>
+<li>Loading MathJax Dynamically
+<a href="https://docs.mathjax.org/en/v2.7-latest/advanced/dynamic.html">https://docs.mathjax.org/en/v2.7-latest/advanced/dynamic.html</a></li>
+<li>Modifying Math on the Page
+<a href="https://docs.mathjax.org/en/v2.7-latest/advanced/typeset.html">https://docs.mathjax.org/en/v2.7-latest/advanced/typeset.html</a></li>
+</ul>
+<p>加载了 mathjax 之后，我们只要在合适的时机让 mathjax 渲染 dom 即可。</p>
+<p>举个例子：</p>
+<figure class="highlight ts"><table><tbody><tr><td class="code"><pre><span class="line"><span style="color:#6F42C1;--shiki-dark:#B392F0">componentDidMount</span><span style="color:#24292E;--shiki-dark:#E1E4E8">() {</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">  </span><span style="color:#D73A49;--shiki-dark:#F97583">const</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#005CC5;--shiki-dark:#79B8FF">mathjaxUrl</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#D73A49;--shiki-dark:#F97583">=</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#032F62;--shiki-dark:#9ECBFF">'https://cdn.bootcss.com/mathjax/2.7.4/MathJax.js?config=TeX-AMS_CHTML'</span><span style="color:#24292E;--shiki-dark:#E1E4E8">;</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">  </span><span style="color:#6F42C1;--shiki-dark:#B392F0">loadJS</span><span style="color:#24292E;--shiki-dark:#E1E4E8">(mathjaxUrl).</span><span style="color:#6F42C1;--shiki-dark:#B392F0">then</span><span style="color:#24292E;--shiki-dark:#E1E4E8">(() </span><span style="color:#D73A49;--shiki-dark:#F97583">=&gt;</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> {</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">    </span><span style="color:#005CC5;--shiki-dark:#79B8FF">this</span><span style="color:#24292E;--shiki-dark:#E1E4E8">.</span><span style="color:#6F42C1;--shiki-dark:#B392F0">showMathjax</span><span style="color:#24292E;--shiki-dark:#E1E4E8">();</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">  });</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">}</span></span><br><span class="line"></span><br><span class="line"><span style="color:#6F42C1;--shiki-dark:#B392F0">componentDidUpdate</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> () {</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">  </span><span style="color:#D73A49;--shiki-dark:#F97583">if</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> (</span><span style="color:#D73A49;--shiki-dark:#F97583">!</span><span style="color:#24292E;--shiki-dark:#E1E4E8">(window </span><span style="color:#D73A49;--shiki-dark:#F97583">as</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#005CC5;--shiki-dark:#79B8FF">any</span><span style="color:#24292E;--shiki-dark:#E1E4E8">).MathJax) {</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">    (window </span><span style="color:#D73A49;--shiki-dark:#F97583">as</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#005CC5;--shiki-dark:#79B8FF">any</span><span style="color:#24292E;--shiki-dark:#E1E4E8">).MathJax.Hub.</span><span style="color:#6F42C1;--shiki-dark:#B392F0">Queue</span><span style="color:#24292E;--shiki-dark:#E1E4E8">([</span><span style="color:#032F62;--shiki-dark:#9ECBFF">'Typeset'</span><span style="color:#24292E;--shiki-dark:#E1E4E8">, (window </span><span style="color:#D73A49;--shiki-dark:#F97583">as</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#005CC5;--shiki-dark:#79B8FF">any</span><span style="color:#24292E;--shiki-dark:#E1E4E8">).MathJax.Hub, ReactDOM.</span><span style="color:#6F42C1;--shiki-dark:#B392F0">findDOMNode</span><span style="color:#24292E;--shiki-dark:#E1E4E8">(</span><span style="color:#005CC5;--shiki-dark:#79B8FF">this</span><span style="color:#24292E;--shiki-dark:#E1E4E8">)]);</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">  }</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">}</span></span><br><span class="line"></span><br><span class="line"><span style="color:#6F42C1;--shiki-dark:#B392F0">showMathjax</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#D73A49;--shiki-dark:#F97583">=</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> () </span><span style="color:#D73A49;--shiki-dark:#F97583">=&gt;</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> {</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">  </span><span style="color:#D73A49;--shiki-dark:#F97583">if</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> ((window </span><span style="color:#D73A49;--shiki-dark:#F97583">as</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#005CC5;--shiki-dark:#79B8FF">any</span><span style="color:#24292E;--shiki-dark:#E1E4E8">).MathJax) {</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">    (window </span><span style="color:#D73A49;--shiki-dark:#F97583">as</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#005CC5;--shiki-dark:#79B8FF">any</span><span style="color:#24292E;--shiki-dark:#E1E4E8">).MathJax.Hub.</span><span style="color:#6F42C1;--shiki-dark:#B392F0">Config</span><span style="color:#24292E;--shiki-dark:#E1E4E8">({</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">      tex2jax: {</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">        inlineMath: [[</span><span style="color:#032F62;--shiki-dark:#9ECBFF">'$'</span><span style="color:#24292E;--shiki-dark:#E1E4E8">, </span><span style="color:#032F62;--shiki-dark:#9ECBFF">'$'</span><span style="color:#24292E;--shiki-dark:#E1E4E8">]],</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">        displayMath: [[</span><span style="color:#032F62;--shiki-dark:#9ECBFF">'$$'</span><span style="color:#24292E;--shiki-dark:#E1E4E8">, </span><span style="color:#032F62;--shiki-dark:#9ECBFF">'$$'</span><span style="color:#24292E;--shiki-dark:#E1E4E8">]],</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">        skipTags: [</span><span style="color:#032F62;--shiki-dark:#9ECBFF">'script'</span><span style="color:#24292E;--shiki-dark:#E1E4E8">, </span><span style="color:#032F62;--shiki-dark:#9ECBFF">'noscript'</span><span style="color:#24292E;--shiki-dark:#E1E4E8">, </span><span style="color:#032F62;--shiki-dark:#9ECBFF">'style'</span><span style="color:#24292E;--shiki-dark:#E1E4E8">, </span><span style="color:#032F62;--shiki-dark:#9ECBFF">'textarea'</span><span style="color:#24292E;--shiki-dark:#E1E4E8">, </span><span style="color:#032F62;--shiki-dark:#9ECBFF">'code'</span><span style="color:#24292E;--shiki-dark:#E1E4E8">, </span><span style="color:#032F62;--shiki-dark:#9ECBFF">'a'</span><span style="color:#24292E;--shiki-dark:#E1E4E8">],</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">      },</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">      CommonHTML: {</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">        scale: </span><span style="color:#005CC5;--shiki-dark:#79B8FF">120</span><span style="color:#24292E;--shiki-dark:#E1E4E8">,</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">        linebreaks: { automatic: </span><span style="color:#005CC5;--shiki-dark:#79B8FF">true</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> },</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">      },</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">      </span><span style="color:#032F62;--shiki-dark:#9ECBFF">'HTML-CSS'</span><span style="color:#24292E;--shiki-dark:#E1E4E8">: { linebreaks: { automatic: </span><span style="color:#005CC5;--shiki-dark:#79B8FF">true</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> } },</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">      SVG: { linebreaks: { automatic: </span><span style="color:#005CC5;--shiki-dark:#79B8FF">true</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> } },</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">      TeX: { noErrors: { disabled: </span><span style="color:#005CC5;--shiki-dark:#79B8FF">true</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> } },</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">    });</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">  } </span><span style="color:#D73A49;--shiki-dark:#F97583">else</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> {</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">    </span><span style="color:#6F42C1;--shiki-dark:#B392F0">setTimeout</span><span style="color:#24292E;--shiki-dark:#E1E4E8">(</span><span style="color:#005CC5;--shiki-dark:#79B8FF">this</span><span style="color:#24292E;--shiki-dark:#E1E4E8">.showMathjax, </span><span style="color:#005CC5;--shiki-dark:#79B8FF">1000</span><span style="color:#24292E;--shiki-dark:#E1E4E8">);</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">  }</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">};</span></span></pre></td></tr></tbody></table></figure>
+<p>2.x 的版本，我们要使用 <code>Mathjax.Hub.Config</code> 来配置，这几个配置看起来也很好懂，<code>tex2jax</code> 中设置了在什么字符包裹的时候渲染数学公式。</p>
+<p>设置了行内公式用 <code>$...$</code> 包裹，多行公式用 <code>$$...$$</code> 来包裹，对于什么什么标签内的则不渲染。<br>
+然后就是设置好几种模式下渲染的表现怎么样，上面我们加载的 js 时候后面有一个 query <code>?config=TeX-AMS_CHTML</code>，说明我们加载的是 CHTML 的配置，各种配置显示效果不同。参见 <a href="https://docs.mathjax.org/en/v2.7-latest/config-files.html">https://docs.mathjax.org/en/v2.7-latest/config-files.html</a></p>
+<p><code>Mathjax</code> 加载好之后就会渲染页面，但是对于单页面应用来说， <code>Mathjax</code> 并不会在页面 DOM 更新的时候重新渲染，我们需要使用 <code>MathJax.Hub.Queue(['Typeset', MathJax.Hub, ReactDOM.findDOMNode(this)]);</code> 来让 <code>Mathjax</code> 手动渲染 DOM。添加在 <code>componentDidUpdate</code> 中即可。</p>
+<h2 id="mathjax-3-版本">mathjax@3 版本<a class="header-anchor" href="#mathjax-3-版本"></a></h2>
+<p>同样给出官方文档链接：</p>
+<ul>
+<li>Configuring MathJax
+<a href="http://docs.mathjax.org/en/v3.0-latest/options/index.html">http://docs.mathjax.org/en/v3.0-latest/options/index.html</a></li>
+<li>MathJax in Dynamic Content
+<a href="http://docs.mathjax.org/en/v3.0-latest/advanced/typeset.html">http://docs.mathjax.org/en/v3.0-latest/advanced/typeset.html</a></li>
+</ul>
+<p>3 的版本 <code>Mathjax</code> 的加载，配置方式都有不同。</p>
+<blockquote>
+<p>Upgrading from v2 to v3: <a href="http://docs.mathjax.org/en/latest/upgrading/v2.html">http://docs.mathjax.org/en/latest/upgrading/v2.html</a></p>
+</blockquote>
+<p>加载时可以直接加载不同配置的 js，不需要再使用 <code>?config=xxx</code> 了，比如说加载 <code>https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js</code>。</p>
+<p><code>Mathjax.Hub</code> 方法被移除，现在设置配置只需要给 <code>window.Mathjax</code> 赋值一个配置对象即可。</p>
+<blockquote>
+<p>官方还提供一个一键转换配置的链接： <a href="https://mathjax.github.io/MathJax-demos-web/convert-configuration/convert-configuration.html">MathJax Configuration Converter</a></p>
+</blockquote>
+<p>还是给出我的配置：</p>
+<figure class="highlight ts"><table><tbody><tr><td class="code"><pre><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">(window </span><span style="color:#D73A49;--shiki-dark:#F97583">as</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#005CC5;--shiki-dark:#79B8FF">any</span><span style="color:#24292E;--shiki-dark:#E1E4E8">).MathJax </span><span style="color:#D73A49;--shiki-dark:#F97583">=</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> {</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">  tex: {</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">    inlineMath: [[</span><span style="color:#032F62;--shiki-dark:#9ECBFF">'$'</span><span style="color:#24292E;--shiki-dark:#E1E4E8">, </span><span style="color:#032F62;--shiki-dark:#9ECBFF">'$'</span><span style="color:#24292E;--shiki-dark:#E1E4E8">]],</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">    displayMath: [[</span><span style="color:#032F62;--shiki-dark:#9ECBFF">'$$'</span><span style="color:#24292E;--shiki-dark:#E1E4E8">, </span><span style="color:#032F62;--shiki-dark:#9ECBFF">'$$'</span><span style="color:#24292E;--shiki-dark:#E1E4E8">]],</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">  },</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">  options: {</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">    skipHtmlTags: [</span><span style="color:#032F62;--shiki-dark:#9ECBFF">'script'</span><span style="color:#24292E;--shiki-dark:#E1E4E8">, </span><span style="color:#032F62;--shiki-dark:#9ECBFF">'noscript'</span><span style="color:#24292E;--shiki-dark:#E1E4E8">, </span><span style="color:#032F62;--shiki-dark:#9ECBFF">'style'</span><span style="color:#24292E;--shiki-dark:#E1E4E8">, </span><span style="color:#032F62;--shiki-dark:#9ECBFF">'textarea'</span><span style="color:#24292E;--shiki-dark:#E1E4E8">, </span><span style="color:#032F62;--shiki-dark:#9ECBFF">'code'</span><span style="color:#24292E;--shiki-dark:#E1E4E8">, </span><span style="color:#032F62;--shiki-dark:#9ECBFF">'a'</span><span style="color:#24292E;--shiki-dark:#E1E4E8">],</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">  },</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">  chtml: {</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">    scale: </span><span style="color:#005CC5;--shiki-dark:#79B8FF">1.2</span><span style="color:#24292E;--shiki-dark:#E1E4E8">,</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">  },</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">  startup: {</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">    </span><span style="color:#6F42C1;--shiki-dark:#B392F0">ready</span><span style="color:#24292E;--shiki-dark:#E1E4E8">: () </span><span style="color:#D73A49;--shiki-dark:#F97583">=&gt;</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> {</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">      (window </span><span style="color:#D73A49;--shiki-dark:#F97583">as</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#005CC5;--shiki-dark:#79B8FF">any</span><span style="color:#24292E;--shiki-dark:#E1E4E8">).MathJax.startup.</span><span style="color:#6F42C1;--shiki-dark:#B392F0">defaultReady</span><span style="color:#24292E;--shiki-dark:#E1E4E8">();</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">      (window </span><span style="color:#D73A49;--shiki-dark:#F97583">as</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#005CC5;--shiki-dark:#79B8FF">any</span><span style="color:#24292E;--shiki-dark:#E1E4E8">).MathJax.startup.promise.</span><span style="color:#6F42C1;--shiki-dark:#B392F0">then</span><span style="color:#24292E;--shiki-dark:#E1E4E8">(() </span><span style="color:#D73A49;--shiki-dark:#F97583">=&gt;</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> {</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">        console.</span><span style="color:#6F42C1;--shiki-dark:#B392F0">log</span><span style="color:#24292E;--shiki-dark:#E1E4E8">(</span><span style="color:#032F62;--shiki-dark:#9ECBFF">'MathJax initial typesetting complete'</span><span style="color:#24292E;--shiki-dark:#E1E4E8">);</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">      });</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">    },</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">  },</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">};</span></span></pre></td></tr></tbody></table></figure>
+<p><code>Mathjax</code> 脚本加载好之后会读取 <code>window.Mathjax</code> 为配置并且替换为 <code>Mathjax</code> 对象，然后你就可以调用相关函数了。</p>
+<p><code>Mathjax</code> 初始化时会调用配置中的 <code>startup.ready</code> 方法，你可以在里面做一下提示或者其他配置。</p>
+<p>还是那个问题，<code>Mathjax</code> 在 DOM 更新时不会重新渲染，需要使用 <code>MathJax.typesetPromise()</code> 方法。也在 <code>componentDidUpdate</code> 中设置即可。</p>
+<figure class="highlight ts"><table><tbody><tr><td class="code"><pre><span class="line"><span style="color:#6F42C1;--shiki-dark:#B392F0">componentDidUpdate</span><span style="color:#24292E;--shiki-dark:#E1E4E8">() {</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">  </span><span style="color:#D73A49;--shiki-dark:#F97583">const</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#005CC5;--shiki-dark:#79B8FF">MathJax</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#D73A49;--shiki-dark:#F97583">=</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> (window </span><span style="color:#D73A49;--shiki-dark:#F97583">as</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#005CC5;--shiki-dark:#79B8FF">any</span><span style="color:#24292E;--shiki-dark:#E1E4E8">).MathJax;</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">  </span><span style="color:#D73A49;--shiki-dark:#F97583">if</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> (MathJax) {</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">    MathJax.typesetPromise </span><span style="color:#D73A49;--shiki-dark:#F97583">&amp;&amp;</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> MathJax.</span><span style="color:#6F42C1;--shiki-dark:#B392F0">typesetPromise</span><span style="color:#24292E;--shiki-dark:#E1E4E8">();</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">  }</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">}</span></span></pre></td></tr></tbody></table></figure>
+<p>这个方法是异步方法，还有一个相同功能的同步方法： <code>MathJax.typeset()</code>。</p>
+]]></content>
+      <categories>
+        <category>React</category>
+      </categories>
+      <tags>
+        <tag>Web</tag>
+      </tags>
+  </entry>
+  <entry>
     <title>Windows 安装 NodeRT 踩坑</title>
     <url>//posts/windows-install-nodert/</url>
     <content><![CDATA[<p>最近在学习 electron，因为在 Windows 上 electron 自带的 Notification 功能有点少，没法加按钮啥的。</p>
@@ -1252,50 +1252,6 @@ Netch 是一款 Windows 平台的开源游戏加速工具，Netch 可以实现�
         <tag>Windows</tag>
         <tag>NodeRT</tag>
         <tag>electron</tag>
-      </tags>
-  </entry>
-  <entry>
-    <title>一个非常省事的命令: cdtmp</title>
-    <url>//posts/cdtmp/</url>
-    <content><![CDATA[<p>好久好久之前，看 sorrycc 的视频的时候，发现他用了一个很 tricky 的命令：<code>cdtmp</code>，执行命令后 shell 就会跳到 <code>/tmp/sorrycc-xxxxxx</code> 文件夹下，觉得十分好用。</p>
-<p>自己也用了蛮久了，真的十分好用，有很多场景都需要用到：</p>
-<p>想写一个验证想法的小 case，或者验证一下某个函数的用处，或者 clone 一下某个仓库查看一下相关内容。直接 <code>cdtmp</code> 打开一个临时文件夹，在里面直接做你想做的事情，而且完全不需要担心这些文件后续的清理问题，Windows 来说使用清理软件清理垃圾时一般都会删除临时文件，Linux 下也有相应的清除 tmp 目录的逻辑和方法。</p>
-<p>简单介绍一下这个命令，给出 zsh 中的实现以及一个 Windows 下 <code>PowerShell</code> 里的同样功能的函数。</p>
-<span id="more"></span>
-<p>命令的作用就是：在系统的临时目录创建一个文件夹然后跳转过去。</p>
-<h2 id="zsh">zsh<a class="header-anchor" href="#zsh"></a></h2>
-<p>sorrycc 提到的 <code>cdtmp</code>：</p>
-<blockquote><p>cdtmp，进入到一个随机创建的临时目录，简单好用，<a href="http://frantic.im/cdtmp">http://frantic.im/cdtmp</a></p>
-<footer><strong>sorrycc</strong><cite><a href="https://github.com/sorrycc/zaobao/issues/2">github.com/sorrycc/zaobao/issues/2</a></cite></footer></blockquote>
-<p><a href="http://frantic.im/cdtmp">原文</a> 中给出了 zsh 中的实现的链接。</p>
-<p>把下面这行代码添加到你的 <code>.zshrc</code> 文件即可：</p>
-<figure class="highlight bash"><table><tbody><tr><td class="code"><pre><span class="line"><span style="color:#D73A49;--shiki-dark:#F97583">alias</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> cdtmp</span><span style="color:#D73A49;--shiki-dark:#F97583">=</span><span style="color:#032F62;--shiki-dark:#9ECBFF">'cd `mktemp -d /tmp/artin-XXXXXX`'</span></span></pre></td></tr></tbody></table></figure>
-<p>这条命令会在系统临时目录下创建一个名为 <code>artin-XXXXXX</code> 的文件夹，然后跳转过去。</p>
-<h2 id="PowerShell">PowerShell<a class="header-anchor" href="#PowerShell"></a></h2>
-<blockquote>
-<p>我使用的是 PowerShell Core 7，如果你无法使用的话可以自己改改。</p>
-</blockquote>
-<p>在 PowerShell 中单靠 <code>Set-Alias</code> 就没法实现这样的效果了（或者实现比较复杂），但可以写成一个函数，也非常简单，可以直接在 PowerShell 中执行。</p>
-<p>不过 <code>PowerShell</code> 只有 <code>New-TemporaryFile</code> 这个方法，不能直接一个命令创建文件夹。</p>
-<p>所以我们要使用常规一点的方法来实现，也就是拼接要创建的 temp 文件夹名，然后跳转过去。</p>
-<figure class="highlight powershell"><table><tbody><tr><td class="code"><pre><span class="line"><span style="color:#D73A49;--shiki-dark:#F97583">function</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#6F42C1;--shiki-dark:#B392F0">cdtmp</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> {</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">    $parent </span><span style="color:#D73A49;--shiki-dark:#F97583">=</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> [</span><span style="color:#D73A49;--shiki-dark:#F97583">System.IO.Path</span><span style="color:#24292E;--shiki-dark:#E1E4E8">]::GetTempPath()</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">    $name </span><span style="color:#D73A49;--shiki-dark:#F97583">=</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#032F62;--shiki-dark:#9ECBFF">'artin-'</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#D73A49;--shiki-dark:#F97583">+</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#D73A49;--shiki-dark:#F97583">$</span><span style="color:#24292E;--shiki-dark:#E1E4E8">([</span><span style="color:#D73A49;--shiki-dark:#F97583">System.IO.Path</span><span style="color:#24292E;--shiki-dark:#E1E4E8">]::GetRandomFileName()).Split(</span><span style="color:#032F62;--shiki-dark:#9ECBFF">"."</span><span style="color:#24292E;--shiki-dark:#E1E4E8">)[</span><span style="color:#005CC5;--shiki-dark:#79B8FF">0</span><span style="color:#24292E;--shiki-dark:#E1E4E8">]</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">    </span><span style="color:#005CC5;--shiki-dark:#79B8FF">New-Item</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#D73A49;--shiki-dark:#F97583">-</span><span style="color:#24292E;--shiki-dark:#E1E4E8">ItemType Directory </span><span style="color:#D73A49;--shiki-dark:#F97583">-</span><span style="color:#24292E;--shiki-dark:#E1E4E8">Path (</span><span style="color:#005CC5;--shiki-dark:#79B8FF">Join-Path</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> $parent $name)</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">    cd (</span><span style="color:#005CC5;--shiki-dark:#79B8FF">Join-Path</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> $parent $name)</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">}</span></span></pre></td></tr></tbody></table></figure>
-<p>直接把这段代码放入 <code>$PROFILE</code> 文件中就好了。</p>
-<h2 id="参考链接">参考链接<a class="header-anchor" href="#参考链接"></a></h2>
-<ul>
-<li><a href="https://frantic.im/cdtmp">cdtmp</a></li>
-<li><a href="https://github.com/umijs/umi/issues/1614#issuecomment-452140570">sorrycc 介绍 cdtmp</a></li>
-<li><a href="https://github.com/sorrycc/zaobao/issues/2">sorrycc 早报 @ 2017.10</a></li>
-<li><a href="https://stackoverflow.com/questions/34559553/create-a-temporary-directory-in-powershell">stackoverflow 上关于 PowerShell 创建临时文件夹的答案</a></li>
-<li><a href="https://docs.microsoft.com/en-us/powershell/module/microsoft.powershell.utility/new-temporaryfile?view=powershell-7">PowerShell New-TemporaryFile 命令详解</a></li>
-</ul>
-]]></content>
-      <categories>
-        <category>Shell</category>
-      </categories>
-      <tags>
-        <tag>效率</tag>
-        <tag>PowerShell</tag>
-        <tag>zsh</tag>
       </tags>
   </entry>
   <entry>
@@ -1417,6 +1373,50 @@ testmail.app 会接收发送到 <code>{namespace}.{tag}@inbox.testmail.app</code
       <categories>
         <category>Hexo</category>
       </categories>
+  </entry>
+  <entry>
+    <title>一个非常省事的命令: cdtmp</title>
+    <url>//posts/cdtmp/</url>
+    <content><![CDATA[<p>好久好久之前，看 sorrycc 的视频的时候，发现他用了一个很 tricky 的命令：<code>cdtmp</code>，执行命令后 shell 就会跳到 <code>/tmp/sorrycc-xxxxxx</code> 文件夹下，觉得十分好用。</p>
+<p>自己也用了蛮久了，真的十分好用，有很多场景都需要用到：</p>
+<p>想写一个验证想法的小 case，或者验证一下某个函数的用处，或者 clone 一下某个仓库查看一下相关内容。直接 <code>cdtmp</code> 打开一个临时文件夹，在里面直接做你想做的事情，而且完全不需要担心这些文件后续的清理问题，Windows 来说使用清理软件清理垃圾时一般都会删除临时文件，Linux 下也有相应的清除 tmp 目录的逻辑和方法。</p>
+<p>简单介绍一下这个命令，给出 zsh 中的实现以及一个 Windows 下 <code>PowerShell</code> 里的同样功能的函数。</p>
+<span id="more"></span>
+<p>命令的作用就是：在系统的临时目录创建一个文件夹然后跳转过去。</p>
+<h2 id="zsh">zsh<a class="header-anchor" href="#zsh"></a></h2>
+<p>sorrycc 提到的 <code>cdtmp</code>：</p>
+<blockquote><p>cdtmp，进入到一个随机创建的临时目录，简单好用，<a href="http://frantic.im/cdtmp">http://frantic.im/cdtmp</a></p>
+<footer><strong>sorrycc</strong><cite><a href="https://github.com/sorrycc/zaobao/issues/2">github.com/sorrycc/zaobao/issues/2</a></cite></footer></blockquote>
+<p><a href="http://frantic.im/cdtmp">原文</a> 中给出了 zsh 中的实现的链接。</p>
+<p>把下面这行代码添加到你的 <code>.zshrc</code> 文件即可：</p>
+<figure class="highlight bash"><table><tbody><tr><td class="code"><pre><span class="line"><span style="color:#D73A49;--shiki-dark:#F97583">alias</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> cdtmp</span><span style="color:#D73A49;--shiki-dark:#F97583">=</span><span style="color:#032F62;--shiki-dark:#9ECBFF">'cd `mktemp -d /tmp/artin-XXXXXX`'</span></span></pre></td></tr></tbody></table></figure>
+<p>这条命令会在系统临时目录下创建一个名为 <code>artin-XXXXXX</code> 的文件夹，然后跳转过去。</p>
+<h2 id="PowerShell">PowerShell<a class="header-anchor" href="#PowerShell"></a></h2>
+<blockquote>
+<p>我使用的是 PowerShell Core 7，如果你无法使用的话可以自己改改。</p>
+</blockquote>
+<p>在 PowerShell 中单靠 <code>Set-Alias</code> 就没法实现这样的效果了（或者实现比较复杂），但可以写成一个函数，也非常简单，可以直接在 PowerShell 中执行。</p>
+<p>不过 <code>PowerShell</code> 只有 <code>New-TemporaryFile</code> 这个方法，不能直接一个命令创建文件夹。</p>
+<p>所以我们要使用常规一点的方法来实现，也就是拼接要创建的 temp 文件夹名，然后跳转过去。</p>
+<figure class="highlight powershell"><table><tbody><tr><td class="code"><pre><span class="line"><span style="color:#D73A49;--shiki-dark:#F97583">function</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#6F42C1;--shiki-dark:#B392F0">cdtmp</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> {</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">    $parent </span><span style="color:#D73A49;--shiki-dark:#F97583">=</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> [</span><span style="color:#D73A49;--shiki-dark:#F97583">System.IO.Path</span><span style="color:#24292E;--shiki-dark:#E1E4E8">]::GetTempPath()</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">    $name </span><span style="color:#D73A49;--shiki-dark:#F97583">=</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#032F62;--shiki-dark:#9ECBFF">'artin-'</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#D73A49;--shiki-dark:#F97583">+</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#D73A49;--shiki-dark:#F97583">$</span><span style="color:#24292E;--shiki-dark:#E1E4E8">([</span><span style="color:#D73A49;--shiki-dark:#F97583">System.IO.Path</span><span style="color:#24292E;--shiki-dark:#E1E4E8">]::GetRandomFileName()).Split(</span><span style="color:#032F62;--shiki-dark:#9ECBFF">"."</span><span style="color:#24292E;--shiki-dark:#E1E4E8">)[</span><span style="color:#005CC5;--shiki-dark:#79B8FF">0</span><span style="color:#24292E;--shiki-dark:#E1E4E8">]</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">    </span><span style="color:#005CC5;--shiki-dark:#79B8FF">New-Item</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#D73A49;--shiki-dark:#F97583">-</span><span style="color:#24292E;--shiki-dark:#E1E4E8">ItemType Directory </span><span style="color:#D73A49;--shiki-dark:#F97583">-</span><span style="color:#24292E;--shiki-dark:#E1E4E8">Path (</span><span style="color:#005CC5;--shiki-dark:#79B8FF">Join-Path</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> $parent $name)</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">    cd (</span><span style="color:#005CC5;--shiki-dark:#79B8FF">Join-Path</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> $parent $name)</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">}</span></span></pre></td></tr></tbody></table></figure>
+<p>直接把这段代码放入 <code>$PROFILE</code> 文件中就好了。</p>
+<h2 id="参考链接">参考链接<a class="header-anchor" href="#参考链接"></a></h2>
+<ul>
+<li><a href="https://frantic.im/cdtmp">cdtmp</a></li>
+<li><a href="https://github.com/umijs/umi/issues/1614#issuecomment-452140570">sorrycc 介绍 cdtmp</a></li>
+<li><a href="https://github.com/sorrycc/zaobao/issues/2">sorrycc 早报 @ 2017.10</a></li>
+<li><a href="https://stackoverflow.com/questions/34559553/create-a-temporary-directory-in-powershell">stackoverflow 上关于 PowerShell 创建临时文件夹的答案</a></li>
+<li><a href="https://docs.microsoft.com/en-us/powershell/module/microsoft.powershell.utility/new-temporaryfile?view=powershell-7">PowerShell New-TemporaryFile 命令详解</a></li>
+</ul>
+]]></content>
+      <categories>
+        <category>Shell</category>
+      </categories>
+      <tags>
+        <tag>效率</tag>
+        <tag>PowerShell</tag>
+        <tag>zsh</tag>
+      </tags>
   </entry>
   <entry>
     <title>[译] 在 Python 中实现函数重载</title>
@@ -1839,6 +1839,50 @@ SQL 版本兼容性 | 表格来自 <a href="https://docs.microsoft.com/zh-cn/sql
       </tags>
   </entry>
   <entry>
+    <title>Flask-Migrate migrate 不生效</title>
+    <url>//posts/flask-migrate-no-change/</url>
+    <content><![CDATA[<p>耗费了一个晚上，把这个坑趟平了。</p>
+<p>想使用 flask-migrate 插件做数据库版本管理，但是一直遇到这个问题。</p>
+<figure class="highlight txt"><table><tbody><tr><td class="code"><pre><span class="line">INFO  [alembic.runtime.migration] Context impl MySQLImpl.</span><br><span class="line">INFO  [alembic.runtime.migration] Will assume non-transactional DDL.</span><br><span class="line">INFO  [alembic.env] No changes in schema detected.</span></pre></td></tr></tbody></table></figure>
+<p>各种方法都尝试过了，在每个地方都试了引入了 <code>models</code> 里的内容、调整使用 flask script 等等等等…</p>
+<span id="more"></span>
+<h2 id="解决方案">解决方案<a class="header-anchor" href="#解决方案"></a></h2>
+<p>因为我的数据库已经启动了，我的数据库和我的 <code>models</code> 内容是一致的。所以这句话不会生效…</p>
+<p>所以 migrate 最好的时机是没有建立数据库之前…</p>
+<p>然后我就删库重来了，删库之后 migrate 果然成功了。</p>
+<h2 id="其他踩坑">其他踩坑<a class="header-anchor" href="#其他踩坑"></a></h2>
+<p>看了一下大部分网友的坑都是没有引入 <code>models</code> 的内容，这个需要注意一下就好。</p>
+<p>注意不要循环引用。</p>
+<p>migrate 要在 <code>db.init</code> 之后。</p>
+]]></content>
+      <categories>
+        <category>flask</category>
+      </categories>
+      <tags>
+        <tag>Flask</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>MacOS 『重新生成』 /etc/resolv.conf</title>
+    <url>//posts/macos-regenerate-resolv-dot-conf/</url>
+    <content><![CDATA[<p>想自己本地架个 DNS 服务器，中途不小心把 <code>/etc/resolv.conf</code> 删除了，想着重启恢复还是怎么样，重启多遍发现没有什么用。</p>
+<p>于是搜索了一下，发现其实 <code>/etc/resolv.conf</code> 只是 <code>/var/run/resolv.conf</code> 的一个软链接。</p>
+<p><img data-src="https://i.cat.ms/uPic/2rrWP7.png" alt="soft link"></p>
+<span id="more"></span>
+<h2 id="解决方案">解决方案<a class="header-anchor" href="#解决方案"></a></h2>
+<p>所以解决办法就很简单了：</p>
+<figure class="highlight bash"><table><tbody><tr><td class="code"><pre><span class="line"><span style="color:#6F42C1;--shiki-dark:#B392F0">sudo</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#032F62;--shiki-dark:#9ECBFF">ln</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#005CC5;--shiki-dark:#79B8FF">-s</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#032F62;--shiki-dark:#9ECBFF">/var/run/resolv.conf</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#032F62;--shiki-dark:#9ECBFF">/etc/resolv.conf</span></span></pre></td></tr></tbody></table></figure>
+<h2 id="参考">参考<a class="header-anchor" href="#参考"></a></h2>
+<ol>
+<li><a href="https://apple.stackexchange.com/questions/264165/how-to-force-macos-to-regenerate-etc-resolv-conf-file">How to force MacOS to regenerate /etc/resolv.conf file?
+</a></li>
+</ol>
+]]></content>
+      <categories>
+        <category>MacOS</category>
+      </categories>
+  </entry>
+  <entry>
     <title>我和世界的 2020</title>
     <url>//posts/2020-summary/</url>
     <content><![CDATA[<p>2020/01/14，离开学校回家，那时候是很难想象到这一年会是这个样子的。</p>
@@ -1980,50 +2024,6 @@ Dart 作为一个集众家之所长的语言，还是不错的，有印象的就
         <tag>WSL</tag>
         <tag>GPG</tag>
       </tags>
-  </entry>
-  <entry>
-    <title>Flask-Migrate migrate 不生效</title>
-    <url>//posts/flask-migrate-no-change/</url>
-    <content><![CDATA[<p>耗费了一个晚上，把这个坑趟平了。</p>
-<p>想使用 flask-migrate 插件做数据库版本管理，但是一直遇到这个问题。</p>
-<figure class="highlight txt"><table><tbody><tr><td class="code"><pre><span class="line">INFO  [alembic.runtime.migration] Context impl MySQLImpl.</span><br><span class="line">INFO  [alembic.runtime.migration] Will assume non-transactional DDL.</span><br><span class="line">INFO  [alembic.env] No changes in schema detected.</span></pre></td></tr></tbody></table></figure>
-<p>各种方法都尝试过了，在每个地方都试了引入了 <code>models</code> 里的内容、调整使用 flask script 等等等等…</p>
-<span id="more"></span>
-<h2 id="解决方案">解决方案<a class="header-anchor" href="#解决方案"></a></h2>
-<p>因为我的数据库已经启动了，我的数据库和我的 <code>models</code> 内容是一致的。所以这句话不会生效…</p>
-<p>所以 migrate 最好的时机是没有建立数据库之前…</p>
-<p>然后我就删库重来了，删库之后 migrate 果然成功了。</p>
-<h2 id="其他踩坑">其他踩坑<a class="header-anchor" href="#其他踩坑"></a></h2>
-<p>看了一下大部分网友的坑都是没有引入 <code>models</code> 的内容，这个需要注意一下就好。</p>
-<p>注意不要循环引用。</p>
-<p>migrate 要在 <code>db.init</code> 之后。</p>
-]]></content>
-      <categories>
-        <category>flask</category>
-      </categories>
-      <tags>
-        <tag>Flask</tag>
-      </tags>
-  </entry>
-  <entry>
-    <title>MacOS 『重新生成』 /etc/resolv.conf</title>
-    <url>//posts/macos-regenerate-resolv-dot-conf/</url>
-    <content><![CDATA[<p>想自己本地架个 DNS 服务器，中途不小心把 <code>/etc/resolv.conf</code> 删除了，想着重启恢复还是怎么样，重启多遍发现没有什么用。</p>
-<p>于是搜索了一下，发现其实 <code>/etc/resolv.conf</code> 只是 <code>/var/run/resolv.conf</code> 的一个软链接。</p>
-<p><img data-src="https://i.cat.ms/uPic/2rrWP7.png" alt="soft link"></p>
-<span id="more"></span>
-<h2 id="解决方案">解决方案<a class="header-anchor" href="#解决方案"></a></h2>
-<p>所以解决办法就很简单了：</p>
-<figure class="highlight bash"><table><tbody><tr><td class="code"><pre><span class="line"><span style="color:#6F42C1;--shiki-dark:#B392F0">sudo</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#032F62;--shiki-dark:#9ECBFF">ln</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#005CC5;--shiki-dark:#79B8FF">-s</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#032F62;--shiki-dark:#9ECBFF">/var/run/resolv.conf</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#032F62;--shiki-dark:#9ECBFF">/etc/resolv.conf</span></span></pre></td></tr></tbody></table></figure>
-<h2 id="参考">参考<a class="header-anchor" href="#参考"></a></h2>
-<ol>
-<li><a href="https://apple.stackexchange.com/questions/264165/how-to-force-macos-to-regenerate-etc-resolv-conf-file">How to force MacOS to regenerate /etc/resolv.conf file?
-</a></li>
-</ol>
-]]></content>
-      <categories>
-        <category>MacOS</category>
-      </categories>
   </entry>
   <entry>
     <title>docker push 时显示 access denied</title>
