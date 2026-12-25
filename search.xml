@@ -166,6 +166,69 @@ ssh 密钥在 ~/.ssh/id_rsa.pub <br>
       </tags>
   </entry>
   <entry>
+    <title>来用用双拼吧</title>
+    <url>//posts/use-shuangpin/</url>
+    <content><![CDATA[<p>Hello everybody,long time no see.</p>
+<p>时隔数月，终于更了第二篇文章，现在我想介绍一种输入方法，不同于平时使用的全拼，叫双拼，双拼和全拼或五笔一样，是一种输入方法 。</p>
+<p>双拼是用「定义好的单字母」代替「较长的多字母韵母或声母」来进行输入的一种方法。</p>
+<p>比如说我想用拼音打「程序员」三个字，用全拼方案就要打 <code>cheng xv yuan</code>，而用小鹤双拼方案只需要打 <code>ig xu yr</code>，比全拼的效率高了不少。</p>
+<p>这篇文章只是介绍一下双拼入门，而我也只是个初级使用者，还有很多更高级的使用方法就靠你自己学了。</p>
+<p>文章后会给几个链接，搭配本文食用更佳。</p>
+<p>实际使用感受我只能说：比全拼打的快，比五笔学的快。</p>
+<span id="more"></span>
+<hr>
+<h2 id="概念">概念<a class="header-anchor" href="#概念"></a></h2>
+<p>先来一段百科上的：</p>
+<blockquote>
+<p>双拼是一种建立在拼音输入法基础上的输入方法，可视为全拼的一种改进，它通过将汉语拼音中每个含多个字母的声母或韵母各自映射到某个按键上，使得每个音都可以用最多两次按键打出，极大地提高了拼音输入法的输入速度。(此处说的只是拼音输入法…)</p>
+</blockquote>
+<p>第一次知道双拼是看了少数派的一篇文章 <a href="http://sspai.com/32809/">做少数派中的少数派：双拼输入快速入门</a>，里面推荐的是用<strong>小鹤双拼</strong>，就一直在用 (其实也就学习了这么一种…)。很多输入法都支持小鹤双拼的。</p>
+<h2 id="学习使我快乐">学习使我快乐<a class="header-anchor" href="#学习使我快乐"></a></h2>
+<p>学双拼要记得住每个键对应的声母和韵母，这有张小鹤的码表，同学你一定要记住它。<img data-src="https://i.cat.ms/posts/use-shuangpin/hejp.png" alt="键位图">
+当时想着能在空余时间练习一下。于是用草稿纸画了一张上面那个图，事实证明这招很有效，放在桌上慢慢打字练手感，这个表和小鹤双拼的口诀 已经是要学习的全部内容。一开始我也背了这个口诀，后来打熟练了就能记住键位了，口诀也忘了…：</p>
+<blockquote><p>&nbsp;<ruby>快<rt> Kuai</rt></ruby>&nbsp; &nbsp;<ruby>迎<rt> ing</rt></ruby>&nbsp; &nbsp;<ruby>两<rt> Liang</rt></ruby>&nbsp; &nbsp;<ruby>王<rt> uang</rt></ruby>&nbsp; &nbsp;<ruby>软<rt> Ruan</rt></ruby>&nbsp; &nbsp;<ruby>草<rt> Cao</rt></ruby>&nbsp; &nbsp;<ruby>走<rt> Zou</rt></ruby>&nbsp;， &nbsp;<ruby>特<rt> T</rt></ruby>&nbsp; &nbsp;<ruby>约<rt> ue</rt></ruby>&nbsp; &nbsp;<ruby>秋<rt> Qiu</rt></ruby>&nbsp; &nbsp;<ruby>云<rt> Yun</rt></ruby>&nbsp; &nbsp;<ruby>为<rt> Wei</rt></ruby>&nbsp; &nbsp;<ruby>见<rt> Jan</rt></ruby>&nbsp; &nbsp;<ruby>面<rt> Mian</rt></ruby>&nbsp;。</p>
+<p>&nbsp;<ruby>夏<rt> Xia</rt></ruby>&nbsp; &nbsp;<ruby>娃<rt> ua</rt></ruby>&nbsp; &nbsp;<ruby>怂<rt> Song</rt></ruby>&nbsp; &nbsp;<ruby>恿<rt> iong</rt></ruby>&nbsp; &nbsp;<ruby>书<rt> shU</rt></ruby>&nbsp; &nbsp;<ruby>痴<rt> chI</rt></ruby>&nbsp; &nbsp;<ruby>追<rt> zhVi</rt></ruby>&nbsp;， &nbsp;<ruby>更<rt> Geng</rt></ruby>&nbsp; &nbsp;<ruby>待<rt> Dai</rt></ruby>&nbsp; &nbsp;<ruby>滨<rt> Bin</rt></ruby>&nbsp; &nbsp;<ruby>鸟<rt> Niao</rt></ruby>&nbsp; &nbsp;<ruby>分<rt> Fen</rt></ruby>&nbsp; &nbsp;<ruby>撇<rt> Pie</rt></ruby>&nbsp; &nbsp;<ruby>航<rt> Hang</rt></ruby>&nbsp;？</p>
+</blockquote>
+<p>把这首小诗结合上面的键位图看一下，就能看懂了。比如说<code>Kuai ing</code>就是<code>K</code>这个键作韵母时对应两个韵母<code>uai</code>和<code>ing</code>。举个例子：</p>
+<ul>
+<li>我打 "快" 我要按的键是 "kk" <code>k</code> + <code>uai</code></li>
+<li>我打 "赢" 我要按的键是 "yk" <code>y</code> + <code>ing</code></li>
+</ul>
+<hr>
+<h2 id="练习">练习<a class="header-anchor" href="#练习"></a></h2>
+<p>先介绍个在线练习的网站：<strong>双拼在线练习 - <a href="http://typing.sjz.io">typing.sjz.io</a></strong>，请使用 pc 端浏览器进入。</p>
+<ul>
+<li>练习使用键盘： <a href="http://typing.sjz.io/#/keyboard/">http://typing.sjz.io/#/keyboard/</a></li>
+<li>练习打文章： <a href="http://typing.sjz.io/#/article/">http://typing.sjz.io/#/article/</a></li>
+</ul>
+<p>推荐先打打古诗词，因为很多诗词都押韵。打起来比较爽快。</p>
+<p>目前发现这个网站就是有些多音字的拼音处理的不好，标出来的不是正确的读音，练习的时候需要注意拼音。还有就是说 文章字数太多可能会卡。</p>
+<p>在下面可以下载到一个跟打器，可以本地练习打字的。</p>
+<h2 id="资源">资源<a class="header-anchor" href="#资源"></a></h2>
+<ul>
+<li><a href="http://flypy.com/">小鹤官网</a></li>
+<li><a href="http://tieba.baidu.com/f?kw=%E5%B0%8F%E9%B9%A4%E5%8F%8C%E6%8B%BC&amp;ie=utf-8">小鹤双拼贴吧</a></li>
+<li><a href="http://flypy.ys168.com/">小鹤官方资源网盘 (跟打器在飞扬版目录下的打字练习文件夹内)</a></li>
+</ul>
+<h2 id="一些链接">一些链接<a class="header-anchor" href="#一些链接"></a></h2>
+<p>这里再给出我参考的一部分网址，感谢：</p>
+<ul>
+<li>官方贴吧的<a href="http://tieba.baidu.com/p/4844692703">教程</a></li>
+<li>少数派的<a href="http://sspai.com/32809/">教程</a></li>
+<li><a href="http://baike.so.com/doc/5949140-6162080.html">360 百科</a></li>
+</ul>
+<hr>
+<p>OK，That’s all. 愿你能喜欢上双拼。</p>
+]]></content>
+      <categories>
+        <category>双拼</category>
+      </categories>
+      <tags>
+        <tag>双拼</tag>
+        <tag>效率</tag>
+      </tags>
+  </entry>
+  <entry>
     <title>使用 Coding 的动态 Pages 搭建 TT - RSS</title>
     <url>//posts/coding-pages-tinytinyrss/</url>
     <content><![CDATA[<p>2019 年 2 月 17 日 16:20:57 更新：<br>
@@ -274,69 +337,6 @@ ssh 要先配置好 ssh 的权限。</p>
         <tag>RSS</tag>
         <tag>Coding</tag>
         <tag>Coding Pages</tag>
-      </tags>
-  </entry>
-  <entry>
-    <title>来用用双拼吧</title>
-    <url>//posts/use-shuangpin/</url>
-    <content><![CDATA[<p>Hello everybody,long time no see.</p>
-<p>时隔数月，终于更了第二篇文章，现在我想介绍一种输入方法，不同于平时使用的全拼，叫双拼，双拼和全拼或五笔一样，是一种输入方法 。</p>
-<p>双拼是用「定义好的单字母」代替「较长的多字母韵母或声母」来进行输入的一种方法。</p>
-<p>比如说我想用拼音打「程序员」三个字，用全拼方案就要打 <code>cheng xv yuan</code>，而用小鹤双拼方案只需要打 <code>ig xu yr</code>，比全拼的效率高了不少。</p>
-<p>这篇文章只是介绍一下双拼入门，而我也只是个初级使用者，还有很多更高级的使用方法就靠你自己学了。</p>
-<p>文章后会给几个链接，搭配本文食用更佳。</p>
-<p>实际使用感受我只能说：比全拼打的快，比五笔学的快。</p>
-<span id="more"></span>
-<hr>
-<h2 id="概念">概念<a class="header-anchor" href="#概念"></a></h2>
-<p>先来一段百科上的：</p>
-<blockquote>
-<p>双拼是一种建立在拼音输入法基础上的输入方法，可视为全拼的一种改进，它通过将汉语拼音中每个含多个字母的声母或韵母各自映射到某个按键上，使得每个音都可以用最多两次按键打出，极大地提高了拼音输入法的输入速度。(此处说的只是拼音输入法…)</p>
-</blockquote>
-<p>第一次知道双拼是看了少数派的一篇文章 <a href="http://sspai.com/32809/">做少数派中的少数派：双拼输入快速入门</a>，里面推荐的是用<strong>小鹤双拼</strong>，就一直在用 (其实也就学习了这么一种…)。很多输入法都支持小鹤双拼的。</p>
-<h2 id="学习使我快乐">学习使我快乐<a class="header-anchor" href="#学习使我快乐"></a></h2>
-<p>学双拼要记得住每个键对应的声母和韵母，这有张小鹤的码表，同学你一定要记住它。<img data-src="https://i.cat.ms/posts/use-shuangpin/hejp.png" alt="键位图">
-当时想着能在空余时间练习一下。于是用草稿纸画了一张上面那个图，事实证明这招很有效，放在桌上慢慢打字练手感，这个表和小鹤双拼的口诀 已经是要学习的全部内容。一开始我也背了这个口诀，后来打熟练了就能记住键位了，口诀也忘了…：</p>
-<blockquote><p>&nbsp;<ruby>快<rt> Kuai</rt></ruby>&nbsp; &nbsp;<ruby>迎<rt> ing</rt></ruby>&nbsp; &nbsp;<ruby>两<rt> Liang</rt></ruby>&nbsp; &nbsp;<ruby>王<rt> uang</rt></ruby>&nbsp; &nbsp;<ruby>软<rt> Ruan</rt></ruby>&nbsp; &nbsp;<ruby>草<rt> Cao</rt></ruby>&nbsp; &nbsp;<ruby>走<rt> Zou</rt></ruby>&nbsp;， &nbsp;<ruby>特<rt> T</rt></ruby>&nbsp; &nbsp;<ruby>约<rt> ue</rt></ruby>&nbsp; &nbsp;<ruby>秋<rt> Qiu</rt></ruby>&nbsp; &nbsp;<ruby>云<rt> Yun</rt></ruby>&nbsp; &nbsp;<ruby>为<rt> Wei</rt></ruby>&nbsp; &nbsp;<ruby>见<rt> Jan</rt></ruby>&nbsp; &nbsp;<ruby>面<rt> Mian</rt></ruby>&nbsp;。</p>
-<p>&nbsp;<ruby>夏<rt> Xia</rt></ruby>&nbsp; &nbsp;<ruby>娃<rt> ua</rt></ruby>&nbsp; &nbsp;<ruby>怂<rt> Song</rt></ruby>&nbsp; &nbsp;<ruby>恿<rt> iong</rt></ruby>&nbsp; &nbsp;<ruby>书<rt> shU</rt></ruby>&nbsp; &nbsp;<ruby>痴<rt> chI</rt></ruby>&nbsp; &nbsp;<ruby>追<rt> zhVi</rt></ruby>&nbsp;， &nbsp;<ruby>更<rt> Geng</rt></ruby>&nbsp; &nbsp;<ruby>待<rt> Dai</rt></ruby>&nbsp; &nbsp;<ruby>滨<rt> Bin</rt></ruby>&nbsp; &nbsp;<ruby>鸟<rt> Niao</rt></ruby>&nbsp; &nbsp;<ruby>分<rt> Fen</rt></ruby>&nbsp; &nbsp;<ruby>撇<rt> Pie</rt></ruby>&nbsp; &nbsp;<ruby>航<rt> Hang</rt></ruby>&nbsp;？</p>
-</blockquote>
-<p>把这首小诗结合上面的键位图看一下，就能看懂了。比如说<code>Kuai ing</code>就是<code>K</code>这个键作韵母时对应两个韵母<code>uai</code>和<code>ing</code>。举个例子：</p>
-<ul>
-<li>我打 "快" 我要按的键是 "kk" <code>k</code> + <code>uai</code></li>
-<li>我打 "赢" 我要按的键是 "yk" <code>y</code> + <code>ing</code></li>
-</ul>
-<hr>
-<h2 id="练习">练习<a class="header-anchor" href="#练习"></a></h2>
-<p>先介绍个在线练习的网站：<strong>双拼在线练习 - <a href="http://typing.sjz.io">typing.sjz.io</a></strong>，请使用 pc 端浏览器进入。</p>
-<ul>
-<li>练习使用键盘： <a href="http://typing.sjz.io/#/keyboard/">http://typing.sjz.io/#/keyboard/</a></li>
-<li>练习打文章： <a href="http://typing.sjz.io/#/article/">http://typing.sjz.io/#/article/</a></li>
-</ul>
-<p>推荐先打打古诗词，因为很多诗词都押韵。打起来比较爽快。</p>
-<p>目前发现这个网站就是有些多音字的拼音处理的不好，标出来的不是正确的读音，练习的时候需要注意拼音。还有就是说 文章字数太多可能会卡。</p>
-<p>在下面可以下载到一个跟打器，可以本地练习打字的。</p>
-<h2 id="资源">资源<a class="header-anchor" href="#资源"></a></h2>
-<ul>
-<li><a href="http://flypy.com/">小鹤官网</a></li>
-<li><a href="http://tieba.baidu.com/f?kw=%E5%B0%8F%E9%B9%A4%E5%8F%8C%E6%8B%BC&amp;ie=utf-8">小鹤双拼贴吧</a></li>
-<li><a href="http://flypy.ys168.com/">小鹤官方资源网盘 (跟打器在飞扬版目录下的打字练习文件夹内)</a></li>
-</ul>
-<h2 id="一些链接">一些链接<a class="header-anchor" href="#一些链接"></a></h2>
-<p>这里再给出我参考的一部分网址，感谢：</p>
-<ul>
-<li>官方贴吧的<a href="http://tieba.baidu.com/p/4844692703">教程</a></li>
-<li>少数派的<a href="http://sspai.com/32809/">教程</a></li>
-<li><a href="http://baike.so.com/doc/5949140-6162080.html">360 百科</a></li>
-</ul>
-<hr>
-<p>OK，That’s all. 愿你能喜欢上双拼。</p>
-]]></content>
-      <categories>
-        <category>双拼</category>
-      </categories>
-      <tags>
-        <tag>双拼</tag>
-        <tag>效率</tag>
       </tags>
   </entry>
   <entry>
@@ -472,6 +472,61 @@ ssh 要先配置好 ssh 的权限。</p>
       </tags>
   </entry>
   <entry>
+    <title>为什么我们需要配置环境变量</title>
+    <url>//posts/why-do-we-need-to-configure-environment-variables/</url>
+    <content><![CDATA[<p>之前学习 Java 的时候，感觉最难做的一件事情就是配置 jdk 的环境。那叫一个困难啊，Path、JAVA_HOME、CLASSPATH 印象深刻的很…（但是现在 JDK11 不用再配置 classpath 了，jre 和 jdk 合并了）。就在去年暑假，要 <a href="/posts/install-opencv-windows-vs/">配 OpenCV 的环境</a>，要调的东西还是比较多的，对环境配置的概念又加深了。</p>
+<p>现在懂的多了，配过的环境也多了，配过的平台也不算少。现在就想分享一下「关于我对配环境这件事情的感受」。</p>
+<p>那就以 Windows 来说说环境配置的问题，Linux 下的其实差不多。</p>
+<span id="more"></span>
+<h2 id="为什么需要环境变量">为什么需要环境变量<a class="header-anchor" href="#为什么需要环境变量"></a></h2>
+<p>我记得计算机网络的老师在给我们讲 ip / mac 地址的时候提过一个例子：</p>
+<p>** 问：** 你刚到这个班，班里都是新同学，你想找班里的小明同学该怎么办？<br>
+** 答：** 在班里喊一声小明。这当然可以，小明肯定会响应你。在网络上来说也是如此。但是，如果有一张座位表，上面有每个同学的座位信息，你想找到某个人是不是就很简单了。</p>
+<p>环境变量也是如此，也很适合这个例子。</p>
+<p>当用户在 cmd 中执行一个命令的时候，命令行的解释器就会去找你要执行的命令。那么是去哪里找可执行的命令呢？两个地方：</p>
+<ul>
+<li>当前路径下的可执行文件</li>
+<li>环境变量 Path 中保存的路径下的可执行文件（包括系统变量和用户变量）</li>
+</ul>
+<h2 id="举个例子">举个例子<a class="header-anchor" href="#举个例子"></a></h2>
+<p>举个栗子：</p>
+<p><code>win + r</code> 大家都用过吧，经常用来快速运行某些程序，比如打开命令行窗口我们就会用到：</p>
+<p><img data-src="https://i.cat.ms/posts/why-do-we-need-to-configure-environment-variables/5ccafd6ee176b.png" alt="打开 cmd"></p>
+<p>那电脑是怎么知道 cmd 在哪儿的呢？</p>
+<p><img data-src="https://i.cat.ms/posts/why-do-we-need-to-configure-environment-variables/5ccafe08db5ec.png" alt="在Everything搜索cmd.exe"></p>
+<p>能看到 <code>cmd.exe</code> 是在 <code>C:\Windows\System32\</code>和 <code>C:\Windows\SysWOW64\</code> 这两个路径下都有的，那就是说，电脑是去这两个路径之一打开的 <code>cmd.exe</code>，那我们来看一下，系统环境变量里到底有没有这两个路径的其中一个呢？</p>
+<p>查看一下系统的环境变量中的 Path 是不是有这个路径：在小娜的输入框里输入 <code>path</code> 或者「环境」可以直接跳转到修改环境变量的地方，不行的话只能在计算机图标右键属性了。</p>
+<p><img data-src="https://i.cat.ms/posts/why-do-we-need-to-configure-environment-variables/5ccb0002c8879.png" alt="我的环境变量"></p>
+<p>可以发现有，验证了我们的想法~
+所以这个流程我们也弄清楚了：</p>
+<figure class="highlight plaintxt"><table><tbody><tr><td class="code"><pre><span class="line">你在运行窗口输入 cmd：</span><br><span class="line">    -&gt; 解释器去寻找这个文件：</span><br><span class="line">        -&gt; 先寻找当前路径下是否有</span><br><span class="line">        -&gt; 再寻找环境变量中的Path保存的路径是否有</span><br><span class="line">    -&gt; 没找到就报没找到</span></pre></td></tr></tbody></table></figure>
+<p>所以如果你没配置某个可执行文件到 Path 里，那你就得手动输入该文件的绝对路径才能打开了。</p>
+<h2 id="Path-外的其他字段">Path 外的其他字段<a class="header-anchor" href="#Path-外的其他字段"></a></h2>
+<p>其他的一些字段也是方便我们使用的，想用的时候使用 <code>%字段名%</code> 就能调用了。比如说我在系统设置里设置了 <code>CMDER_ROOT</code> 字段，将其赋值为<code>D:\0ArtinD\cmder</code>，这是一个路径。
+<img data-src="https://i.cat.ms/posts/why-do-we-need-to-configure-environment-variables/5ccb026a1dbfb.png" alt="设置 CMDER_ROOT"></p>
+<p>然后我想打开该路径，就可以使用该字段名啦：
+<img data-src="https://i.cat.ms/posts/why-do-we-need-to-configure-environment-variables/5ccb03181acf3.png" alt="Snipaste_2019-05-02_22-47-37"></p>
+<p>简单来说！就是编程中的变量名。定义一个常量，想用的时候可以使用。</p>
+<p>在 Windows CMD 中，我们可以使用 <code>%VAR%</code> 来使用一个变量。</p>
+<figure class="highlight bat"><table><tbody><tr><td class="code"><pre><span class="line"><span style="color:#D73A49;--shiki-dark:#F97583">set</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> VAR</span><span style="color:#D73A49;--shiki-dark:#F97583">=</span><span style="color:#24292E;--shiki-dark:#E1E4E8">hello</span></span><br><span class="line"><span style="color:#D73A49;--shiki-dark:#F97583">echo</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> %VAR%</span></span></pre></td></tr></tbody></table></figure>
+<p>在 Unix Bash (Linux, Mac, etc.) 中，我们可以使用 <code>$VAR</code> 来使用一个变量。</p>
+<figure class="highlight bash"><table><tbody><tr><td class="code"><pre><span class="line"><span style="color:#D73A49;--shiki-dark:#F97583">export</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> VAR</span><span style="color:#D73A49;--shiki-dark:#F97583">=</span><span style="color:#24292E;--shiki-dark:#E1E4E8">hello</span></span><br><span class="line"><span style="color:#005CC5;--shiki-dark:#79B8FF">echo</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> $VAR</span></span></pre></td></tr></tbody></table></figure>
+<p>在 PowerShell 中，我们可以使用 <code>$env:VAR</code> 来使用一个变量。</p>
+<figure class="highlight ps1"><table><tbody><tr><td class="code"><pre><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">$</span><span style="color:#005CC5;--shiki-dark:#79B8FF">env:</span><span style="color:#24292E;--shiki-dark:#E1E4E8">VAR </span><span style="color:#D73A49;--shiki-dark:#F97583">=</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#032F62;--shiki-dark:#9ECBFF">"hello"</span></span><br><span class="line"><span style="color:#005CC5;--shiki-dark:#79B8FF">Write-Output</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> $</span><span style="color:#005CC5;--shiki-dark:#79B8FF">env:</span><span style="color:#24292E;--shiki-dark:#E1E4E8">VAR</span></span></pre></td></tr></tbody></table></figure>
+<h2 id="用户变量和系统变量">用户变量和系统变量<a class="header-anchor" href="#用户变量和系统变量"></a></h2>
+<p>操作系统中有用户的概念。</p>
+<p>用户变量只对当前登录的用户生效。<br>
+系统变量对当前计算机的所有用户生效。</p>
+]]></content>
+      <categories>
+        <category>思考</category>
+      </categories>
+      <tags>
+        <tag>Python</tag>
+        <tag>思考</tag>
+      </tags>
+  </entry>
+  <entry>
     <title>Windows10 配置 OpenCV3.4.1 + Visual Studio</title>
     <url>//posts/install-opencv-windows-vs/</url>
     <content><![CDATA[<p>Windows 下安装 OpenCV 以及配环境的事情，对于 VS 来说一点都不麻烦，简单几步就可以在 VS 中使用 OpenCV 这个库。</p>
@@ -597,61 +652,6 @@ L = less than</li>
       <tags>
         <tag>汇编</tag>
         <tag>复习</tag>
-      </tags>
-  </entry>
-  <entry>
-    <title>为什么我们需要配置环境变量</title>
-    <url>//posts/why-do-we-need-to-configure-environment-variables/</url>
-    <content><![CDATA[<p>之前学习 Java 的时候，感觉最难做的一件事情就是配置 jdk 的环境。那叫一个困难啊，Path、JAVA_HOME、CLASSPATH 印象深刻的很…（但是现在 JDK11 不用再配置 classpath 了，jre 和 jdk 合并了）。就在去年暑假，要 <a href="/posts/install-opencv-windows-vs/">配 OpenCV 的环境</a>，要调的东西还是比较多的，对环境配置的概念又加深了。</p>
-<p>现在懂的多了，配过的环境也多了，配过的平台也不算少。现在就想分享一下「关于我对配环境这件事情的感受」。</p>
-<p>那就以 Windows 来说说环境配置的问题，Linux 下的其实差不多。</p>
-<span id="more"></span>
-<h2 id="为什么需要环境变量">为什么需要环境变量<a class="header-anchor" href="#为什么需要环境变量"></a></h2>
-<p>我记得计算机网络的老师在给我们讲 ip / mac 地址的时候提过一个例子：</p>
-<p>** 问：** 你刚到这个班，班里都是新同学，你想找班里的小明同学该怎么办？<br>
-** 答：** 在班里喊一声小明。这当然可以，小明肯定会响应你。在网络上来说也是如此。但是，如果有一张座位表，上面有每个同学的座位信息，你想找到某个人是不是就很简单了。</p>
-<p>环境变量也是如此，也很适合这个例子。</p>
-<p>当用户在 cmd 中执行一个命令的时候，命令行的解释器就会去找你要执行的命令。那么是去哪里找可执行的命令呢？两个地方：</p>
-<ul>
-<li>当前路径下的可执行文件</li>
-<li>环境变量 Path 中保存的路径下的可执行文件（包括系统变量和用户变量）</li>
-</ul>
-<h2 id="举个例子">举个例子<a class="header-anchor" href="#举个例子"></a></h2>
-<p>举个栗子：</p>
-<p><code>win + r</code> 大家都用过吧，经常用来快速运行某些程序，比如打开命令行窗口我们就会用到：</p>
-<p><img data-src="https://i.cat.ms/posts/why-do-we-need-to-configure-environment-variables/5ccafd6ee176b.png" alt="打开 cmd"></p>
-<p>那电脑是怎么知道 cmd 在哪儿的呢？</p>
-<p><img data-src="https://i.cat.ms/posts/why-do-we-need-to-configure-environment-variables/5ccafe08db5ec.png" alt="在Everything搜索cmd.exe"></p>
-<p>能看到 <code>cmd.exe</code> 是在 <code>C:\Windows\System32\</code>和 <code>C:\Windows\SysWOW64\</code> 这两个路径下都有的，那就是说，电脑是去这两个路径之一打开的 <code>cmd.exe</code>，那我们来看一下，系统环境变量里到底有没有这两个路径的其中一个呢？</p>
-<p>查看一下系统的环境变量中的 Path 是不是有这个路径：在小娜的输入框里输入 <code>path</code> 或者「环境」可以直接跳转到修改环境变量的地方，不行的话只能在计算机图标右键属性了。</p>
-<p><img data-src="https://i.cat.ms/posts/why-do-we-need-to-configure-environment-variables/5ccb0002c8879.png" alt="我的环境变量"></p>
-<p>可以发现有，验证了我们的想法~
-所以这个流程我们也弄清楚了：</p>
-<figure class="highlight plaintxt"><table><tbody><tr><td class="code"><pre><span class="line">你在运行窗口输入 cmd：</span><br><span class="line">    -&gt; 解释器去寻找这个文件：</span><br><span class="line">        -&gt; 先寻找当前路径下是否有</span><br><span class="line">        -&gt; 再寻找环境变量中的Path保存的路径是否有</span><br><span class="line">    -&gt; 没找到就报没找到</span></pre></td></tr></tbody></table></figure>
-<p>所以如果你没配置某个可执行文件到 Path 里，那你就得手动输入该文件的绝对路径才能打开了。</p>
-<h2 id="Path-外的其他字段">Path 外的其他字段<a class="header-anchor" href="#Path-外的其他字段"></a></h2>
-<p>其他的一些字段也是方便我们使用的，想用的时候使用 <code>%字段名%</code> 就能调用了。比如说我在系统设置里设置了 <code>CMDER_ROOT</code> 字段，将其赋值为<code>D:\0ArtinD\cmder</code>，这是一个路径。
-<img data-src="https://i.cat.ms/posts/why-do-we-need-to-configure-environment-variables/5ccb026a1dbfb.png" alt="设置 CMDER_ROOT"></p>
-<p>然后我想打开该路径，就可以使用该字段名啦：
-<img data-src="https://i.cat.ms/posts/why-do-we-need-to-configure-environment-variables/5ccb03181acf3.png" alt="Snipaste_2019-05-02_22-47-37"></p>
-<p>简单来说！就是编程中的变量名。定义一个常量，想用的时候可以使用。</p>
-<p>在 Windows CMD 中，我们可以使用 <code>%VAR%</code> 来使用一个变量。</p>
-<figure class="highlight bat"><table><tbody><tr><td class="code"><pre><span class="line"><span style="color:#D73A49;--shiki-dark:#F97583">set</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> VAR</span><span style="color:#D73A49;--shiki-dark:#F97583">=</span><span style="color:#24292E;--shiki-dark:#E1E4E8">hello</span></span><br><span class="line"><span style="color:#D73A49;--shiki-dark:#F97583">echo</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> %VAR%</span></span></pre></td></tr></tbody></table></figure>
-<p>在 Unix Bash (Linux, Mac, etc.) 中，我们可以使用 <code>$VAR</code> 来使用一个变量。</p>
-<figure class="highlight bash"><table><tbody><tr><td class="code"><pre><span class="line"><span style="color:#D73A49;--shiki-dark:#F97583">export</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> VAR</span><span style="color:#D73A49;--shiki-dark:#F97583">=</span><span style="color:#24292E;--shiki-dark:#E1E4E8">hello</span></span><br><span class="line"><span style="color:#005CC5;--shiki-dark:#79B8FF">echo</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> $VAR</span></span></pre></td></tr></tbody></table></figure>
-<p>在 PowerShell 中，我们可以使用 <code>$env:VAR</code> 来使用一个变量。</p>
-<figure class="highlight ps1"><table><tbody><tr><td class="code"><pre><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">$</span><span style="color:#005CC5;--shiki-dark:#79B8FF">env:</span><span style="color:#24292E;--shiki-dark:#E1E4E8">VAR </span><span style="color:#D73A49;--shiki-dark:#F97583">=</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#032F62;--shiki-dark:#9ECBFF">"hello"</span></span><br><span class="line"><span style="color:#005CC5;--shiki-dark:#79B8FF">Write-Output</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> $</span><span style="color:#005CC5;--shiki-dark:#79B8FF">env:</span><span style="color:#24292E;--shiki-dark:#E1E4E8">VAR</span></span></pre></td></tr></tbody></table></figure>
-<h2 id="用户变量和系统变量">用户变量和系统变量<a class="header-anchor" href="#用户变量和系统变量"></a></h2>
-<p>操作系统中有用户的概念。</p>
-<p>用户变量只对当前登录的用户生效。<br>
-系统变量对当前计算机的所有用户生效。</p>
-]]></content>
-      <categories>
-        <category>思考</category>
-      </categories>
-      <tags>
-        <tag>Python</tag>
-        <tag>思考</tag>
       </tags>
   </entry>
   <entry>
@@ -1082,57 +1082,6 @@ Netch 是一款 Windows 平台的开源游戏加速工具，Netch 可以实现�
       </tags>
   </entry>
   <entry>
-    <title>在 Angular 网页中使用 UserScript</title>
-    <url>//posts/using-userscript-in-angular-page/</url>
-    <content><![CDATA[<p>作为一个前端开发者（，偶尔会写点用户脚本<sup class="footnote-ref"><a href="#fn1" id="fnref1">[1]</a></sup> 增强自己的浏览体验。</p>
-<p>对于传统服务端渲染的页面可以直接在页面上执行脚本达到自己的目的，但是对于现在的数据流驱动的前端开发框架来说，原来的那种做法行不通了，需要找到一个方式参与到页面的渲染中。</p>
-<p>so how to hack(actually: modify) an angular page?</p>
-<span id="more"></span>
-<p>先说好啊，我是写 React 的，有什么出错的地方请多指正。</p>
-<h2 id="获取-Angular-实例">获取 Angular 实例<a class="header-anchor" href="#获取-Angular-实例"></a></h2>
-<p>Google 许久，发现了下面这个 <a href="https://gist.github.com/mgol/7893061">gist</a>, 可以直接拿到 Angular 的实例。</p>
-<script src="https://gist.github.com/mgol/7893061.js"></script>
-<p>解释一下代码：因为 angular 会把自己注入到 <code>window.angular</code>，所以可以调用 <code>angular.element</code> 方法生成 Angular 对象。</p>
-<p>按照 gist 里的提示执行代码片段。</p>
-<p>能拿到 Angular 的实例就好办了，来调试分析网页的数据流。在 <code>rootScope</code> 上 <code>watch</code> 后，拿到对应的 <code>scope</code> 进行修改。</p>
-<h2 id="分析网页数据流">分析网页数据流<a class="header-anchor" href="#分析网页数据流"></a></h2>
-<p><img data-src="https://i.cat.ms/posts/using-userscript-in-angular-page/btn-list.png" alt="btn-list.png"></p>
-<p>平常我们是无法点击这个用户行为按钮的，因为属性里的 <code>disable</code> 被设置为了 <code>true</code>，选中这个按钮的 DOM，在控制台输入 <code>$scope</code>（你需要按 gist 中的注释现在网页中执行代码片段）查看信息。</p>
-<p><img data-src="https://i.cat.ms/posts/using-userscript-in-angular-page/btn-scope-info.png" alt="btn-scope-info.png"></p>
-<p>尝试修改 <code>$scope.disabled = false</code>，再点击该按钮，可以点击了。</p>
-<p><img data-src="https://i.cat.ms/posts/using-userscript-in-angular-page/btn-can-click.png" alt="btn-can-click.png"></p>
-<p>但是我们切换到另一页再切换回来之后，又无法点击了，究其根本就是我们没影响到最内层的数据流。</p>
-<h2 id="监听页面变化，一直修改数据">监听页面变化，一直修改数据<a class="header-anchor" href="#监听页面变化，一直修改数据"></a></h2>
-<blockquote>
-<p>下面的脚本是当时参考了 StackOverflow 上的一个 Angular watch 有关的问题，但是找不到链接了，所以未能注明来源，非常抱歉。</p>
-</blockquote>
-<p>那如何在用户脚本里拿到 Angular 对象呢？</p>
-<figure class="highlight js"><table><tbody><tr><td class="code"><pre><span class="line"><span style="color:#D73A49;--shiki-dark:#F97583">var</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> retryCount </span><span style="color:#D73A49;--shiki-dark:#F97583">=</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#D73A49;--shiki-dark:#F97583">-</span><span style="color:#005CC5;--shiki-dark:#79B8FF">1</span><span style="color:#24292E;--shiki-dark:#E1E4E8">,</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">  maxRetry </span><span style="color:#D73A49;--shiki-dark:#F97583">=</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#005CC5;--shiki-dark:#79B8FF">5</span><span style="color:#24292E;--shiki-dark:#E1E4E8">,</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">  timeout </span><span style="color:#D73A49;--shiki-dark:#F97583">=</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#005CC5;--shiki-dark:#79B8FF">1000</span><span style="color:#24292E;--shiki-dark:#E1E4E8">,</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">  timer;</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">(</span><span style="color:#D73A49;--shiki-dark:#F97583">function</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#6F42C1;--shiki-dark:#B392F0">initScript</span><span style="color:#24292E;--shiki-dark:#E1E4E8">() {</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">  window.</span><span style="color:#6F42C1;--shiki-dark:#B392F0">clearTimeout</span><span style="color:#24292E;--shiki-dark:#E1E4E8">(timer);</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">  </span><span style="color:#D73A49;--shiki-dark:#F97583">if</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> (</span><span style="color:#D73A49;--shiki-dark:#F97583">!</span><span style="color:#24292E;--shiki-dark:#E1E4E8">window.angular) {</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">    retryCount</span><span style="color:#D73A49;--shiki-dark:#F97583">++</span><span style="color:#24292E;--shiki-dark:#E1E4E8">;</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">    </span><span style="color:#D73A49;--shiki-dark:#F97583">if</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> (retryCount </span><span style="color:#D73A49;--shiki-dark:#F97583">&lt;</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> maxRetry) {</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">      timer </span><span style="color:#D73A49;--shiki-dark:#F97583">=</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#6F42C1;--shiki-dark:#B392F0">setTimeout</span><span style="color:#24292E;--shiki-dark:#E1E4E8">(initScript, timeout);</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">    }</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">    </span><span style="color:#D73A49;--shiki-dark:#F97583">return</span><span style="color:#24292E;--shiki-dark:#E1E4E8">;</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">  }</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">  </span><span style="color:#6F42C1;--shiki-dark:#B392F0">setTimeout</span><span style="color:#24292E;--shiki-dark:#E1E4E8">(injectScript, </span><span style="color:#005CC5;--shiki-dark:#79B8FF">1000</span><span style="color:#24292E;--shiki-dark:#E1E4E8">);</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">})();</span></span></pre></td></tr></tbody></table></figure>
-<p>阻塞等待 angular 加载成功即可。然后执行 <code>injectScript</code> 执行我们自己的脚本。</p>
-<figure class="highlight js"><table><tbody><tr><td class="code"><pre><span class="line"><span style="color:#D73A49;--shiki-dark:#F97583">function</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#6F42C1;--shiki-dark:#B392F0">injectScript</span><span style="color:#24292E;--shiki-dark:#E1E4E8">() {</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">  </span><span style="color:#D73A49;--shiki-dark:#F97583">var</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> ngAppElem </span><span style="color:#D73A49;--shiki-dark:#F97583">=</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> angular.</span><span style="color:#6F42C1;--shiki-dark:#B392F0">element</span><span style="color:#24292E;--shiki-dark:#E1E4E8">(</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">    document.</span><span style="color:#6F42C1;--shiki-dark:#B392F0">querySelector</span><span style="color:#24292E;--shiki-dark:#E1E4E8">(</span><span style="color:#032F62;--shiki-dark:#9ECBFF">'[ng-app]'</span><span style="color:#24292E;--shiki-dark:#E1E4E8">) </span><span style="color:#D73A49;--shiki-dark:#F97583">||</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> document</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">  );</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">  $rootScope </span><span style="color:#D73A49;--shiki-dark:#F97583">=</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> ngAppElem.</span><span style="color:#6F42C1;--shiki-dark:#B392F0">scope</span><span style="color:#24292E;--shiki-dark:#E1E4E8">();</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">  $rootScope.</span><span style="color:#6F42C1;--shiki-dark:#B392F0">$watch</span><span style="color:#24292E;--shiki-dark:#E1E4E8">(</span><span style="color:#D73A49;--shiki-dark:#F97583">function</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> () {</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">    </span><span style="color:#6A737D;--shiki-dark:#6A737D">// do something.</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">  });</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">}</span></span></pre></td></tr></tbody></table></figure>
-<p>我们在 <code>rootScope</code> 上执行 <code>watch</code>，这样也不会因为切换页面而丢失 <code>watch</code>。</p>
-<figure class="highlight js"><table><tbody><tr><td class="code"><pre><span class="line"><span style="color:#D73A49;--shiki-dark:#F97583">function</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#6F42C1;--shiki-dark:#B392F0">injectScript</span><span style="color:#24292E;--shiki-dark:#E1E4E8">() {</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">  </span><span style="color:#D73A49;--shiki-dark:#F97583">var</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> ngAppElem </span><span style="color:#D73A49;--shiki-dark:#F97583">=</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> angular.</span><span style="color:#6F42C1;--shiki-dark:#B392F0">element</span><span style="color:#24292E;--shiki-dark:#E1E4E8">(</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">    document.</span><span style="color:#6F42C1;--shiki-dark:#B392F0">querySelector</span><span style="color:#24292E;--shiki-dark:#E1E4E8">(</span><span style="color:#032F62;--shiki-dark:#9ECBFF">'[ng-app]'</span><span style="color:#24292E;--shiki-dark:#E1E4E8">) </span><span style="color:#D73A49;--shiki-dark:#F97583">||</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> document</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">  );</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">  $rootScope </span><span style="color:#D73A49;--shiki-dark:#F97583">=</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> ngAppElem.</span><span style="color:#6F42C1;--shiki-dark:#B392F0">scope</span><span style="color:#24292E;--shiki-dark:#E1E4E8">();</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">  $rootScope.</span><span style="color:#6F42C1;--shiki-dark:#B392F0">$watch</span><span style="color:#24292E;--shiki-dark:#E1E4E8">(</span><span style="color:#D73A49;--shiki-dark:#F97583">function</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> () {</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">    </span><span style="color:#D73A49;--shiki-dark:#F97583">var</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> elem </span><span style="color:#D73A49;--shiki-dark:#F97583">=</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> angular.</span><span style="color:#6F42C1;--shiki-dark:#B392F0">element</span><span style="color:#24292E;--shiki-dark:#E1E4E8">(</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">      document.</span><span style="color:#6F42C1;--shiki-dark:#B392F0">querySelector</span><span style="color:#24292E;--shiki-dark:#E1E4E8">(</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">        </span><span style="color:#032F62;--shiki-dark:#9ECBFF">'#dashboardmainpart &gt; div &gt; div.EventBottomChartsContainer &gt; div.EventDetailContainer &gt; div &gt; ul &gt; li:nth-child(3)'</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">      )</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">    );</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">    </span><span style="color:#D73A49;--shiki-dark:#F97583">var</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> s1 </span><span style="color:#D73A49;--shiki-dark:#F97583">=</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> elem.</span><span style="color:#6F42C1;--shiki-dark:#B392F0">isolateScope</span><span style="color:#24292E;--shiki-dark:#E1E4E8">() </span><span style="color:#D73A49;--shiki-dark:#F97583">||</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> elem.</span><span style="color:#6F42C1;--shiki-dark:#B392F0">scope</span><span style="color:#24292E;--shiki-dark:#E1E4E8">();</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">    </span><span style="color:#D73A49;--shiki-dark:#F97583">if</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> (s1) {</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">      s1.disabled </span><span style="color:#D73A49;--shiki-dark:#F97583">=</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#005CC5;--shiki-dark:#79B8FF">false</span><span style="color:#24292E;--shiki-dark:#E1E4E8">;</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">      </span><span style="color:#D73A49;--shiki-dark:#F97583">return</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> s1.disabled;</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">    }</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">    </span><span style="color:#D73A49;--shiki-dark:#F97583">return</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> s1;</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">  });</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">}</span></span></pre></td></tr></tbody></table></figure>
-<p>然后获取我们需要的地方的 scope，直接修改即可。每次页面修改后 <code>watch</code> 函数都会被执行。</p>
-<p>完整 DEMO 可参考：</p>
-<script src="https://gist.github.com/bytemain/10576db26d3addbdcbac2397f4b60f24.js"></script>
-<hr class="footnotes-sep">
-<section class="footnotes">
-<ol class="footnotes-list">
-<li id="fn1" class="footnote-item"><p><a href="https://en.wikipedia.org/wiki/Userscript">https://en.wikipedia.org/wiki/Userscript</a> <a href="#fnref1" class="footnote-backref">↩︎</a></p>
-</li>
-</ol>
-</section>
-]]></content>
-      <categories>
-        <category>Web</category>
-      </categories>
-      <tags>
-        <tag>Web</tag>
-        <tag>UserScript</tag>
-        <tag>Angular</tag>
-      </tags>
-  </entry>
-  <entry>
     <title>React 项目中动态加载 Mathjax</title>
     <url>//posts/use-mathjax-in-react/</url>
     <content><![CDATA[<p>做一个 React 项目的时候，想在网页上渲染数学公式，不想用别人封装好的 React 组件，采用动态加载的方式直接渲染 DOM。</p>
@@ -1195,6 +1144,57 @@ Netch 是一款 Windows 平台的开源游戏加速工具，Netch 可以实现�
       </tags>
   </entry>
   <entry>
+    <title>在 Angular 网页中使用 UserScript</title>
+    <url>//posts/using-userscript-in-angular-page/</url>
+    <content><![CDATA[<p>作为一个前端开发者（，偶尔会写点用户脚本<sup class="footnote-ref"><a href="#fn1" id="fnref1">[1]</a></sup> 增强自己的浏览体验。</p>
+<p>对于传统服务端渲染的页面可以直接在页面上执行脚本达到自己的目的，但是对于现在的数据流驱动的前端开发框架来说，原来的那种做法行不通了，需要找到一个方式参与到页面的渲染中。</p>
+<p>so how to hack(actually: modify) an angular page?</p>
+<span id="more"></span>
+<p>先说好啊，我是写 React 的，有什么出错的地方请多指正。</p>
+<h2 id="获取-Angular-实例">获取 Angular 实例<a class="header-anchor" href="#获取-Angular-实例"></a></h2>
+<p>Google 许久，发现了下面这个 <a href="https://gist.github.com/mgol/7893061">gist</a>, 可以直接拿到 Angular 的实例。</p>
+<script src="https://gist.github.com/mgol/7893061.js"></script>
+<p>解释一下代码：因为 angular 会把自己注入到 <code>window.angular</code>，所以可以调用 <code>angular.element</code> 方法生成 Angular 对象。</p>
+<p>按照 gist 里的提示执行代码片段。</p>
+<p>能拿到 Angular 的实例就好办了，来调试分析网页的数据流。在 <code>rootScope</code> 上 <code>watch</code> 后，拿到对应的 <code>scope</code> 进行修改。</p>
+<h2 id="分析网页数据流">分析网页数据流<a class="header-anchor" href="#分析网页数据流"></a></h2>
+<p><img data-src="https://i.cat.ms/posts/using-userscript-in-angular-page/btn-list.png" alt="btn-list.png"></p>
+<p>平常我们是无法点击这个用户行为按钮的，因为属性里的 <code>disable</code> 被设置为了 <code>true</code>，选中这个按钮的 DOM，在控制台输入 <code>$scope</code>（你需要按 gist 中的注释现在网页中执行代码片段）查看信息。</p>
+<p><img data-src="https://i.cat.ms/posts/using-userscript-in-angular-page/btn-scope-info.png" alt="btn-scope-info.png"></p>
+<p>尝试修改 <code>$scope.disabled = false</code>，再点击该按钮，可以点击了。</p>
+<p><img data-src="https://i.cat.ms/posts/using-userscript-in-angular-page/btn-can-click.png" alt="btn-can-click.png"></p>
+<p>但是我们切换到另一页再切换回来之后，又无法点击了，究其根本就是我们没影响到最内层的数据流。</p>
+<h2 id="监听页面变化，一直修改数据">监听页面变化，一直修改数据<a class="header-anchor" href="#监听页面变化，一直修改数据"></a></h2>
+<blockquote>
+<p>下面的脚本是当时参考了 StackOverflow 上的一个 Angular watch 有关的问题，但是找不到链接了，所以未能注明来源，非常抱歉。</p>
+</blockquote>
+<p>那如何在用户脚本里拿到 Angular 对象呢？</p>
+<figure class="highlight js"><table><tbody><tr><td class="code"><pre><span class="line"><span style="color:#D73A49;--shiki-dark:#F97583">var</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> retryCount </span><span style="color:#D73A49;--shiki-dark:#F97583">=</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#D73A49;--shiki-dark:#F97583">-</span><span style="color:#005CC5;--shiki-dark:#79B8FF">1</span><span style="color:#24292E;--shiki-dark:#E1E4E8">,</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">  maxRetry </span><span style="color:#D73A49;--shiki-dark:#F97583">=</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#005CC5;--shiki-dark:#79B8FF">5</span><span style="color:#24292E;--shiki-dark:#E1E4E8">,</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">  timeout </span><span style="color:#D73A49;--shiki-dark:#F97583">=</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#005CC5;--shiki-dark:#79B8FF">1000</span><span style="color:#24292E;--shiki-dark:#E1E4E8">,</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">  timer;</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">(</span><span style="color:#D73A49;--shiki-dark:#F97583">function</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#6F42C1;--shiki-dark:#B392F0">initScript</span><span style="color:#24292E;--shiki-dark:#E1E4E8">() {</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">  window.</span><span style="color:#6F42C1;--shiki-dark:#B392F0">clearTimeout</span><span style="color:#24292E;--shiki-dark:#E1E4E8">(timer);</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">  </span><span style="color:#D73A49;--shiki-dark:#F97583">if</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> (</span><span style="color:#D73A49;--shiki-dark:#F97583">!</span><span style="color:#24292E;--shiki-dark:#E1E4E8">window.angular) {</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">    retryCount</span><span style="color:#D73A49;--shiki-dark:#F97583">++</span><span style="color:#24292E;--shiki-dark:#E1E4E8">;</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">    </span><span style="color:#D73A49;--shiki-dark:#F97583">if</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> (retryCount </span><span style="color:#D73A49;--shiki-dark:#F97583">&lt;</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> maxRetry) {</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">      timer </span><span style="color:#D73A49;--shiki-dark:#F97583">=</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#6F42C1;--shiki-dark:#B392F0">setTimeout</span><span style="color:#24292E;--shiki-dark:#E1E4E8">(initScript, timeout);</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">    }</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">    </span><span style="color:#D73A49;--shiki-dark:#F97583">return</span><span style="color:#24292E;--shiki-dark:#E1E4E8">;</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">  }</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">  </span><span style="color:#6F42C1;--shiki-dark:#B392F0">setTimeout</span><span style="color:#24292E;--shiki-dark:#E1E4E8">(injectScript, </span><span style="color:#005CC5;--shiki-dark:#79B8FF">1000</span><span style="color:#24292E;--shiki-dark:#E1E4E8">);</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">})();</span></span></pre></td></tr></tbody></table></figure>
+<p>阻塞等待 angular 加载成功即可。然后执行 <code>injectScript</code> 执行我们自己的脚本。</p>
+<figure class="highlight js"><table><tbody><tr><td class="code"><pre><span class="line"><span style="color:#D73A49;--shiki-dark:#F97583">function</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#6F42C1;--shiki-dark:#B392F0">injectScript</span><span style="color:#24292E;--shiki-dark:#E1E4E8">() {</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">  </span><span style="color:#D73A49;--shiki-dark:#F97583">var</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> ngAppElem </span><span style="color:#D73A49;--shiki-dark:#F97583">=</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> angular.</span><span style="color:#6F42C1;--shiki-dark:#B392F0">element</span><span style="color:#24292E;--shiki-dark:#E1E4E8">(</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">    document.</span><span style="color:#6F42C1;--shiki-dark:#B392F0">querySelector</span><span style="color:#24292E;--shiki-dark:#E1E4E8">(</span><span style="color:#032F62;--shiki-dark:#9ECBFF">'[ng-app]'</span><span style="color:#24292E;--shiki-dark:#E1E4E8">) </span><span style="color:#D73A49;--shiki-dark:#F97583">||</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> document</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">  );</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">  $rootScope </span><span style="color:#D73A49;--shiki-dark:#F97583">=</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> ngAppElem.</span><span style="color:#6F42C1;--shiki-dark:#B392F0">scope</span><span style="color:#24292E;--shiki-dark:#E1E4E8">();</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">  $rootScope.</span><span style="color:#6F42C1;--shiki-dark:#B392F0">$watch</span><span style="color:#24292E;--shiki-dark:#E1E4E8">(</span><span style="color:#D73A49;--shiki-dark:#F97583">function</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> () {</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">    </span><span style="color:#6A737D;--shiki-dark:#6A737D">// do something.</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">  });</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">}</span></span></pre></td></tr></tbody></table></figure>
+<p>我们在 <code>rootScope</code> 上执行 <code>watch</code>，这样也不会因为切换页面而丢失 <code>watch</code>。</p>
+<figure class="highlight js"><table><tbody><tr><td class="code"><pre><span class="line"><span style="color:#D73A49;--shiki-dark:#F97583">function</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#6F42C1;--shiki-dark:#B392F0">injectScript</span><span style="color:#24292E;--shiki-dark:#E1E4E8">() {</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">  </span><span style="color:#D73A49;--shiki-dark:#F97583">var</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> ngAppElem </span><span style="color:#D73A49;--shiki-dark:#F97583">=</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> angular.</span><span style="color:#6F42C1;--shiki-dark:#B392F0">element</span><span style="color:#24292E;--shiki-dark:#E1E4E8">(</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">    document.</span><span style="color:#6F42C1;--shiki-dark:#B392F0">querySelector</span><span style="color:#24292E;--shiki-dark:#E1E4E8">(</span><span style="color:#032F62;--shiki-dark:#9ECBFF">'[ng-app]'</span><span style="color:#24292E;--shiki-dark:#E1E4E8">) </span><span style="color:#D73A49;--shiki-dark:#F97583">||</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> document</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">  );</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">  $rootScope </span><span style="color:#D73A49;--shiki-dark:#F97583">=</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> ngAppElem.</span><span style="color:#6F42C1;--shiki-dark:#B392F0">scope</span><span style="color:#24292E;--shiki-dark:#E1E4E8">();</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">  $rootScope.</span><span style="color:#6F42C1;--shiki-dark:#B392F0">$watch</span><span style="color:#24292E;--shiki-dark:#E1E4E8">(</span><span style="color:#D73A49;--shiki-dark:#F97583">function</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> () {</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">    </span><span style="color:#D73A49;--shiki-dark:#F97583">var</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> elem </span><span style="color:#D73A49;--shiki-dark:#F97583">=</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> angular.</span><span style="color:#6F42C1;--shiki-dark:#B392F0">element</span><span style="color:#24292E;--shiki-dark:#E1E4E8">(</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">      document.</span><span style="color:#6F42C1;--shiki-dark:#B392F0">querySelector</span><span style="color:#24292E;--shiki-dark:#E1E4E8">(</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">        </span><span style="color:#032F62;--shiki-dark:#9ECBFF">'#dashboardmainpart &gt; div &gt; div.EventBottomChartsContainer &gt; div.EventDetailContainer &gt; div &gt; ul &gt; li:nth-child(3)'</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">      )</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">    );</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">    </span><span style="color:#D73A49;--shiki-dark:#F97583">var</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> s1 </span><span style="color:#D73A49;--shiki-dark:#F97583">=</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> elem.</span><span style="color:#6F42C1;--shiki-dark:#B392F0">isolateScope</span><span style="color:#24292E;--shiki-dark:#E1E4E8">() </span><span style="color:#D73A49;--shiki-dark:#F97583">||</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> elem.</span><span style="color:#6F42C1;--shiki-dark:#B392F0">scope</span><span style="color:#24292E;--shiki-dark:#E1E4E8">();</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">    </span><span style="color:#D73A49;--shiki-dark:#F97583">if</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> (s1) {</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">      s1.disabled </span><span style="color:#D73A49;--shiki-dark:#F97583">=</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#005CC5;--shiki-dark:#79B8FF">false</span><span style="color:#24292E;--shiki-dark:#E1E4E8">;</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">      </span><span style="color:#D73A49;--shiki-dark:#F97583">return</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> s1.disabled;</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">    }</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">    </span><span style="color:#D73A49;--shiki-dark:#F97583">return</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> s1;</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">  });</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">}</span></span></pre></td></tr></tbody></table></figure>
+<p>然后获取我们需要的地方的 scope，直接修改即可。每次页面修改后 <code>watch</code> 函数都会被执行。</p>
+<p>完整 DEMO 可参考：</p>
+<script src="https://gist.github.com/bytemain/10576db26d3addbdcbac2397f4b60f24.js"></script>
+<hr class="footnotes-sep">
+<section class="footnotes">
+<ol class="footnotes-list">
+<li id="fn1" class="footnote-item"><p><a href="https://en.wikipedia.org/wiki/Userscript">https://en.wikipedia.org/wiki/Userscript</a> <a href="#fnref1" class="footnote-backref">↩︎</a></p>
+</li>
+</ol>
+</section>
+]]></content>
+      <categories>
+        <category>Web</category>
+      </categories>
+      <tags>
+        <tag>Web</tag>
+        <tag>UserScript</tag>
+        <tag>Angular</tag>
+      </tags>
+  </entry>
+  <entry>
     <title>Windows 安装 NodeRT 踩坑</title>
     <url>//posts/windows-install-nodert/</url>
     <content><![CDATA[<p>最近在学习 electron，因为在 Windows 上 electron 自带的 Notification 功能有点少，没法加按钮啥的。</p>
@@ -1252,6 +1252,50 @@ Netch 是一款 Windows 平台的开源游戏加速工具，Netch 可以实现�
         <tag>Windows</tag>
         <tag>NodeRT</tag>
         <tag>electron</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>一个非常省事的命令: cdtmp</title>
+    <url>//posts/cdtmp/</url>
+    <content><![CDATA[<p>好久好久之前，看 sorrycc 的视频的时候，发现他用了一个很 tricky 的命令：<code>cdtmp</code>，执行命令后 shell 就会跳到 <code>/tmp/sorrycc-xxxxxx</code> 文件夹下，觉得十分好用。</p>
+<p>自己也用了蛮久了，真的十分好用，有很多场景都需要用到：</p>
+<p>想写一个验证想法的小 case，或者验证一下某个函数的用处，或者 clone 一下某个仓库查看一下相关内容。直接 <code>cdtmp</code> 打开一个临时文件夹，在里面直接做你想做的事情，而且完全不需要担心这些文件后续的清理问题，Windows 来说使用清理软件清理垃圾时一般都会删除临时文件，Linux 下也有相应的清除 tmp 目录的逻辑和方法。</p>
+<p>简单介绍一下这个命令，给出 zsh 中的实现以及一个 Windows 下 <code>PowerShell</code> 里的同样功能的函数。</p>
+<span id="more"></span>
+<p>命令的作用就是：在系统的临时目录创建一个文件夹然后跳转过去。</p>
+<h2 id="zsh">zsh<a class="header-anchor" href="#zsh"></a></h2>
+<p>sorrycc 提到的 <code>cdtmp</code>：</p>
+<blockquote><p>cdtmp，进入到一个随机创建的临时目录，简单好用，<a href="http://frantic.im/cdtmp">http://frantic.im/cdtmp</a></p>
+<footer><strong>sorrycc</strong><cite><a href="https://github.com/sorrycc/zaobao/issues/2">github.com/sorrycc/zaobao/issues/2</a></cite></footer></blockquote>
+<p><a href="http://frantic.im/cdtmp">原文</a> 中给出了 zsh 中的实现的链接。</p>
+<p>把下面这行代码添加到你的 <code>.zshrc</code> 文件即可：</p>
+<figure class="highlight bash"><table><tbody><tr><td class="code"><pre><span class="line"><span style="color:#D73A49;--shiki-dark:#F97583">alias</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> cdtmp</span><span style="color:#D73A49;--shiki-dark:#F97583">=</span><span style="color:#032F62;--shiki-dark:#9ECBFF">'cd `mktemp -d /tmp/artin-XXXXXX`'</span></span></pre></td></tr></tbody></table></figure>
+<p>这条命令会在系统临时目录下创建一个名为 <code>artin-XXXXXX</code> 的文件夹，然后跳转过去。</p>
+<h2 id="PowerShell">PowerShell<a class="header-anchor" href="#PowerShell"></a></h2>
+<blockquote>
+<p>我使用的是 PowerShell Core 7，如果你无法使用的话可以自己改改。</p>
+</blockquote>
+<p>在 PowerShell 中单靠 <code>Set-Alias</code> 就没法实现这样的效果了（或者实现比较复杂），但可以写成一个函数，也非常简单，可以直接在 PowerShell 中执行。</p>
+<p>不过 <code>PowerShell</code> 只有 <code>New-TemporaryFile</code> 这个方法，不能直接一个命令创建文件夹。</p>
+<p>所以我们要使用常规一点的方法来实现，也就是拼接要创建的 temp 文件夹名，然后跳转过去。</p>
+<figure class="highlight powershell"><table><tbody><tr><td class="code"><pre><span class="line"><span style="color:#D73A49;--shiki-dark:#F97583">function</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#6F42C1;--shiki-dark:#B392F0">cdtmp</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> {</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">    $parent </span><span style="color:#D73A49;--shiki-dark:#F97583">=</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> [</span><span style="color:#D73A49;--shiki-dark:#F97583">System.IO.Path</span><span style="color:#24292E;--shiki-dark:#E1E4E8">]::GetTempPath()</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">    $name </span><span style="color:#D73A49;--shiki-dark:#F97583">=</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#032F62;--shiki-dark:#9ECBFF">'artin-'</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#D73A49;--shiki-dark:#F97583">+</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#D73A49;--shiki-dark:#F97583">$</span><span style="color:#24292E;--shiki-dark:#E1E4E8">([</span><span style="color:#D73A49;--shiki-dark:#F97583">System.IO.Path</span><span style="color:#24292E;--shiki-dark:#E1E4E8">]::GetRandomFileName()).Split(</span><span style="color:#032F62;--shiki-dark:#9ECBFF">"."</span><span style="color:#24292E;--shiki-dark:#E1E4E8">)[</span><span style="color:#005CC5;--shiki-dark:#79B8FF">0</span><span style="color:#24292E;--shiki-dark:#E1E4E8">]</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">    </span><span style="color:#005CC5;--shiki-dark:#79B8FF">New-Item</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#D73A49;--shiki-dark:#F97583">-</span><span style="color:#24292E;--shiki-dark:#E1E4E8">ItemType Directory </span><span style="color:#D73A49;--shiki-dark:#F97583">-</span><span style="color:#24292E;--shiki-dark:#E1E4E8">Path (</span><span style="color:#005CC5;--shiki-dark:#79B8FF">Join-Path</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> $parent $name)</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">    cd (</span><span style="color:#005CC5;--shiki-dark:#79B8FF">Join-Path</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> $parent $name)</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">}</span></span></pre></td></tr></tbody></table></figure>
+<p>直接把这段代码放入 <code>$PROFILE</code> 文件中就好了。</p>
+<h2 id="参考链接">参考链接<a class="header-anchor" href="#参考链接"></a></h2>
+<ul>
+<li><a href="https://frantic.im/cdtmp">cdtmp</a></li>
+<li><a href="https://github.com/umijs/umi/issues/1614#issuecomment-452140570">sorrycc 介绍 cdtmp</a></li>
+<li><a href="https://github.com/sorrycc/zaobao/issues/2">sorrycc 早报 @ 2017.10</a></li>
+<li><a href="https://stackoverflow.com/questions/34559553/create-a-temporary-directory-in-powershell">stackoverflow 上关于 PowerShell 创建临时文件夹的答案</a></li>
+<li><a href="https://docs.microsoft.com/en-us/powershell/module/microsoft.powershell.utility/new-temporaryfile?view=powershell-7">PowerShell New-TemporaryFile 命令详解</a></li>
+</ul>
+]]></content>
+      <categories>
+        <category>Shell</category>
+      </categories>
+      <tags>
+        <tag>效率</tag>
+        <tag>PowerShell</tag>
+        <tag>zsh</tag>
       </tags>
   </entry>
   <entry>
@@ -1345,80 +1389,6 @@ testmail.app 会接收发送到 <code>{namespace}.{tag}@inbox.testmail.app</code
       </tags>
   </entry>
   <entry>
-    <title>我的 Hexo - 零『前言』</title>
-    <url>//posts/my-hexo-0/</url>
-    <content><![CDATA[<p>这是系列博客 《我的 Hexo》的第零篇，其他篇见：</p>
-<hr>
-<p>使用 Hexo 已经四年已久，四年以来对博客做了很多的优化，也积累了很多经验，现在想写一写都做了什么。</p>
-<p>可能也许大概会有这么多东西：</p>
-<ol>
-<li>利用 GitHub Actions 自动部署博客</li>
-<li>编写 scripts 在 hexo 各阶段生成内容</li>
-<li>使用 VS Code 写博客
-<ol>
-<li>使用插件</li>
-<li>使用 code snippets</li>
-</ol>
-</li>
-<li>在 <code>_config.yml</code> 中使用危险 token</li>
-<li>你不曾注意过的 <code>_config.yml</code></li>
-<li>在 next-theme 主题中添加自定义内容</li>
-<li>利用好 <code>package.json</code> 文件中的 <code>scripts</code> 字段</li>
-<li>利用好 Node.js 脚本</li>
-</ol>
-<span id="more"></span>
-<p>想了想，也许写下去之后就是个 hexo 高级教程？</p>
-<p>可能还有一些其他的东西会提到，比如我的图床实现之类的，敬请期待~</p>
-]]></content>
-      <categories>
-        <category>Hexo</category>
-      </categories>
-  </entry>
-  <entry>
-    <title>一个非常省事的命令: cdtmp</title>
-    <url>//posts/cdtmp/</url>
-    <content><![CDATA[<p>好久好久之前，看 sorrycc 的视频的时候，发现他用了一个很 tricky 的命令：<code>cdtmp</code>，执行命令后 shell 就会跳到 <code>/tmp/sorrycc-xxxxxx</code> 文件夹下，觉得十分好用。</p>
-<p>自己也用了蛮久了，真的十分好用，有很多场景都需要用到：</p>
-<p>想写一个验证想法的小 case，或者验证一下某个函数的用处，或者 clone 一下某个仓库查看一下相关内容。直接 <code>cdtmp</code> 打开一个临时文件夹，在里面直接做你想做的事情，而且完全不需要担心这些文件后续的清理问题，Windows 来说使用清理软件清理垃圾时一般都会删除临时文件，Linux 下也有相应的清除 tmp 目录的逻辑和方法。</p>
-<p>简单介绍一下这个命令，给出 zsh 中的实现以及一个 Windows 下 <code>PowerShell</code> 里的同样功能的函数。</p>
-<span id="more"></span>
-<p>命令的作用就是：在系统的临时目录创建一个文件夹然后跳转过去。</p>
-<h2 id="zsh">zsh<a class="header-anchor" href="#zsh"></a></h2>
-<p>sorrycc 提到的 <code>cdtmp</code>：</p>
-<blockquote><p>cdtmp，进入到一个随机创建的临时目录，简单好用，<a href="http://frantic.im/cdtmp">http://frantic.im/cdtmp</a></p>
-<footer><strong>sorrycc</strong><cite><a href="https://github.com/sorrycc/zaobao/issues/2">github.com/sorrycc/zaobao/issues/2</a></cite></footer></blockquote>
-<p><a href="http://frantic.im/cdtmp">原文</a> 中给出了 zsh 中的实现的链接。</p>
-<p>把下面这行代码添加到你的 <code>.zshrc</code> 文件即可：</p>
-<figure class="highlight bash"><table><tbody><tr><td class="code"><pre><span class="line"><span style="color:#D73A49;--shiki-dark:#F97583">alias</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> cdtmp</span><span style="color:#D73A49;--shiki-dark:#F97583">=</span><span style="color:#032F62;--shiki-dark:#9ECBFF">'cd `mktemp -d /tmp/artin-XXXXXX`'</span></span></pre></td></tr></tbody></table></figure>
-<p>这条命令会在系统临时目录下创建一个名为 <code>artin-XXXXXX</code> 的文件夹，然后跳转过去。</p>
-<h2 id="PowerShell">PowerShell<a class="header-anchor" href="#PowerShell"></a></h2>
-<blockquote>
-<p>我使用的是 PowerShell Core 7，如果你无法使用的话可以自己改改。</p>
-</blockquote>
-<p>在 PowerShell 中单靠 <code>Set-Alias</code> 就没法实现这样的效果了（或者实现比较复杂），但可以写成一个函数，也非常简单，可以直接在 PowerShell 中执行。</p>
-<p>不过 <code>PowerShell</code> 只有 <code>New-TemporaryFile</code> 这个方法，不能直接一个命令创建文件夹。</p>
-<p>所以我们要使用常规一点的方法来实现，也就是拼接要创建的 temp 文件夹名，然后跳转过去。</p>
-<figure class="highlight powershell"><table><tbody><tr><td class="code"><pre><span class="line"><span style="color:#D73A49;--shiki-dark:#F97583">function</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#6F42C1;--shiki-dark:#B392F0">cdtmp</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> {</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">    $parent </span><span style="color:#D73A49;--shiki-dark:#F97583">=</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> [</span><span style="color:#D73A49;--shiki-dark:#F97583">System.IO.Path</span><span style="color:#24292E;--shiki-dark:#E1E4E8">]::GetTempPath()</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">    $name </span><span style="color:#D73A49;--shiki-dark:#F97583">=</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#032F62;--shiki-dark:#9ECBFF">'artin-'</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#D73A49;--shiki-dark:#F97583">+</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#D73A49;--shiki-dark:#F97583">$</span><span style="color:#24292E;--shiki-dark:#E1E4E8">([</span><span style="color:#D73A49;--shiki-dark:#F97583">System.IO.Path</span><span style="color:#24292E;--shiki-dark:#E1E4E8">]::GetRandomFileName()).Split(</span><span style="color:#032F62;--shiki-dark:#9ECBFF">"."</span><span style="color:#24292E;--shiki-dark:#E1E4E8">)[</span><span style="color:#005CC5;--shiki-dark:#79B8FF">0</span><span style="color:#24292E;--shiki-dark:#E1E4E8">]</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">    </span><span style="color:#005CC5;--shiki-dark:#79B8FF">New-Item</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#D73A49;--shiki-dark:#F97583">-</span><span style="color:#24292E;--shiki-dark:#E1E4E8">ItemType Directory </span><span style="color:#D73A49;--shiki-dark:#F97583">-</span><span style="color:#24292E;--shiki-dark:#E1E4E8">Path (</span><span style="color:#005CC5;--shiki-dark:#79B8FF">Join-Path</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> $parent $name)</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">    cd (</span><span style="color:#005CC5;--shiki-dark:#79B8FF">Join-Path</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> $parent $name)</span></span><br><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">}</span></span></pre></td></tr></tbody></table></figure>
-<p>直接把这段代码放入 <code>$PROFILE</code> 文件中就好了。</p>
-<h2 id="参考链接">参考链接<a class="header-anchor" href="#参考链接"></a></h2>
-<ul>
-<li><a href="https://frantic.im/cdtmp">cdtmp</a></li>
-<li><a href="https://github.com/umijs/umi/issues/1614#issuecomment-452140570">sorrycc 介绍 cdtmp</a></li>
-<li><a href="https://github.com/sorrycc/zaobao/issues/2">sorrycc 早报 @ 2017.10</a></li>
-<li><a href="https://stackoverflow.com/questions/34559553/create-a-temporary-directory-in-powershell">stackoverflow 上关于 PowerShell 创建临时文件夹的答案</a></li>
-<li><a href="https://docs.microsoft.com/en-us/powershell/module/microsoft.powershell.utility/new-temporaryfile?view=powershell-7">PowerShell New-TemporaryFile 命令详解</a></li>
-</ul>
-]]></content>
-      <categories>
-        <category>Shell</category>
-      </categories>
-      <tags>
-        <tag>效率</tag>
-        <tag>PowerShell</tag>
-        <tag>zsh</tag>
-      </tags>
-  </entry>
-  <entry>
     <title>[译] 在 Python 中实现函数重载</title>
     <url>//posts/function-overloading-in-python/</url>
     <content><![CDATA[<p>译自：<a href="https://arpitbhayani.me/blogs/function-overloading">https://arpitbhayani.me/blogs/function-overloading</a><br>
@@ -1503,6 +1473,36 @@ testmail.app 会接收发送到 <code>{namespace}.{tag}@inbox.testmail.app</code
         <tag>Python</tag>
         <tag>翻译</tag>
       </tags>
+  </entry>
+  <entry>
+    <title>我的 Hexo - 零『前言』</title>
+    <url>//posts/my-hexo-0/</url>
+    <content><![CDATA[<p>这是系列博客 《我的 Hexo》的第零篇，其他篇见：</p>
+<hr>
+<p>使用 Hexo 已经四年已久，四年以来对博客做了很多的优化，也积累了很多经验，现在想写一写都做了什么。</p>
+<p>可能也许大概会有这么多东西：</p>
+<ol>
+<li>利用 GitHub Actions 自动部署博客</li>
+<li>编写 scripts 在 hexo 各阶段生成内容</li>
+<li>使用 VS Code 写博客
+<ol>
+<li>使用插件</li>
+<li>使用 code snippets</li>
+</ol>
+</li>
+<li>在 <code>_config.yml</code> 中使用危险 token</li>
+<li>你不曾注意过的 <code>_config.yml</code></li>
+<li>在 next-theme 主题中添加自定义内容</li>
+<li>利用好 <code>package.json</code> 文件中的 <code>scripts</code> 字段</li>
+<li>利用好 Node.js 脚本</li>
+</ol>
+<span id="more"></span>
+<p>想了想，也许写下去之后就是个 hexo 高级教程？</p>
+<p>可能还有一些其他的东西会提到，比如我的图床实现之类的，敬请期待~</p>
+]]></content>
+      <categories>
+        <category>Hexo</category>
+      </categories>
   </entry>
   <entry>
     <title>VSCode 亮色主题配置 Bracket-Pair-Colorizer-2</title>
@@ -1839,50 +1839,6 @@ SQL 版本兼容性 | 表格来自 <a href="https://docs.microsoft.com/zh-cn/sql
       </tags>
   </entry>
   <entry>
-    <title>Flask-Migrate migrate 不生效</title>
-    <url>//posts/flask-migrate-no-change/</url>
-    <content><![CDATA[<p>耗费了一个晚上，把这个坑趟平了。</p>
-<p>想使用 flask-migrate 插件做数据库版本管理，但是一直遇到这个问题。</p>
-<figure class="highlight txt"><table><tbody><tr><td class="code"><pre><span class="line">INFO  [alembic.runtime.migration] Context impl MySQLImpl.</span><br><span class="line">INFO  [alembic.runtime.migration] Will assume non-transactional DDL.</span><br><span class="line">INFO  [alembic.env] No changes in schema detected.</span></pre></td></tr></tbody></table></figure>
-<p>各种方法都尝试过了，在每个地方都试了引入了 <code>models</code> 里的内容、调整使用 flask script 等等等等…</p>
-<span id="more"></span>
-<h2 id="解决方案">解决方案<a class="header-anchor" href="#解决方案"></a></h2>
-<p>因为我的数据库已经启动了，我的数据库和我的 <code>models</code> 内容是一致的。所以这句话不会生效…</p>
-<p>所以 migrate 最好的时机是没有建立数据库之前…</p>
-<p>然后我就删库重来了，删库之后 migrate 果然成功了。</p>
-<h2 id="其他踩坑">其他踩坑<a class="header-anchor" href="#其他踩坑"></a></h2>
-<p>看了一下大部分网友的坑都是没有引入 <code>models</code> 的内容，这个需要注意一下就好。</p>
-<p>注意不要循环引用。</p>
-<p>migrate 要在 <code>db.init</code> 之后。</p>
-]]></content>
-      <categories>
-        <category>flask</category>
-      </categories>
-      <tags>
-        <tag>Flask</tag>
-      </tags>
-  </entry>
-  <entry>
-    <title>MacOS 『重新生成』 /etc/resolv.conf</title>
-    <url>//posts/macos-regenerate-resolv-dot-conf/</url>
-    <content><![CDATA[<p>想自己本地架个 DNS 服务器，中途不小心把 <code>/etc/resolv.conf</code> 删除了，想着重启恢复还是怎么样，重启多遍发现没有什么用。</p>
-<p>于是搜索了一下，发现其实 <code>/etc/resolv.conf</code> 只是 <code>/var/run/resolv.conf</code> 的一个软链接。</p>
-<p><img data-src="https://i.cat.ms/uPic/2rrWP7.png" alt="soft link"></p>
-<span id="more"></span>
-<h2 id="解决方案">解决方案<a class="header-anchor" href="#解决方案"></a></h2>
-<p>所以解决办法就很简单了：</p>
-<figure class="highlight bash"><table><tbody><tr><td class="code"><pre><span class="line"><span style="color:#6F42C1;--shiki-dark:#B392F0">sudo</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#032F62;--shiki-dark:#9ECBFF">ln</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#005CC5;--shiki-dark:#79B8FF">-s</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#032F62;--shiki-dark:#9ECBFF">/var/run/resolv.conf</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#032F62;--shiki-dark:#9ECBFF">/etc/resolv.conf</span></span></pre></td></tr></tbody></table></figure>
-<h2 id="参考">参考<a class="header-anchor" href="#参考"></a></h2>
-<ol>
-<li><a href="https://apple.stackexchange.com/questions/264165/how-to-force-macos-to-regenerate-etc-resolv-conf-file">How to force MacOS to regenerate /etc/resolv.conf file?
-</a></li>
-</ol>
-]]></content>
-      <categories>
-        <category>MacOS</category>
-      </categories>
-  </entry>
-  <entry>
     <title>我和世界的 2020</title>
     <url>//posts/2020-summary/</url>
     <content><![CDATA[<p>2020/01/14，离开学校回家，那时候是很难想象到这一年会是这个样子的。</p>
@@ -2023,6 +1979,50 @@ Dart 作为一个集众家之所长的语言，还是不错的，有印象的就
         <tag>VSCode</tag>
         <tag>WSL</tag>
         <tag>GPG</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>MacOS 『重新生成』 /etc/resolv.conf</title>
+    <url>//posts/macos-regenerate-resolv-dot-conf/</url>
+    <content><![CDATA[<p>想自己本地架个 DNS 服务器，中途不小心把 <code>/etc/resolv.conf</code> 删除了，想着重启恢复还是怎么样，重启多遍发现没有什么用。</p>
+<p>于是搜索了一下，发现其实 <code>/etc/resolv.conf</code> 只是 <code>/var/run/resolv.conf</code> 的一个软链接。</p>
+<p><img data-src="https://i.cat.ms/uPic/2rrWP7.png" alt="soft link"></p>
+<span id="more"></span>
+<h2 id="解决方案">解决方案<a class="header-anchor" href="#解决方案"></a></h2>
+<p>所以解决办法就很简单了：</p>
+<figure class="highlight bash"><table><tbody><tr><td class="code"><pre><span class="line"><span style="color:#6F42C1;--shiki-dark:#B392F0">sudo</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#032F62;--shiki-dark:#9ECBFF">ln</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#005CC5;--shiki-dark:#79B8FF">-s</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#032F62;--shiki-dark:#9ECBFF">/var/run/resolv.conf</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> </span><span style="color:#032F62;--shiki-dark:#9ECBFF">/etc/resolv.conf</span></span></pre></td></tr></tbody></table></figure>
+<h2 id="参考">参考<a class="header-anchor" href="#参考"></a></h2>
+<ol>
+<li><a href="https://apple.stackexchange.com/questions/264165/how-to-force-macos-to-regenerate-etc-resolv-conf-file">How to force MacOS to regenerate /etc/resolv.conf file?
+</a></li>
+</ol>
+]]></content>
+      <categories>
+        <category>MacOS</category>
+      </categories>
+  </entry>
+  <entry>
+    <title>Flask-Migrate migrate 不生效</title>
+    <url>//posts/flask-migrate-no-change/</url>
+    <content><![CDATA[<p>耗费了一个晚上，把这个坑趟平了。</p>
+<p>想使用 flask-migrate 插件做数据库版本管理，但是一直遇到这个问题。</p>
+<figure class="highlight txt"><table><tbody><tr><td class="code"><pre><span class="line">INFO  [alembic.runtime.migration] Context impl MySQLImpl.</span><br><span class="line">INFO  [alembic.runtime.migration] Will assume non-transactional DDL.</span><br><span class="line">INFO  [alembic.env] No changes in schema detected.</span></pre></td></tr></tbody></table></figure>
+<p>各种方法都尝试过了，在每个地方都试了引入了 <code>models</code> 里的内容、调整使用 flask script 等等等等…</p>
+<span id="more"></span>
+<h2 id="解决方案">解决方案<a class="header-anchor" href="#解决方案"></a></h2>
+<p>因为我的数据库已经启动了，我的数据库和我的 <code>models</code> 内容是一致的。所以这句话不会生效…</p>
+<p>所以 migrate 最好的时机是没有建立数据库之前…</p>
+<p>然后我就删库重来了，删库之后 migrate 果然成功了。</p>
+<h2 id="其他踩坑">其他踩坑<a class="header-anchor" href="#其他踩坑"></a></h2>
+<p>看了一下大部分网友的坑都是没有引入 <code>models</code> 的内容，这个需要注意一下就好。</p>
+<p>注意不要循环引用。</p>
+<p>migrate 要在 <code>db.init</code> 之后。</p>
+]]></content>
+      <categories>
+        <category>flask</category>
+      </categories>
+      <tags>
+        <tag>Flask</tag>
       </tags>
   </entry>
   <entry>
