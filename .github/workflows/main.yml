@@ -14,9 +14,6 @@ on:
 env:
   TZ: Asia/Shanghai
 
-permissions:
-  contents: write
-
 jobs:
   deploy:
     runs-on: ubuntu-latest
@@ -35,9 +32,7 @@ jobs:
         run: |
           pnpm build
       - name: Deploy
-        uses: JamesIves/github-pages-deploy-action@v4
+        uses: peaceiris/actions-gh-pages@v4
         with:
-          branch: gh-pages
-          folder: public
-          # Keep pull request previews (see preview.yml) when the site is redeployed.
-          clean-exclude: pr-preview/
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: ./public
