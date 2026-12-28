@@ -234,6 +234,7 @@ theme_config:
   # External url should start with http:// or https://
   menu:
     home: / || fa fa-home
+    项目: /projects/ || fa fa-cube
     索引: /tags/ || fa fa-tags
     archives: /archives/ || fas fa-archive
     about: /about/ || fa fa-user
